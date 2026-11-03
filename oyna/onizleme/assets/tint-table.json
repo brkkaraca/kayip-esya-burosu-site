@@ -1,0 +1,121 @@
+{
+  "procColors": [
+    "kirmizi",
+    "turuncu",
+    "pembe",
+    "mavi",
+    "lacivert",
+    "yesil",
+    "sari",
+    "krem",
+    "kahve",
+    "gri",
+    "siyah",
+    "mor"
+  ],
+  "procPatterns": [
+    "duz",
+    "kareli",
+    "cizgili",
+    "benekli"
+  ],
+  "tintTable": {
+    "kirmizi": {
+      "hex": "#C43C37",
+      "rgb": [
+        196,
+        60,
+        55
+      ]
+    },
+    "turuncu": {
+      "hex": "#C47A3A",
+      "rgb": [
+        196,
+        122,
+        58
+      ]
+    },
+    "pembe": {
+      "hex": "#C97A8A",
+      "rgb": [
+        201,
+        122,
+        138
+      ]
+    },
+    "mavi": {
+      "hex": "#376EAF",
+      "rgb": [
+        55,
+        110,
+        175
+      ]
+    },
+    "lacivert": {
+      "hex": "#2F3F5F",
+      "rgb": [
+        47,
+        63,
+        95
+      ]
+    },
+    "yesil": {
+      "hex": "#468255",
+      "rgb": [
+        70,
+        130,
+        85
+      ]
+    },
+    "sari": {
+      "hex": "#D4B45A",
+      "rgb": [
+        212,
+        180,
+        90
+      ]
+    },
+    "krem": {
+      "hex": "#F5EBD8",
+      "rgb": [
+        245,
+        235,
+        216
+      ]
+    },
+    "kahve": {
+      "hex": "#6B4A32",
+      "rgb": [
+        107,
+        74,
+        50
+      ]
+    },
+    "gri": {
+      "hex": "#8A7E6E",
+      "rgb": [
+        138,
+        126,
+        110
+      ]
+    },
+    "siyah": {
+      "hex": "#2A2218",
+      "rgb": [
+        42,
+        34,
+        24
+      ]
+    },
+    "mor": {
+      "hex": "#6A5A8A",
+      "rgb": [
+        106,
+        90,
+        138
+      ]
+    }
+  },
+  "notes": "Muted matte clay hexes from STYLE-C § Tint colours. Used by compose_item.py; compositor should mirror."
+}

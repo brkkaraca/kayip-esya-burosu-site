@@ -1,0 +1,4152 @@
+{
+  "version": 1,
+  "direction": "C",
+  "cardSize": 256,
+  "cardSize2x": 512,
+  "assetsUrl": "assets/",
+  "items": {
+    "semsiye": {
+      "type": "semsiye",
+      "base": "items/semsiye/base.webp",
+      "base2x": "items/semsiye/base@2x.webp",
+      "maskTint": "items/semsiye/mask-tint.webp",
+      "maskTint2x": "items/semsiye/mask-tint@2x.webp",
+      "maskPattern": "items/semsiye/mask-pattern.webp",
+      "maskPattern2x": "items/semsiye/mask-pattern@2x.webp",
+      "shadow": "items/semsiye/shadow.webp",
+      "shadow2x": "items/semsiye/shadow@2x.webp",
+      "attrs": {
+        "duz_sap": {
+          "1x": "items/semsiye/attr-duz_sap.webp",
+          "2x": "items/semsiye/attr-duz_sap@2x.webp",
+          "kind": "addon"
+        },
+        "j_sap": {
+          "1x": "items/semsiye/attr-j_sap.webp",
+          "2x": "items/semsiye/attr-j_sap@2x.webp",
+          "kind": "addon"
+        },
+        "ordek": {
+          "1x": "items/semsiye/attr-ordek.webp",
+          "2x": "items/semsiye/attr-ordek@2x.webp",
+          "kind": "addon"
+        }
+      },
+      "attrsMeta": {
+        "ordek": {
+          "kind": "addon",
+          "srcKey": "ordek"
+        },
+        "duz_sap": {
+          "kind": "addon",
+          "srcKey": "düz_sap"
+        },
+        "j_sap": {
+          "kind": "addon",
+          "srcKey": "j_sap"
+        }
+      },
+      "attrKeyMap": {
+        "ordek": "ordek",
+        "düz_sap": "duz_sap",
+        "duz_sap": "duz_sap",
+        "j_sap": "j_sap"
+      },
+      "bbox": {
+        "x": 205,
+        "y": 72,
+        "w": 102,
+        "h": 383
+      },
+      "anchor": {
+        "x": 256,
+        "y": 256
+      },
+      "footprintFill": 0.723,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {}
+    },
+    "cuzdan": {
+      "type": "cuzdan",
+      "base": "items/cuzdan/base.webp",
+      "base2x": "items/cuzdan/base@2x.webp",
+      "maskTint": "items/cuzdan/mask-tint.webp",
+      "maskTint2x": "items/cuzdan/mask-tint@2x.webp",
+      "maskPattern": "items/cuzdan/mask-pattern.webp",
+      "maskPattern2x": "items/cuzdan/mask-pattern@2x.webp",
+      "shadow": "items/cuzdan/shadow.webp",
+      "shadow2x": "items/cuzdan/shadow@2x.webp",
+      "attrs": {
+        "fermuar": {
+          "1x": "items/cuzdan/attr-fermuar.webp",
+          "2x": "items/cuzdan/attr-fermuar@2x.webp",
+          "kind": "stamp"
+        },
+        "kalpli": {
+          "1x": "items/cuzdan/attr-kalpli.webp",
+          "2x": "items/cuzdan/attr-kalpli@2x.webp",
+          "kind": "stamp"
+        },
+        "metal": {
+          "1x": "items/cuzdan/attr-metal.webp",
+          "2x": "items/cuzdan/attr-metal@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "metal": {
+          "kind": "stamp",
+          "srcKey": "metal"
+        },
+        "kalpli": {
+          "kind": "stamp",
+          "srcKey": "kalpli"
+        },
+        "fermuar": {
+          "kind": "stamp",
+          "srcKey": "fermuar"
+        }
+      },
+      "attrKeyMap": {
+        "metal": "metal",
+        "kalpli": "kalpli",
+        "fermuar": "fermuar"
+      },
+      "bbox": {
+        "x": 72,
+        "y": 74,
+        "w": 368,
+        "h": 372
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.721,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {}
+    },
+    "anahtarlik": {
+      "type": "anahtarlik",
+      "base": "items/anahtarlik/base.webp",
+      "base2x": "items/anahtarlik/base@2x.webp",
+      "maskTint": "items/anahtarlik/mask-tint.webp",
+      "maskTint2x": "items/anahtarlik/mask-tint@2x.webp",
+      "maskPattern": "items/anahtarlik/mask-pattern.webp",
+      "maskPattern2x": "items/anahtarlik/mask-pattern@2x.webp",
+      "shadow": "items/anahtarlik/shadow.webp",
+      "shadow2x": "items/anahtarlik/shadow@2x.webp",
+      "attrs": {
+        "kalpli": {
+          "1x": "items/anahtarlik/attr-kalpli.webp",
+          "2x": "items/anahtarlik/attr-kalpli@2x.webp",
+          "kind": "stamp"
+        },
+        "madalyon": {
+          "1x": "items/anahtarlik/attr-madalyon.webp",
+          "2x": "items/anahtarlik/attr-madalyon@2x.webp",
+          "kind": "stamp"
+        },
+        "nazar": {
+          "1x": "items/anahtarlik/attr-nazar.webp",
+          "2x": "items/anahtarlik/attr-nazar@2x.webp",
+          "kind": "stamp"
+        },
+        "yildizli": {
+          "1x": "items/anahtarlik/attr-yildizli.webp",
+          "2x": "items/anahtarlik/attr-yildizli@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "kalpli": {
+          "kind": "stamp",
+          "srcKey": "kalpli"
+        },
+        "yildizli": {
+          "kind": "stamp",
+          "srcKey": "yıldızlı"
+        },
+        "madalyon": {
+          "kind": "stamp",
+          "srcKey": "madalyon"
+        },
+        "nazar": {
+          "kind": "stamp",
+          "srcKey": "nazar"
+        },
+        "tek": {
+          "kind": "variant",
+          "srcKey": "tek"
+        }
+      },
+      "attrKeyMap": {
+        "kalpli": "kalpli",
+        "yıldızlı": "yildizli",
+        "yildizli": "yildizli",
+        "madalyon": "madalyon",
+        "nazar": "nazar",
+        "tek": "tek"
+      },
+      "bbox": {
+        "x": 124,
+        "y": 64,
+        "w": 264,
+        "h": 375
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.713,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "tek": {
+          "kind": "variant",
+          "base": "items/anahtarlik/variant-tek-base.webp",
+          "base2x": "items/anahtarlik/variant-tek-base@2x.webp",
+          "shadow": "items/anahtarlik/variant-tek-shadow.webp",
+          "shadow2x": "items/anahtarlik/variant-tek-shadow@2x.webp"
+        }
+      }
+    },
+    "sapka": {
+      "type": "sapka",
+      "base": "items/sapka/base.webp",
+      "base2x": "items/sapka/base@2x.webp",
+      "maskTint": "items/sapka/mask-tint.webp",
+      "maskTint2x": "items/sapka/mask-tint@2x.webp",
+      "maskPattern": "items/sapka/mask-pattern.webp",
+      "maskPattern2x": "items/sapka/mask-pattern@2x.webp",
+      "shadow": "items/sapka/shadow.webp",
+      "shadow2x": "items/sapka/shadow@2x.webp",
+      "attrs": {
+        "bant": {
+          "1x": "items/sapka/attr-bant.webp",
+          "2x": "items/sapka/attr-bant@2x.webp",
+          "kind": "stamp"
+        },
+        "fiyonk": {
+          "1x": "items/sapka/attr-fiyonk.webp",
+          "2x": "items/sapka/attr-fiyonk@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "fiyonk": {
+          "kind": "stamp",
+          "srcKey": "fiyonk"
+        },
+        "tuylu": {
+          "kind": "variant",
+          "srcKey": "tüylü"
+        },
+        "bant": {
+          "kind": "stamp",
+          "srcKey": "bant"
+        }
+      },
+      "attrKeyMap": {
+        "fiyonk": "fiyonk",
+        "tüylü": "tuylu",
+        "tuylu": "tuylu",
+        "bant": "bant"
+      },
+      "bbox": {
+        "x": 71,
+        "y": 114,
+        "w": 369,
+        "h": 290
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.721,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "tuylu": {
+          "kind": "variant",
+          "base": "items/sapka/variant-tuylu-base.webp",
+          "base2x": "items/sapka/variant-tuylu-base@2x.webp",
+          "maskTint": "items/sapka/variant-tuylu-mask-tint.webp",
+          "maskTint2x": "items/sapka/variant-tuylu-mask-tint@2x.webp",
+          "maskPattern": "items/sapka/variant-tuylu-mask-pattern.webp",
+          "maskPattern2x": "items/sapka/variant-tuylu-mask-pattern@2x.webp",
+          "shadow": "items/sapka/variant-tuylu-shadow.webp",
+          "shadow2x": "items/sapka/variant-tuylu-shadow@2x.webp"
+        }
+      }
+    },
+    "eldiven": {
+      "type": "eldiven",
+      "base": "items/eldiven/base.webp",
+      "base2x": "items/eldiven/base@2x.webp",
+      "maskTint": "items/eldiven/mask-tint.webp",
+      "maskTint2x": "items/eldiven/mask-tint@2x.webp",
+      "maskPattern": "items/eldiven/mask-pattern.webp",
+      "maskPattern2x": "items/eldiven/mask-pattern@2x.webp",
+      "shadow": "items/eldiven/shadow.webp",
+      "shadow2x": "items/eldiven/shadow@2x.webp",
+      "attrs": {
+        "bant": {
+          "1x": "items/eldiven/attr-bant.webp",
+          "2x": "items/eldiven/attr-bant@2x.webp",
+          "kind": "stamp"
+        },
+        "yama": {
+          "1x": "items/eldiven/attr-yama.webp",
+          "2x": "items/eldiven/attr-yama@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "yama": {
+          "kind": "stamp",
+          "srcKey": "yama"
+        },
+        "bant": {
+          "kind": "stamp",
+          "srcKey": "bant"
+        }
+      },
+      "attrKeyMap": {
+        "yama": "yama",
+        "bant": "bant"
+      },
+      "bbox": {
+        "x": 121,
+        "y": 64,
+        "w": 271,
+        "h": 384
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.719,
+      "maskTintInteriorWhite": 0.9987,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {}
+    },
+    "kitap": {
+      "type": "kitap",
+      "base": "items/kitap/base.webp",
+      "base2x": "items/kitap/base@2x.webp",
+      "maskTint": "items/kitap/mask-tint.webp",
+      "maskTint2x": "items/kitap/mask-tint@2x.webp",
+      "maskPattern": "items/kitap/mask-pattern.webp",
+      "maskPattern2x": "items/kitap/mask-pattern@2x.webp",
+      "shadow": "items/kitap/shadow.webp",
+      "shadow2x": "items/kitap/shadow@2x.webp",
+      "attrs": {
+        "eski": {
+          "1x": "items/kitap/attr-eski.webp",
+          "2x": "items/kitap/attr-eski@2x.webp",
+          "kind": "stamp"
+        },
+        "etiket": {
+          "1x": "items/kitap/attr-etiket.webp",
+          "2x": "items/kitap/attr-etiket@2x.webp",
+          "kind": "stamp"
+        },
+        "yeni": {
+          "1x": "items/kitap/attr-yeni.webp",
+          "2x": "items/kitap/attr-yeni@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "etiket": {
+          "kind": "stamp",
+          "srcKey": "etiket"
+        },
+        "eski": {
+          "kind": "stamp",
+          "srcKey": "eski"
+        },
+        "yeni": {
+          "kind": "stamp",
+          "srcKey": "yeni"
+        }
+      },
+      "attrKeyMap": {
+        "etiket": "etiket",
+        "eski": "eski",
+        "yeni": "yeni"
+      },
+      "bbox": {
+        "x": 67,
+        "y": 65,
+        "w": 377,
+        "h": 374
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.715,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {}
+    },
+    "ayi": {
+      "type": "ayi",
+      "base": "items/ayi/base.webp",
+      "base2x": "items/ayi/base@2x.webp",
+      "maskTint": "items/ayi/mask-tint.webp",
+      "maskTint2x": "items/ayi/mask-tint@2x.webp",
+      "maskPattern": "items/ayi/mask-pattern.webp",
+      "maskPattern2x": "items/ayi/mask-pattern@2x.webp",
+      "shadow": "items/ayi/shadow.webp",
+      "shadow2x": "items/ayi/shadow@2x.webp",
+      "attrs": {
+        "fiyonk": {
+          "1x": "items/ayi/attr-fiyonk.webp",
+          "2x": "items/ayi/attr-fiyonk@2x.webp",
+          "kind": "stamp"
+        },
+        "yamali": {
+          "1x": "items/ayi/attr-yamali.webp",
+          "2x": "items/ayi/attr-yamali@2x.webp",
+          "kind": "stamp"
+        },
+        "yirtik": {
+          "1x": "items/ayi/attr-yirtik.webp",
+          "2x": "items/ayi/attr-yirtik@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "fiyonk": {
+          "kind": "stamp",
+          "srcKey": "fiyonk"
+        },
+        "yirtik": {
+          "kind": "stamp",
+          "srcKey": "yırtık"
+        },
+        "yamali": {
+          "kind": "stamp",
+          "srcKey": "yamalı"
+        }
+      },
+      "attrKeyMap": {
+        "fiyonk": "fiyonk",
+        "yırtık": "yirtik",
+        "yirtik": "yirtik",
+        "yamalı": "yamali",
+        "yamali": "yamali"
+      },
+      "bbox": {
+        "x": 92,
+        "y": 64,
+        "w": 329,
+        "h": 389
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.721,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {}
+    },
+    "gozluk": {
+      "type": "gozluk",
+      "base": "items/gozluk/base.webp",
+      "base2x": "items/gozluk/base@2x.webp",
+      "maskTint": "items/gozluk/mask-tint.webp",
+      "maskTint2x": "items/gozluk/mask-tint@2x.webp",
+      "maskPattern": "items/gozluk/mask-pattern.webp",
+      "maskPattern2x": "items/gozluk/mask-pattern@2x.webp",
+      "shadow": "items/gozluk/shadow.webp",
+      "shadow2x": "items/gozluk/shadow@2x.webp",
+      "attrs": {
+        "eski": {
+          "1x": "items/gozluk/attr-eski.webp",
+          "2x": "items/gozluk/attr-eski@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "yuvarlak": {
+          "kind": "variant",
+          "srcKey": "yuvarlak"
+        },
+        "kare_cam": {
+          "kind": "variant",
+          "srcKey": "kare_cam"
+        },
+        "eski": {
+          "kind": "stamp",
+          "srcKey": "eski"
+        }
+      },
+      "attrKeyMap": {
+        "yuvarlak": "yuvarlak",
+        "kare_cam": "kare_cam",
+        "eski": "eski"
+      },
+      "bbox": {
+        "x": 72,
+        "y": 162,
+        "w": 369,
+        "h": 196
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.721,
+      "maskTintInteriorWhite": 0.994,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "kare_cam": {
+          "kind": "variant",
+          "base": "items/gozluk/variant-kare_cam-base.webp",
+          "base2x": "items/gozluk/variant-kare_cam-base@2x.webp",
+          "maskTint": "items/gozluk/variant-kare_cam-mask-tint.webp",
+          "maskTint2x": "items/gozluk/variant-kare_cam-mask-tint@2x.webp",
+          "maskPattern": "items/gozluk/variant-kare_cam-mask-pattern.webp",
+          "maskPattern2x": "items/gozluk/variant-kare_cam-mask-pattern@2x.webp",
+          "shadow": "items/gozluk/variant-kare_cam-shadow.webp",
+          "shadow2x": "items/gozluk/variant-kare_cam-shadow@2x.webp"
+        },
+        "yuvarlak": {
+          "kind": "variant",
+          "base": "items/gozluk/variant-yuvarlak-base.webp",
+          "base2x": "items/gozluk/variant-yuvarlak-base@2x.webp",
+          "maskTint": "items/gozluk/variant-yuvarlak-mask-tint.webp",
+          "maskTint2x": "items/gozluk/variant-yuvarlak-mask-tint@2x.webp",
+          "maskPattern": "items/gozluk/variant-yuvarlak-mask-pattern.webp",
+          "maskPattern2x": "items/gozluk/variant-yuvarlak-mask-pattern@2x.webp",
+          "shadow": "items/gozluk/variant-yuvarlak-shadow.webp",
+          "shadow2x": "items/gozluk/variant-yuvarlak-shadow@2x.webp"
+        }
+      }
+    },
+    "atki": {
+      "type": "atki",
+      "base": "items/atki/base.webp",
+      "base2x": "items/atki/base@2x.webp",
+      "maskTint": "items/atki/mask-tint.webp",
+      "maskTint2x": "items/atki/mask-tint@2x.webp",
+      "maskPattern": "items/atki/mask-pattern.webp",
+      "maskPattern2x": "items/atki/mask-pattern@2x.webp",
+      "shadow": "items/atki/shadow.webp",
+      "shadow2x": "items/atki/shadow@2x.webp",
+      "attrs": {
+        "puskul": {
+          "1x": "items/atki/attr-puskul.webp",
+          "2x": "items/atki/attr-puskul@2x.webp",
+          "kind": "addon"
+        },
+        "tuyulu": {
+          "1x": "items/atki/attr-tuyulu.webp",
+          "2x": "items/atki/attr-tuyulu@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "puskul": {
+          "kind": "addon",
+          "srcKey": "püskül"
+        },
+        "tuyulu": {
+          "kind": "stamp",
+          "srcKey": "tüylü"
+        }
+      },
+      "attrKeyMap": {
+        "püskül": "puskul",
+        "puskul": "puskul",
+        "tüylü": "tuyulu",
+        "tuyulu": "tuyulu"
+      },
+      "bbox": {
+        "x": 67,
+        "y": 75,
+        "w": 378,
+        "h": 356
+      },
+      "anchor": {
+        "x": 254,
+        "y": 248
+      },
+      "footprintFill": 0.715,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {}
+    },
+    "telefon": {
+      "type": "telefon",
+      "base": "items/telefon/base.webp",
+      "base2x": "items/telefon/base@2x.webp",
+      "maskTint": "items/telefon/mask-tint.webp",
+      "maskTint2x": "items/telefon/mask-tint@2x.webp",
+      "maskPattern": "items/telefon/mask-pattern.webp",
+      "maskPattern2x": "items/telefon/mask-pattern@2x.webp",
+      "shadow": "items/telefon/shadow.webp",
+      "shadow2x": "items/telefon/shadow@2x.webp",
+      "attrs": {
+        "kalpli": {
+          "1x": "items/telefon/attr-kalpli.webp",
+          "2x": "items/telefon/attr-kalpli@2x.webp",
+          "kind": "stamp"
+        },
+        "yildizli": {
+          "1x": "items/telefon/attr-yildizli.webp",
+          "2x": "items/telefon/attr-yildizli@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "kalpli": {
+          "kind": "stamp",
+          "srcKey": "kalpli"
+        },
+        "yildizli": {
+          "kind": "stamp",
+          "srcKey": "yıldızlı"
+        },
+        "seffaf": {
+          "kind": "variant",
+          "srcKey": "şeffaf"
+        }
+      },
+      "attrKeyMap": {
+        "kalpli": "kalpli",
+        "yıldızlı": "yildizli",
+        "yildizli": "yildizli",
+        "şeffaf": "seffaf",
+        "seffaf": "seffaf"
+      },
+      "bbox": {
+        "x": 165,
+        "y": 64,
+        "w": 183,
+        "h": 380
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.719,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "seffaf": {
+          "kind": "variant",
+          "base": "items/telefon/variant-seffaf-base.webp",
+          "base2x": "items/telefon/variant-seffaf-base@2x.webp",
+          "maskTint": "items/telefon/variant-seffaf-mask-tint.webp",
+          "maskTint2x": "items/telefon/variant-seffaf-mask-tint@2x.webp",
+          "maskPattern": "items/telefon/variant-seffaf-mask-pattern.webp",
+          "maskPattern2x": "items/telefon/variant-seffaf-mask-pattern@2x.webp",
+          "shadow": "items/telefon/variant-seffaf-shadow.webp",
+          "shadow2x": "items/telefon/variant-seffaf-shadow@2x.webp"
+        }
+      }
+    },
+    "tespih": {
+      "type": "tespih",
+      "base": "items/tespih/base.webp",
+      "base2x": "items/tespih/base@2x.webp",
+      "maskTint": "items/tespih/mask-tint.webp",
+      "maskTint2x": "items/tespih/mask-tint@2x.webp",
+      "maskPattern": "items/tespih/mask-pattern.webp",
+      "maskPattern2x": "items/tespih/mask-pattern@2x.webp",
+      "shadow": "items/tespih/shadow.webp",
+      "shadow2x": "items/tespih/shadow@2x.webp",
+      "attrs": {},
+      "attrsMeta": {
+        "gumus": {
+          "kind": "variant",
+          "srcKey": "gumus"
+        },
+        "imame": {
+          "kind": "variant",
+          "srcKey": "imame"
+        }
+      },
+      "attrKeyMap": {
+        "gumus": "gumus",
+        "imame": "imame"
+      },
+      "bbox": {
+        "x": 126,
+        "y": 64,
+        "w": 260,
+        "h": 385
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.721,
+      "maskTintInteriorWhite": 0.9965,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "gumus": {
+          "kind": "variant",
+          "base": "items/tespih/variant-gumus-base.webp",
+          "base2x": "items/tespih/variant-gumus-base@2x.webp",
+          "maskTint": "items/tespih/variant-gumus-mask-tint.webp",
+          "maskTint2x": "items/tespih/variant-gumus-mask-tint@2x.webp",
+          "maskPattern": "items/tespih/variant-gumus-mask-pattern.webp",
+          "maskPattern2x": "items/tespih/variant-gumus-mask-pattern@2x.webp",
+          "shadow": "items/tespih/variant-gumus-shadow.webp",
+          "shadow2x": "items/tespih/variant-gumus-shadow@2x.webp"
+        },
+        "imame": {
+          "kind": "variant",
+          "base": "items/tespih/variant-imame-base.webp",
+          "base2x": "items/tespih/variant-imame-base@2x.webp",
+          "maskTint": "items/tespih/variant-imame-mask-tint.webp",
+          "maskTint2x": "items/tespih/variant-imame-mask-tint@2x.webp",
+          "maskPattern": "items/tespih/variant-imame-mask-pattern.webp",
+          "maskPattern2x": "items/tespih/variant-imame-mask-pattern@2x.webp",
+          "shadow": "items/tespih/variant-imame-shadow.webp",
+          "shadow2x": "items/tespih/variant-imame-shadow@2x.webp"
+        }
+      }
+    },
+    "nazarlik": {
+      "type": "nazarlik",
+      "base": "items/nazarlik/base.webp",
+      "base2x": "items/nazarlik/base@2x.webp",
+      "maskTint": "items/nazarlik/mask-tint.webp",
+      "maskTint2x": "items/nazarlik/mask-tint@2x.webp",
+      "maskPattern": "items/nazarlik/mask-pattern.webp",
+      "maskPattern2x": "items/nazarlik/mask-pattern@2x.webp",
+      "shadow": "items/nazarlik/shadow.webp",
+      "shadow2x": "items/nazarlik/shadow@2x.webp",
+      "attrs": {
+        "boncuk": {
+          "1x": "items/nazarlik/attr-boncuk.webp",
+          "2x": "items/nazarlik/attr-boncuk@2x.webp",
+          "kind": "addon"
+        },
+        "puskul": {
+          "1x": "items/nazarlik/attr-puskul.webp",
+          "2x": "items/nazarlik/attr-puskul@2x.webp",
+          "kind": "addon"
+        },
+        "yildizli": {
+          "1x": "items/nazarlik/attr-yildizli.webp",
+          "2x": "items/nazarlik/attr-yildizli@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "boncuk": {
+          "kind": "addon",
+          "srcKey": "boncuk"
+        },
+        "ip": {
+          "kind": "variant",
+          "srcKey": "ip"
+        },
+        "puskul": {
+          "kind": "addon",
+          "srcKey": "puskul"
+        },
+        "yildizli": {
+          "kind": "stamp",
+          "srcKey": "yildizli"
+        }
+      },
+      "attrKeyMap": {
+        "boncuk": "boncuk",
+        "ip": "ip",
+        "puskul": "puskul",
+        "yildizli": "yildizli"
+      },
+      "bbox": {
+        "x": 107,
+        "y": 26,
+        "w": 297,
+        "h": 367
+      },
+      "anchor": {
+        "x": 256,
+        "y": 205
+      },
+      "footprintFill": 0.703,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": false,
+      "allowedColors": [
+        "mavi",
+        "lacivert"
+      ],
+      "allowedPatterns": null,
+      "variants": {
+        "ip": {
+          "kind": "variant",
+          "base": "items/nazarlik/variant-ip-base.webp",
+          "base2x": "items/nazarlik/variant-ip-base@2x.webp",
+          "maskTint": "items/nazarlik/variant-ip-mask-tint.webp",
+          "maskTint2x": "items/nazarlik/variant-ip-mask-tint@2x.webp",
+          "maskPattern": "items/nazarlik/variant-ip-mask-pattern.webp",
+          "maskPattern2x": "items/nazarlik/variant-ip-mask-pattern@2x.webp",
+          "shadow": "items/nazarlik/variant-ip-shadow.webp",
+          "shadow2x": "items/nazarlik/variant-ip-shadow@2x.webp"
+        }
+      }
+    },
+    "termos": {
+      "type": "termos",
+      "base": "items/termos/base.webp",
+      "base2x": "items/termos/base@2x.webp",
+      "maskTint": "items/termos/mask-tint.webp",
+      "maskTint2x": "items/termos/mask-tint@2x.webp",
+      "maskPattern": "items/termos/mask-pattern.webp",
+      "maskPattern2x": "items/termos/mask-pattern@2x.webp",
+      "shadow": "items/termos/shadow.webp",
+      "shadow2x": "items/termos/shadow@2x.webp",
+      "attrs": {
+        "kulp": {
+          "1x": "items/termos/attr-kulp.webp",
+          "2x": "items/termos/attr-kulp@2x.webp",
+          "kind": "addon"
+        }
+      },
+      "attrsMeta": {
+        "kulp": {
+          "kind": "addon",
+          "srcKey": "kulp"
+        },
+        "kayis": {
+          "kind": "variant",
+          "srcKey": "kayis"
+        }
+      },
+      "attrKeyMap": {
+        "kulp": "kulp",
+        "kayis": "kayis"
+      },
+      "bbox": {
+        "x": 190,
+        "y": 63,
+        "w": 133,
+        "h": 380
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.723,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "kayis": {
+          "kind": "variant",
+          "base": "items/termos/variant-kayis-base.webp",
+          "base2x": "items/termos/variant-kayis-base@2x.webp",
+          "maskTint": "items/termos/variant-kayis-mask-tint.webp",
+          "maskTint2x": "items/termos/variant-kayis-mask-tint@2x.webp",
+          "maskPattern": "items/termos/variant-kayis-mask-pattern.webp",
+          "maskPattern2x": "items/termos/variant-kayis-mask-pattern@2x.webp",
+          "shadow": "items/termos/variant-kayis-shadow.webp",
+          "shadow2x": "items/termos/variant-kayis-shadow@2x.webp"
+        }
+      }
+    },
+    "cayseti": {
+      "type": "cayseti",
+      "base": "items/cayseti/base.webp",
+      "base2x": "items/cayseti/base@2x.webp",
+      "maskTint": "items/cayseti/mask-tint.webp",
+      "maskTint2x": "items/cayseti/mask-tint@2x.webp",
+      "maskPattern": "items/cayseti/mask-pattern.webp",
+      "maskPattern2x": "items/cayseti/mask-pattern@2x.webp",
+      "shadow": "items/cayseti/shadow.webp",
+      "shadow2x": "items/cayseti/shadow@2x.webp",
+      "attrs": {
+        "altin": {
+          "1x": "items/cayseti/attr-altin.webp",
+          "2x": "items/cayseti/attr-altin@2x.webp",
+          "kind": "stamp"
+        },
+        "desenli": {
+          "1x": "items/cayseti/attr-desenli.webp",
+          "2x": "items/cayseti/attr-desenli@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "altin": {
+          "kind": "stamp",
+          "srcKey": "altın"
+        },
+        "desenli": {
+          "kind": "stamp",
+          "srcKey": "desenli"
+        }
+      },
+      "attrKeyMap": {
+        "altın": "altin",
+        "altin": "altin",
+        "desenli": "desenli"
+      },
+      "bbox": {
+        "x": 84,
+        "y": 64,
+        "w": 344,
+        "h": 390
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.719,
+      "maskTintInteriorWhite": 0.9998,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {}
+    },
+    "kolsaati": {
+      "type": "kolsaati",
+      "base": "items/kolsaati/base.webp",
+      "base2x": "items/kolsaati/base@2x.webp",
+      "maskTint": "items/kolsaati/mask-tint.webp",
+      "maskTint2x": "items/kolsaati/mask-tint@2x.webp",
+      "maskPattern": "items/kolsaati/mask-pattern.webp",
+      "maskPattern2x": "items/kolsaati/mask-pattern@2x.webp",
+      "shadow": "items/kolsaati/shadow.webp",
+      "shadow2x": "items/kolsaati/shadow@2x.webp",
+      "attrs": {},
+      "attrsMeta": {
+        "dijital": {
+          "kind": "variant",
+          "srcKey": "dijital"
+        },
+        "deri": {
+          "kind": "variant",
+          "srcKey": "deri"
+        }
+      },
+      "attrKeyMap": {
+        "dijital": "dijital",
+        "deri": "deri"
+      },
+      "bbox": {
+        "x": 129,
+        "y": 64,
+        "w": 254,
+        "h": 385
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.721,
+      "maskTintInteriorWhite": 0.9995,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "deri": {
+          "kind": "variant",
+          "base": "items/kolsaati/variant-deri-base.webp",
+          "base2x": "items/kolsaati/variant-deri-base@2x.webp",
+          "maskTint": "items/kolsaati/variant-deri-mask-tint.webp",
+          "maskTint2x": "items/kolsaati/variant-deri-mask-tint@2x.webp",
+          "maskPattern": "items/kolsaati/variant-deri-mask-pattern.webp",
+          "maskPattern2x": "items/kolsaati/variant-deri-mask-pattern@2x.webp",
+          "shadow": "items/kolsaati/variant-deri-shadow.webp",
+          "shadow2x": "items/kolsaati/variant-deri-shadow@2x.webp"
+        },
+        "dijital": {
+          "kind": "variant",
+          "base": "items/kolsaati/variant-dijital-base.webp",
+          "base2x": "items/kolsaati/variant-dijital-base@2x.webp",
+          "maskTint": "items/kolsaati/variant-dijital-mask-tint.webp",
+          "maskTint2x": "items/kolsaati/variant-dijital-mask-tint@2x.webp",
+          "maskPattern": "items/kolsaati/variant-dijital-mask-pattern.webp",
+          "maskPattern2x": "items/kolsaati/variant-dijital-mask-pattern@2x.webp",
+          "shadow": "items/kolsaati/variant-dijital-shadow.webp",
+          "shadow2x": "items/kolsaati/variant-dijital-shadow@2x.webp"
+        }
+      }
+    },
+    "bere": {
+      "type": "bere",
+      "base": "items/bere/base.webp",
+      "base2x": "items/bere/base@2x.webp",
+      "maskTint": "items/bere/mask-tint.webp",
+      "maskTint2x": "items/bere/mask-tint@2x.webp",
+      "maskPattern": "items/bere/mask-pattern.webp",
+      "maskPattern2x": "items/bere/mask-pattern@2x.webp",
+      "shadow": "items/bere/shadow.webp",
+      "shadow2x": "items/bere/shadow@2x.webp",
+      "attrs": {},
+      "attrsMeta": {
+        "ponpon": {
+          "kind": "variant",
+          "srcKey": "ponpon"
+        },
+        "katlamali": {
+          "kind": "variant",
+          "srcKey": "katlamalı"
+        }
+      },
+      "attrKeyMap": {
+        "ponpon": "ponpon",
+        "katlamalı": "katlamali",
+        "katlamali": "katlamali"
+      },
+      "bbox": {
+        "x": 80,
+        "y": 63,
+        "w": 351,
+        "h": 391
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.721,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "katlamali": {
+          "kind": "variant",
+          "base": "items/bere/variant-katlamali-base.webp",
+          "base2x": "items/bere/variant-katlamali-base@2x.webp",
+          "maskTint": "items/bere/variant-katlamali-mask-tint.webp",
+          "maskTint2x": "items/bere/variant-katlamali-mask-tint@2x.webp",
+          "maskPattern": "items/bere/variant-katlamali-mask-pattern.webp",
+          "maskPattern2x": "items/bere/variant-katlamali-mask-pattern@2x.webp",
+          "shadow": "items/bere/variant-katlamali-shadow.webp",
+          "shadow2x": "items/bere/variant-katlamali-shadow@2x.webp"
+        },
+        "ponpon": {
+          "kind": "variant",
+          "base": "items/bere/variant-ponpon-base.webp",
+          "base2x": "items/bere/variant-ponpon-base@2x.webp",
+          "maskTint": "items/bere/variant-ponpon-mask-tint.webp",
+          "maskTint2x": "items/bere/variant-ponpon-mask-tint@2x.webp",
+          "maskPattern": "items/bere/variant-ponpon-mask-pattern.webp",
+          "maskPattern2x": "items/bere/variant-ponpon-mask-pattern@2x.webp",
+          "shadow": "items/bere/variant-ponpon-shadow.webp",
+          "shadow2x": "items/bere/variant-ponpon-shadow@2x.webp"
+        }
+      }
+    },
+    "cantasirt": {
+      "type": "cantasirt",
+      "base": "items/cantasirt/base.webp",
+      "base2x": "items/cantasirt/base@2x.webp",
+      "maskTint": "items/cantasirt/mask-tint.webp",
+      "maskTint2x": "items/cantasirt/mask-tint@2x.webp",
+      "maskPattern": "items/cantasirt/mask-pattern.webp",
+      "maskPattern2x": "items/cantasirt/mask-pattern@2x.webp",
+      "shadow": "items/cantasirt/shadow.webp",
+      "shadow2x": "items/cantasirt/shadow@2x.webp",
+      "attrs": {
+        "fermuar": {
+          "1x": "items/cantasirt/attr-fermuar.webp",
+          "2x": "items/cantasirt/attr-fermuar@2x.webp",
+          "kind": "stamp"
+        },
+        "yama": {
+          "1x": "items/cantasirt/attr-yama.webp",
+          "2x": "items/cantasirt/attr-yama@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "yama": {
+          "kind": "stamp",
+          "srcKey": "yama"
+        },
+        "fermuar": {
+          "kind": "stamp",
+          "srcKey": "fermuar"
+        },
+        "kirik_aski": {
+          "kind": "variant",
+          "srcKey": "kırık_askı"
+        }
+      },
+      "attrKeyMap": {
+        "yama": "yama",
+        "fermuar": "fermuar",
+        "kırık_askı": "kirik_aski",
+        "kirik_aski": "kirik_aski"
+      },
+      "bbox": {
+        "x": 112,
+        "y": 64,
+        "w": 289,
+        "h": 386
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.721,
+      "maskTintInteriorWhite": 0.9971,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "kirik_aski": {
+          "kind": "variant",
+          "base": "items/cantasirt/variant-kirik_aski-base.webp",
+          "base2x": "items/cantasirt/variant-kirik_aski-base@2x.webp",
+          "maskTint": "items/cantasirt/variant-kirik_aski-mask-tint.webp",
+          "maskTint2x": "items/cantasirt/variant-kirik_aski-mask-tint@2x.webp",
+          "maskPattern": "items/cantasirt/variant-kirik_aski-mask-pattern.webp",
+          "maskPattern2x": "items/cantasirt/variant-kirik_aski-mask-pattern@2x.webp",
+          "shadow": "items/cantasirt/variant-kirik_aski-shadow.webp",
+          "shadow2x": "items/cantasirt/variant-kirik_aski-shadow@2x.webp"
+        }
+      }
+    },
+    "ayakkabi": {
+      "type": "ayakkabi",
+      "base": "items/ayakkabi/base.webp",
+      "base2x": "items/ayakkabi/base@2x.webp",
+      "maskTint": "items/ayakkabi/mask-tint.webp",
+      "maskTint2x": "items/ayakkabi/mask-tint@2x.webp",
+      "maskPattern": "items/ayakkabi/mask-pattern.webp",
+      "maskPattern2x": "items/ayakkabi/mask-pattern@2x.webp",
+      "shadow": "items/ayakkabi/shadow.webp",
+      "shadow2x": "items/ayakkabi/shadow@2x.webp",
+      "attrs": {
+        "isikli": {
+          "1x": "items/ayakkabi/attr-isikli.webp",
+          "2x": "items/ayakkabi/attr-isikli@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "bagcikli": {
+          "kind": "variant",
+          "srcKey": "bağcıklı"
+        },
+        "cirtli": {
+          "kind": "variant",
+          "srcKey": "cirtli"
+        },
+        "isikli": {
+          "kind": "stamp",
+          "srcKey": "ışıklı"
+        }
+      },
+      "attrKeyMap": {
+        "bağcıklı": "bagcikli",
+        "bagcikli": "bagcikli",
+        "cirtli": "cirtli",
+        "ışıklı": "isikli",
+        "isikli": "isikli"
+      },
+      "bbox": {
+        "x": 72,
+        "y": 111,
+        "w": 369,
+        "h": 297
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.721,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "bagcikli": {
+          "kind": "variant",
+          "base": "items/ayakkabi/variant-bagcikli-base.webp",
+          "base2x": "items/ayakkabi/variant-bagcikli-base@2x.webp",
+          "maskTint": "items/ayakkabi/variant-bagcikli-mask-tint.webp",
+          "maskTint2x": "items/ayakkabi/variant-bagcikli-mask-tint@2x.webp",
+          "maskPattern": "items/ayakkabi/variant-bagcikli-mask-pattern.webp",
+          "maskPattern2x": "items/ayakkabi/variant-bagcikli-mask-pattern@2x.webp",
+          "shadow": "items/ayakkabi/variant-bagcikli-shadow.webp",
+          "shadow2x": "items/ayakkabi/variant-bagcikli-shadow@2x.webp"
+        },
+        "cirtli": {
+          "kind": "variant",
+          "base": "items/ayakkabi/variant-cirtli-base.webp",
+          "base2x": "items/ayakkabi/variant-cirtli-base@2x.webp",
+          "maskTint": "items/ayakkabi/variant-cirtli-mask-tint.webp",
+          "maskTint2x": "items/ayakkabi/variant-cirtli-mask-tint@2x.webp",
+          "maskPattern": "items/ayakkabi/variant-cirtli-mask-pattern.webp",
+          "maskPattern2x": "items/ayakkabi/variant-cirtli-mask-pattern@2x.webp",
+          "shadow": "items/ayakkabi/variant-cirtli-shadow.webp",
+          "shadow2x": "items/ayakkabi/variant-cirtli-shadow@2x.webp"
+        }
+      }
+    },
+    "yelpaze": {
+      "type": "yelpaze",
+      "base": "items/yelpaze/base.webp",
+      "base2x": "items/yelpaze/base@2x.webp",
+      "maskTint": "items/yelpaze/mask-tint.webp",
+      "maskTint2x": "items/yelpaze/mask-tint@2x.webp",
+      "maskPattern": "items/yelpaze/mask-pattern.webp",
+      "maskPattern2x": "items/yelpaze/mask-pattern@2x.webp",
+      "shadow": "items/yelpaze/shadow.webp",
+      "shadow2x": "items/yelpaze/shadow@2x.webp",
+      "attrs": {
+        "altin": {
+          "1x": "items/yelpaze/attr-altin.webp",
+          "2x": "items/yelpaze/attr-altin@2x.webp",
+          "kind": "stamp"
+        },
+        "desenli": {
+          "1x": "items/yelpaze/attr-desenli.webp",
+          "2x": "items/yelpaze/attr-desenli@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "desenli": {
+          "kind": "stamp",
+          "srcKey": "desenli"
+        },
+        "altin": {
+          "kind": "stamp",
+          "srcKey": "altın"
+        }
+      },
+      "attrKeyMap": {
+        "desenli": "desenli",
+        "altın": "altin",
+        "altin": "altin"
+      },
+      "bbox": {
+        "x": 72,
+        "y": 122,
+        "w": 369,
+        "h": 275
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.721,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {}
+    },
+    "simit": {
+      "type": "simit",
+      "base": "items/simit/base.webp",
+      "base2x": "items/simit/base@2x.webp",
+      "maskTint": "items/simit/mask-tint.webp",
+      "maskTint2x": "items/simit/mask-tint@2x.webp",
+      "maskPattern": "items/simit/mask-pattern.webp",
+      "maskPattern2x": "items/simit/mask-pattern@2x.webp",
+      "shadow": "items/simit/shadow.webp",
+      "shadow2x": "items/simit/shadow@2x.webp",
+      "attrs": {
+        "susamli": {
+          "1x": "items/simit/attr-susamli.webp",
+          "2x": "items/simit/attr-susamli@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "susamli": {
+          "kind": "stamp",
+          "srcKey": "susamli"
+        },
+        "isirilmis": {
+          "kind": "variant",
+          "srcKey": "isirilmis"
+        },
+        "kagitli": {
+          "kind": "variant",
+          "srcKey": "kagitli"
+        },
+        "yarim": {
+          "kind": "variant",
+          "srcKey": "yarim"
+        }
+      },
+      "attrKeyMap": {
+        "susamli": "susamli",
+        "isirilmis": "isirilmis",
+        "kagitli": "kagitli",
+        "yarim": "yarim"
+      },
+      "bbox": {
+        "x": 64,
+        "y": 86,
+        "w": 384,
+        "h": 336
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.723,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": false,
+      "patternable": false,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "isirilmis": {
+          "kind": "variant",
+          "base": "items/simit/variant-isirilmis-base.webp",
+          "base2x": "items/simit/variant-isirilmis-base@2x.webp",
+          "shadow": "items/simit/variant-isirilmis-shadow.webp",
+          "shadow2x": "items/simit/variant-isirilmis-shadow@2x.webp"
+        },
+        "kagitli": {
+          "kind": "variant",
+          "base": "items/simit/variant-kagitli-base.webp",
+          "base2x": "items/simit/variant-kagitli-base@2x.webp",
+          "shadow": "items/simit/variant-kagitli-shadow.webp",
+          "shadow2x": "items/simit/variant-kagitli-shadow@2x.webp"
+        },
+        "yarim": {
+          "kind": "variant",
+          "base": "items/simit/variant-yarim-base.webp",
+          "base2x": "items/simit/variant-yarim-base@2x.webp",
+          "shadow": "items/simit/variant-yarim-shadow.webp",
+          "shadow2x": "items/simit/variant-yarim-shadow@2x.webp"
+        }
+      }
+    },
+    "caybardagi": {
+      "type": "caybardagi",
+      "base": "items/caybardagi/base.webp",
+      "base2x": "items/caybardagi/base@2x.webp",
+      "maskTint": "items/caybardagi/mask-tint.webp",
+      "maskTint2x": "items/caybardagi/mask-tint@2x.webp",
+      "maskPattern": "items/caybardagi/mask-pattern.webp",
+      "maskPattern2x": "items/caybardagi/mask-pattern@2x.webp",
+      "shadow": "items/caybardagi/shadow.webp",
+      "shadow2x": "items/caybardagi/shadow@2x.webp",
+      "attrs": {
+        "dolu": {
+          "1x": "items/caybardagi/attr-dolu.webp",
+          "2x": "items/caybardagi/attr-dolu@2x.webp",
+          "kind": "stamp"
+        },
+        "yaldizli": {
+          "1x": "items/caybardagi/attr-yaldizli.webp",
+          "2x": "items/caybardagi/attr-yaldizli@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "dolu": {
+          "kind": "stamp",
+          "srcKey": "dolu"
+        },
+        "tabakli": {
+          "kind": "variant",
+          "srcKey": "tabakli"
+        },
+        "kasikli": {
+          "kind": "variant",
+          "srcKey": "kasikli"
+        },
+        "yaldizli": {
+          "kind": "stamp",
+          "srcKey": "yaldizli"
+        }
+      },
+      "attrKeyMap": {
+        "dolu": "dolu",
+        "tabakli": "tabakli",
+        "kasikli": "kasikli",
+        "yaldizli": "yaldizli"
+      },
+      "bbox": {
+        "x": 146,
+        "y": 65,
+        "w": 220,
+        "h": 382
+      },
+      "anchor": {
+        "x": 256,
+        "y": 249
+      },
+      "footprintFill": 0.719,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": false,
+      "patternable": false,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "kasikli": {
+          "kind": "variant",
+          "base": "items/caybardagi/variant-kasikli-base.webp",
+          "base2x": "items/caybardagi/variant-kasikli-base@2x.webp",
+          "maskTint": "items/caybardagi/variant-kasikli-mask-tint.webp",
+          "maskTint2x": "items/caybardagi/variant-kasikli-mask-tint@2x.webp",
+          "maskPattern": "items/caybardagi/variant-kasikli-mask-pattern.webp",
+          "maskPattern2x": "items/caybardagi/variant-kasikli-mask-pattern@2x.webp",
+          "shadow": "items/caybardagi/variant-kasikli-shadow.webp",
+          "shadow2x": "items/caybardagi/variant-kasikli-shadow@2x.webp"
+        },
+        "tabakli": {
+          "kind": "variant",
+          "base": "items/caybardagi/variant-tabakli-base.webp",
+          "base2x": "items/caybardagi/variant-tabakli-base@2x.webp",
+          "maskTint": "items/caybardagi/variant-tabakli-mask-tint.webp",
+          "maskTint2x": "items/caybardagi/variant-tabakli-mask-tint@2x.webp",
+          "maskPattern": "items/caybardagi/variant-tabakli-mask-pattern.webp",
+          "maskPattern2x": "items/caybardagi/variant-tabakli-mask-pattern@2x.webp",
+          "shadow": "items/caybardagi/variant-tabakli-shadow.webp",
+          "shadow2x": "items/caybardagi/variant-tabakli-shadow@2x.webp"
+        }
+      }
+    },
+    "mendil": {
+      "type": "mendil",
+      "base": "items/mendil/base.webp",
+      "base2x": "items/mendil/base@2x.webp",
+      "maskTint": "items/mendil/mask-tint.webp",
+      "maskTint2x": "items/mendil/mask-tint@2x.webp",
+      "maskPattern": "items/mendil/mask-pattern.webp",
+      "maskPattern2x": "items/mendil/mask-pattern@2x.webp",
+      "shadow": "items/mendil/shadow.webp",
+      "shadow2x": "items/mendil/shadow@2x.webp",
+      "attrs": {
+        "nakisli": {
+          "1x": "items/mendil/attr-nakisli.webp",
+          "2x": "items/mendil/attr-nakisli@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "nakisli": {
+          "kind": "stamp",
+          "srcKey": "nakışlı"
+        },
+        "katli": {
+          "kind": "variant",
+          "srcKey": "katlı"
+        }
+      },
+      "attrKeyMap": {
+        "nakışlı": "nakisli",
+        "nakisli": "nakisli",
+        "katlı": "katli",
+        "katli": "katli"
+      },
+      "bbox": {
+        "x": 72,
+        "y": 92,
+        "w": 369,
+        "h": 336
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.721,
+      "maskTintInteriorWhite": 0.9984,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "katli": {
+          "kind": "variant",
+          "base": "items/mendil/variant-katli-base.webp",
+          "base2x": "items/mendil/variant-katli-base@2x.webp",
+          "maskTint": "items/mendil/variant-katli-mask-tint.webp",
+          "maskTint2x": "items/mendil/variant-katli-mask-tint@2x.webp",
+          "maskPattern": "items/mendil/variant-katli-mask-pattern.webp",
+          "maskPattern2x": "items/mendil/variant-katli-mask-pattern@2x.webp",
+          "shadow": "items/mendil/variant-katli-shadow.webp",
+          "shadow2x": "items/mendil/variant-katli-shadow@2x.webp"
+        }
+      }
+    },
+    "canta": {
+      "type": "canta",
+      "base": "items/canta/base.webp",
+      "base2x": "items/canta/base@2x.webp",
+      "maskTint": "items/canta/mask-tint.webp",
+      "maskTint2x": "items/canta/mask-tint@2x.webp",
+      "maskPattern": "items/canta/mask-pattern.webp",
+      "maskPattern2x": "items/canta/mask-pattern@2x.webp",
+      "shadow": "items/canta/shadow.webp",
+      "shadow2x": "items/canta/shadow@2x.webp",
+      "attrs": {},
+      "attrsMeta": {
+        "zincir": {
+          "kind": "variant",
+          "srcKey": "zincir"
+        },
+        "puskul": {
+          "kind": "variant",
+          "srcKey": "püskül"
+        }
+      },
+      "attrKeyMap": {
+        "zincir": "zincir",
+        "püskül": "puskul",
+        "puskul": "puskul"
+      },
+      "bbox": {
+        "x": 110,
+        "y": 63,
+        "w": 292,
+        "h": 387
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.721,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "puskul": {
+          "kind": "variant",
+          "base": "items/canta/variant-puskul-base.webp",
+          "base2x": "items/canta/variant-puskul-base@2x.webp",
+          "maskTint": "items/canta/variant-puskul-mask-tint.webp",
+          "maskTint2x": "items/canta/variant-puskul-mask-tint@2x.webp",
+          "maskPattern": "items/canta/variant-puskul-mask-pattern.webp",
+          "maskPattern2x": "items/canta/variant-puskul-mask-pattern@2x.webp",
+          "shadow": "items/canta/variant-puskul-shadow.webp",
+          "shadow2x": "items/canta/variant-puskul-shadow@2x.webp"
+        },
+        "zincir": {
+          "kind": "variant",
+          "base": "items/canta/variant-zincir-base.webp",
+          "base2x": "items/canta/variant-zincir-base@2x.webp",
+          "maskTint": "items/canta/variant-zincir-mask-tint.webp",
+          "maskTint2x": "items/canta/variant-zincir-mask-tint@2x.webp",
+          "maskPattern": "items/canta/variant-zincir-mask-pattern.webp",
+          "maskPattern2x": "items/canta/variant-zincir-mask-pattern@2x.webp",
+          "shadow": "items/canta/variant-zincir-shadow.webp",
+          "shadow2x": "items/canta/variant-zincir-shadow@2x.webp"
+        }
+      }
+    },
+    "biskuvikutusu": {
+      "type": "biskuvikutusu",
+      "base": "items/biskuvikutusu/base.webp",
+      "base2x": "items/biskuvikutusu/base@2x.webp",
+      "maskTint": "items/biskuvikutusu/mask-tint.webp",
+      "maskTint2x": "items/biskuvikutusu/mask-tint@2x.webp",
+      "maskPattern": "items/biskuvikutusu/mask-pattern.webp",
+      "maskPattern2x": "items/biskuvikutusu/mask-pattern@2x.webp",
+      "shadow": "items/biskuvikutusu/shadow.webp",
+      "shadow2x": "items/biskuvikutusu/shadow@2x.webp",
+      "attrs": {
+        "etiket": {
+          "1x": "items/biskuvikutusu/attr-etiket.webp",
+          "2x": "items/biskuvikutusu/attr-etiket@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "etiket": {
+          "kind": "stamp",
+          "srcKey": "etiket"
+        },
+        "acik": {
+          "kind": "variant",
+          "srcKey": "açık"
+        }
+      },
+      "attrKeyMap": {
+        "etiket": "etiket",
+        "açık": "acik",
+        "acik": "acik"
+      },
+      "bbox": {
+        "x": 72,
+        "y": 90,
+        "w": 368,
+        "h": 340
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.719,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "acik": {
+          "kind": "variant",
+          "base": "items/biskuvikutusu/variant-acik-base.webp",
+          "base2x": "items/biskuvikutusu/variant-acik-base@2x.webp",
+          "maskTint": "items/biskuvikutusu/variant-acik-mask-tint.webp",
+          "maskTint2x": "items/biskuvikutusu/variant-acik-mask-tint@2x.webp",
+          "maskPattern": "items/biskuvikutusu/variant-acik-mask-pattern.webp",
+          "maskPattern2x": "items/biskuvikutusu/variant-acik-mask-pattern@2x.webp",
+          "shadow": "items/biskuvikutusu/variant-acik-shadow.webp",
+          "shadow2x": "items/biskuvikutusu/variant-acik-shadow@2x.webp"
+        }
+      }
+    },
+    "saksi": {
+      "type": "saksi",
+      "base": "items/saksi/base.webp",
+      "base2x": "items/saksi/base@2x.webp",
+      "maskTint": "items/saksi/mask-tint.webp",
+      "maskTint2x": "items/saksi/mask-tint@2x.webp",
+      "maskPattern": "items/saksi/mask-pattern.webp",
+      "maskPattern2x": "items/saksi/mask-pattern@2x.webp",
+      "shadow": "items/saksi/shadow.webp",
+      "shadow2x": "items/saksi/shadow@2x.webp",
+      "attrs": {},
+      "attrsMeta": {
+        "kaktus": {
+          "kind": "variant",
+          "srcKey": "kaktüs"
+        },
+        "cicekli": {
+          "kind": "variant",
+          "srcKey": "çiçekli"
+        }
+      },
+      "attrKeyMap": {
+        "kaktüs": "kaktus",
+        "kaktus": "kaktus",
+        "çiçekli": "cicekli",
+        "cicekli": "cicekli"
+      },
+      "bbox": {
+        "x": 72,
+        "y": 67,
+        "w": 368,
+        "h": 384
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.719,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "cicekli": {
+          "kind": "variant",
+          "base": "items/saksi/variant-cicekli-base.webp",
+          "base2x": "items/saksi/variant-cicekli-base@2x.webp",
+          "maskTint": "items/saksi/variant-cicekli-mask-tint.webp",
+          "maskTint2x": "items/saksi/variant-cicekli-mask-tint@2x.webp",
+          "maskPattern": "items/saksi/variant-cicekli-mask-pattern.webp",
+          "maskPattern2x": "items/saksi/variant-cicekli-mask-pattern@2x.webp",
+          "shadow": "items/saksi/variant-cicekli-shadow.webp",
+          "shadow2x": "items/saksi/variant-cicekli-shadow@2x.webp"
+        },
+        "kaktus": {
+          "kind": "variant",
+          "base": "items/saksi/variant-kaktus-base.webp",
+          "base2x": "items/saksi/variant-kaktus-base@2x.webp",
+          "maskTint": "items/saksi/variant-kaktus-mask-tint.webp",
+          "maskTint2x": "items/saksi/variant-kaktus-mask-tint@2x.webp",
+          "maskPattern": "items/saksi/variant-kaktus-mask-pattern.webp",
+          "maskPattern2x": "items/saksi/variant-kaktus-mask-pattern@2x.webp",
+          "shadow": "items/saksi/variant-kaktus-shadow.webp",
+          "shadow2x": "items/saksi/variant-kaktus-shadow@2x.webp"
+        }
+      }
+    },
+    "mum": {
+      "type": "mum",
+      "base": "items/mum/base.webp",
+      "base2x": "items/mum/base@2x.webp",
+      "maskTint": "items/mum/mask-tint.webp",
+      "maskTint2x": "items/mum/mask-tint@2x.webp",
+      "maskPattern": "items/mum/mask-pattern.webp",
+      "maskPattern2x": "items/mum/mask-pattern@2x.webp",
+      "shadow": "items/mum/shadow.webp",
+      "shadow2x": "items/mum/shadow@2x.webp",
+      "attrs": {
+        "kokulu": {
+          "1x": "items/mum/attr-kokulu.webp",
+          "2x": "items/mum/attr-kokulu@2x.webp",
+          "kind": "stamp"
+        }
+      },
+      "attrsMeta": {
+        "sonuk": {
+          "kind": "variant",
+          "srcKey": "sönük"
+        },
+        "kokulu": {
+          "kind": "stamp",
+          "srcKey": "kokulu"
+        }
+      },
+      "attrKeyMap": {
+        "sönük": "sonuk",
+        "sonuk": "sonuk",
+        "kokulu": "kokulu"
+      },
+      "bbox": {
+        "x": 166,
+        "y": 64,
+        "w": 180,
+        "h": 381
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.721,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {
+        "sonuk": {
+          "kind": "variant",
+          "base": "items/mum/variant-sonuk-base.webp",
+          "base2x": "items/mum/variant-sonuk-base@2x.webp",
+          "maskTint": "items/mum/variant-sonuk-mask-tint.webp",
+          "maskTint2x": "items/mum/variant-sonuk-mask-tint@2x.webp",
+          "maskPattern": "items/mum/variant-sonuk-mask-pattern.webp",
+          "maskPattern2x": "items/mum/variant-sonuk-mask-pattern@2x.webp",
+          "shadow": "items/mum/variant-sonuk-shadow.webp",
+          "shadow2x": "items/mum/variant-sonuk-shadow@2x.webp"
+        }
+      }
+    },
+    "sal": {
+      "type": "sal",
+      "base": "items/sal/base.webp",
+      "base2x": "items/sal/base@2x.webp",
+      "maskTint": "items/sal/mask-tint.webp",
+      "maskTint2x": "items/sal/mask-tint@2x.webp",
+      "maskPattern": "items/sal/mask-pattern.webp",
+      "maskPattern2x": "items/sal/mask-pattern@2x.webp",
+      "shadow": "items/sal/shadow.webp",
+      "shadow2x": "items/sal/shadow@2x.webp",
+      "attrs": {
+        "desenli": {
+          "1x": "items/sal/attr-desenli.webp",
+          "2x": "items/sal/attr-desenli@2x.webp",
+          "kind": "stamp"
+        },
+        "puskul": {
+          "1x": "items/sal/attr-puskul.webp",
+          "2x": "items/sal/attr-puskul@2x.webp",
+          "kind": "addon"
+        }
+      },
+      "attrsMeta": {
+        "puskul": {
+          "kind": "addon",
+          "srcKey": "püskül"
+        },
+        "desenli": {
+          "kind": "stamp",
+          "srcKey": "desenli"
+        }
+      },
+      "attrKeyMap": {
+        "püskül": "puskul",
+        "puskul": "puskul",
+        "desenli": "desenli"
+      },
+      "bbox": {
+        "x": 87,
+        "y": 64,
+        "w": 338,
+        "h": 390
+      },
+      "anchor": {
+        "x": 256,
+        "y": 248
+      },
+      "footprintFill": 0.719,
+      "maskTintInteriorWhite": 1,
+      "status": "ready",
+      "tintable": true,
+      "patternable": true,
+      "allowedColors": null,
+      "allowedPatterns": null,
+      "variants": {}
+    }
+  },
+  "characters": {
+    "acele_genc": {
+      "id": "acele_genc",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/acele_genc/body.webp",
+          "2x": "chars/acele_genc/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/acele_genc/head.webp",
+          "2x": "chars/acele_genc/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/acele_genc/eyes-neutral.webp",
+            "2x": "chars/acele_genc/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/acele_genc/eyes-happy.webp",
+            "2x": "chars/acele_genc/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/acele_genc/eyes-annoyed.webp",
+            "2x": "chars/acele_genc/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/acele_genc/eyes-suspicious.webp",
+            "2x": "chars/acele_genc/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/acele_genc/mouth-neutral.webp",
+            "2x": "chars/acele_genc/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/acele_genc/mouth-happy.webp",
+            "2x": "chars/acele_genc/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/acele_genc/mouth-annoyed.webp",
+            "2x": "chars/acele_genc/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/acele_genc/mouth-suspicious.webp",
+            "2x": "chars/acele_genc/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/acele_genc/full-neutral.webp",
+          "2x": "chars/acele_genc/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/acele_genc/full-happy.webp",
+          "2x": "chars/acele_genc/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/acele_genc/full-annoyed.webp",
+          "2x": "chars/acele_genc/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/acele_genc/full-suspicious.webp",
+          "2x": "chars/acele_genc/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/acele_genc/eyes-blink.webp",
+        "2x": "chars/acele_genc/eyes-blink@2x.webp"
+      }
+    },
+    "ahmet": {
+      "id": "ahmet",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/ahmet/body.webp",
+          "2x": "chars/ahmet/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/ahmet/head.webp",
+          "2x": "chars/ahmet/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/ahmet/eyes-neutral.webp",
+            "2x": "chars/ahmet/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/ahmet/eyes-happy.webp",
+            "2x": "chars/ahmet/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/ahmet/eyes-annoyed.webp",
+            "2x": "chars/ahmet/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/ahmet/eyes-suspicious.webp",
+            "2x": "chars/ahmet/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/ahmet/mouth-neutral.webp",
+            "2x": "chars/ahmet/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/ahmet/mouth-happy.webp",
+            "2x": "chars/ahmet/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/ahmet/mouth-annoyed.webp",
+            "2x": "chars/ahmet/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/ahmet/mouth-suspicious.webp",
+            "2x": "chars/ahmet/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/ahmet/full-neutral.webp",
+          "2x": "chars/ahmet/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/ahmet/full-happy.webp",
+          "2x": "chars/ahmet/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/ahmet/full-annoyed.webp",
+          "2x": "chars/ahmet/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/ahmet/full-suspicious.webp",
+          "2x": "chars/ahmet/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/ahmet/eyes-blink.webp",
+        "2x": "chars/ahmet/eyes-blink@2x.webp"
+      }
+    },
+    "ayse": {
+      "id": "ayse",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/ayse/body.webp",
+          "2x": "chars/ayse/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/ayse/head.webp",
+          "2x": "chars/ayse/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/ayse/eyes-neutral.webp",
+            "2x": "chars/ayse/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/ayse/eyes-happy.webp",
+            "2x": "chars/ayse/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/ayse/eyes-annoyed.webp",
+            "2x": "chars/ayse/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/ayse/eyes-suspicious.webp",
+            "2x": "chars/ayse/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/ayse/mouth-neutral.webp",
+            "2x": "chars/ayse/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/ayse/mouth-happy.webp",
+            "2x": "chars/ayse/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/ayse/mouth-annoyed.webp",
+            "2x": "chars/ayse/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/ayse/mouth-suspicious.webp",
+            "2x": "chars/ayse/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/ayse/full-neutral.webp",
+          "2x": "chars/ayse/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/ayse/full-happy.webp",
+          "2x": "chars/ayse/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/ayse/full-annoyed.webp",
+          "2x": "chars/ayse/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/ayse/full-suspicious.webp",
+          "2x": "chars/ayse/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/ayse/eyes-blink.webp",
+        "2x": "chars/ayse/eyes-blink@2x.webp"
+      }
+    },
+    "can": {
+      "id": "can",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/can/body.webp",
+          "2x": "chars/can/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/can/head.webp",
+          "2x": "chars/can/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/can/eyes-neutral.webp",
+            "2x": "chars/can/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/can/eyes-happy.webp",
+            "2x": "chars/can/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/can/eyes-annoyed.webp",
+            "2x": "chars/can/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/can/eyes-suspicious.webp",
+            "2x": "chars/can/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/can/mouth-neutral.webp",
+            "2x": "chars/can/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/can/mouth-happy.webp",
+            "2x": "chars/can/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/can/mouth-annoyed.webp",
+            "2x": "chars/can/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/can/mouth-suspicious.webp",
+            "2x": "chars/can/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/can/full-neutral.webp",
+          "2x": "chars/can/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/can/full-happy.webp",
+          "2x": "chars/can/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/can/full-annoyed.webp",
+          "2x": "chars/can/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/can/full-suspicious.webp",
+          "2x": "chars/can/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/can/eyes-blink.webp",
+        "2x": "chars/can/eyes-blink@2x.webp"
+      }
+    },
+    "cem": {
+      "id": "cem",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/cem/body.webp",
+          "2x": "chars/cem/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/cem/head.webp",
+          "2x": "chars/cem/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/cem/eyes-neutral.webp",
+            "2x": "chars/cem/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/cem/eyes-happy.webp",
+            "2x": "chars/cem/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/cem/eyes-annoyed.webp",
+            "2x": "chars/cem/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/cem/eyes-suspicious.webp",
+            "2x": "chars/cem/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/cem/mouth-neutral.webp",
+            "2x": "chars/cem/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/cem/mouth-happy.webp",
+            "2x": "chars/cem/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/cem/mouth-annoyed.webp",
+            "2x": "chars/cem/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/cem/mouth-suspicious.webp",
+            "2x": "chars/cem/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/cem/full-neutral.webp",
+          "2x": "chars/cem/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/cem/full-happy.webp",
+          "2x": "chars/cem/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/cem/full-annoyed.webp",
+          "2x": "chars/cem/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/cem/full-suspicious.webp",
+          "2x": "chars/cem/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/cem/eyes-blink.webp",
+        "2x": "chars/cem/eyes-blink@2x.webp"
+      }
+    },
+    "deniz": {
+      "id": "deniz",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/deniz/body.webp",
+          "2x": "chars/deniz/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/deniz/head.webp",
+          "2x": "chars/deniz/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/deniz/eyes-neutral.webp",
+            "2x": "chars/deniz/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/deniz/eyes-happy.webp",
+            "2x": "chars/deniz/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/deniz/eyes-annoyed.webp",
+            "2x": "chars/deniz/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/deniz/eyes-suspicious.webp",
+            "2x": "chars/deniz/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/deniz/mouth-neutral.webp",
+            "2x": "chars/deniz/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/deniz/mouth-happy.webp",
+            "2x": "chars/deniz/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/deniz/mouth-annoyed.webp",
+            "2x": "chars/deniz/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/deniz/mouth-suspicious.webp",
+            "2x": "chars/deniz/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/deniz/full-neutral.webp",
+          "2x": "chars/deniz/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/deniz/full-happy.webp",
+          "2x": "chars/deniz/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/deniz/full-annoyed.webp",
+          "2x": "chars/deniz/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/deniz/full-suspicious.webp",
+          "2x": "chars/deniz/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/deniz/eyes-blink.webp",
+        "2x": "chars/deniz/eyes-blink@2x.webp"
+      }
+    },
+    "elif": {
+      "id": "elif",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/elif/body.webp",
+          "2x": "chars/elif/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/elif/head.webp",
+          "2x": "chars/elif/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/elif/eyes-neutral.webp",
+            "2x": "chars/elif/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/elif/eyes-happy.webp",
+            "2x": "chars/elif/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/elif/eyes-annoyed.webp",
+            "2x": "chars/elif/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/elif/eyes-suspicious.webp",
+            "2x": "chars/elif/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/elif/mouth-neutral.webp",
+            "2x": "chars/elif/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/elif/mouth-happy.webp",
+            "2x": "chars/elif/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/elif/mouth-annoyed.webp",
+            "2x": "chars/elif/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/elif/mouth-suspicious.webp",
+            "2x": "chars/elif/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/elif/full-neutral.webp",
+          "2x": "chars/elif/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/elif/full-happy.webp",
+          "2x": "chars/elif/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/elif/full-annoyed.webp",
+          "2x": "chars/elif/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/elif/full-suspicious.webp",
+          "2x": "chars/elif/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/elif/eyes-blink.webp",
+        "2x": "chars/elif/eyes-blink@2x.webp"
+      }
+    },
+    "fulya": {
+      "id": "fulya",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/fulya/body.webp",
+          "2x": "chars/fulya/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/fulya/head.webp",
+          "2x": "chars/fulya/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/fulya/eyes-neutral.webp",
+            "2x": "chars/fulya/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/fulya/eyes-happy.webp",
+            "2x": "chars/fulya/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/fulya/eyes-annoyed.webp",
+            "2x": "chars/fulya/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/fulya/eyes-suspicious.webp",
+            "2x": "chars/fulya/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/fulya/mouth-neutral.webp",
+            "2x": "chars/fulya/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/fulya/mouth-happy.webp",
+            "2x": "chars/fulya/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/fulya/mouth-annoyed.webp",
+            "2x": "chars/fulya/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/fulya/mouth-suspicious.webp",
+            "2x": "chars/fulya/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/fulya/full-neutral.webp",
+          "2x": "chars/fulya/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/fulya/full-happy.webp",
+          "2x": "chars/fulya/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/fulya/full-annoyed.webp",
+          "2x": "chars/fulya/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/fulya/full-suspicious.webp",
+          "2x": "chars/fulya/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/fulya/eyes-blink.webp",
+        "2x": "chars/fulya/eyes-blink@2x.webp"
+      }
+    },
+    "gozluklu_kadin": {
+      "id": "gozluklu_kadin",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/gozluklu_kadin/body.webp",
+          "2x": "chars/gozluklu_kadin/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/gozluklu_kadin/head.webp",
+          "2x": "chars/gozluklu_kadin/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/gozluklu_kadin/eyes-neutral.webp",
+            "2x": "chars/gozluklu_kadin/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/gozluklu_kadin/eyes-happy.webp",
+            "2x": "chars/gozluklu_kadin/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/gozluklu_kadin/eyes-annoyed.webp",
+            "2x": "chars/gozluklu_kadin/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/gozluklu_kadin/eyes-suspicious.webp",
+            "2x": "chars/gozluklu_kadin/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/gozluklu_kadin/mouth-neutral.webp",
+            "2x": "chars/gozluklu_kadin/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/gozluklu_kadin/mouth-happy.webp",
+            "2x": "chars/gozluklu_kadin/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/gozluklu_kadin/mouth-annoyed.webp",
+            "2x": "chars/gozluklu_kadin/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/gozluklu_kadin/mouth-suspicious.webp",
+            "2x": "chars/gozluklu_kadin/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/gozluklu_kadin/full-neutral.webp",
+          "2x": "chars/gozluklu_kadin/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/gozluklu_kadin/full-happy.webp",
+          "2x": "chars/gozluklu_kadin/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/gozluklu_kadin/full-annoyed.webp",
+          "2x": "chars/gozluklu_kadin/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/gozluklu_kadin/full-suspicious.webp",
+          "2x": "chars/gozluklu_kadin/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/gozluklu_kadin/eyes-blink.webp",
+        "2x": "chars/gozluklu_kadin/eyes-blink@2x.webp"
+      }
+    },
+    "hasan": {
+      "id": "hasan",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/hasan/body.webp",
+          "2x": "chars/hasan/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/hasan/head.webp",
+          "2x": "chars/hasan/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/hasan/eyes-neutral.webp",
+            "2x": "chars/hasan/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/hasan/eyes-happy.webp",
+            "2x": "chars/hasan/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/hasan/eyes-annoyed.webp",
+            "2x": "chars/hasan/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/hasan/eyes-suspicious.webp",
+            "2x": "chars/hasan/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/hasan/mouth-neutral.webp",
+            "2x": "chars/hasan/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/hasan/mouth-happy.webp",
+            "2x": "chars/hasan/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/hasan/mouth-annoyed.webp",
+            "2x": "chars/hasan/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/hasan/mouth-suspicious.webp",
+            "2x": "chars/hasan/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/hasan/full-neutral.webp",
+          "2x": "chars/hasan/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/hasan/full-happy.webp",
+          "2x": "chars/hasan/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/hasan/full-annoyed.webp",
+          "2x": "chars/hasan/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/hasan/full-suspicious.webp",
+          "2x": "chars/hasan/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/hasan/eyes-blink.webp",
+        "2x": "chars/hasan/eyes-blink@2x.webp"
+      }
+    },
+    "hatice": {
+      "id": "hatice",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/hatice/body.webp",
+          "2x": "chars/hatice/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/hatice/head.webp",
+          "2x": "chars/hatice/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/hatice/eyes-neutral.webp",
+            "2x": "chars/hatice/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/hatice/eyes-happy.webp",
+            "2x": "chars/hatice/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/hatice/eyes-annoyed.webp",
+            "2x": "chars/hatice/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/hatice/eyes-suspicious.webp",
+            "2x": "chars/hatice/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/hatice/mouth-neutral.webp",
+            "2x": "chars/hatice/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/hatice/mouth-happy.webp",
+            "2x": "chars/hatice/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/hatice/mouth-annoyed.webp",
+            "2x": "chars/hatice/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/hatice/mouth-suspicious.webp",
+            "2x": "chars/hatice/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/hatice/full-neutral.webp",
+          "2x": "chars/hatice/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/hatice/full-happy.webp",
+          "2x": "chars/hatice/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/hatice/full-annoyed.webp",
+          "2x": "chars/hatice/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/hatice/full-suspicious.webp",
+          "2x": "chars/hatice/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/hatice/eyes-blink.webp",
+        "2x": "chars/hatice/eyes-blink@2x.webp"
+      }
+    },
+    "kemal": {
+      "id": "kemal",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/kemal/body.webp",
+          "2x": "chars/kemal/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/kemal/head.webp",
+          "2x": "chars/kemal/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/kemal/eyes-neutral.webp",
+            "2x": "chars/kemal/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/kemal/eyes-happy.webp",
+            "2x": "chars/kemal/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/kemal/eyes-annoyed.webp",
+            "2x": "chars/kemal/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/kemal/eyes-suspicious.webp",
+            "2x": "chars/kemal/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/kemal/mouth-neutral.webp",
+            "2x": "chars/kemal/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/kemal/mouth-happy.webp",
+            "2x": "chars/kemal/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/kemal/mouth-annoyed.webp",
+            "2x": "chars/kemal/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/kemal/mouth-suspicious.webp",
+            "2x": "chars/kemal/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/kemal/full-neutral.webp",
+          "2x": "chars/kemal/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/kemal/full-happy.webp",
+          "2x": "chars/kemal/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/kemal/full-annoyed.webp",
+          "2x": "chars/kemal/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/kemal/full-suspicious.webp",
+          "2x": "chars/kemal/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/kemal/eyes-blink.webp",
+        "2x": "chars/kemal/eyes-blink@2x.webp"
+      }
+    },
+    "melis": {
+      "id": "melis",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/melis/body.webp",
+          "2x": "chars/melis/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/melis/head.webp",
+          "2x": "chars/melis/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/melis/eyes-neutral.webp",
+            "2x": "chars/melis/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/melis/eyes-happy.webp",
+            "2x": "chars/melis/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/melis/eyes-annoyed.webp",
+            "2x": "chars/melis/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/melis/eyes-suspicious.webp",
+            "2x": "chars/melis/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/melis/mouth-neutral.webp",
+            "2x": "chars/melis/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/melis/mouth-happy.webp",
+            "2x": "chars/melis/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/melis/mouth-annoyed.webp",
+            "2x": "chars/melis/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/melis/mouth-suspicious.webp",
+            "2x": "chars/melis/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/melis/full-neutral.webp",
+          "2x": "chars/melis/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/melis/full-happy.webp",
+          "2x": "chars/melis/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/melis/full-annoyed.webp",
+          "2x": "chars/melis/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/melis/full-suspicious.webp",
+          "2x": "chars/melis/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/melis/eyes-blink.webp",
+        "2x": "chars/melis/eyes-blink@2x.webp"
+      }
+    },
+    "merve": {
+      "id": "merve",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/merve/body.webp",
+          "2x": "chars/merve/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/merve/head.webp",
+          "2x": "chars/merve/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/merve/eyes-neutral.webp",
+            "2x": "chars/merve/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/merve/eyes-happy.webp",
+            "2x": "chars/merve/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/merve/eyes-annoyed.webp",
+            "2x": "chars/merve/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/merve/eyes-suspicious.webp",
+            "2x": "chars/merve/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/merve/mouth-neutral.webp",
+            "2x": "chars/merve/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/merve/mouth-happy.webp",
+            "2x": "chars/merve/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/merve/mouth-annoyed.webp",
+            "2x": "chars/merve/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/merve/mouth-suspicious.webp",
+            "2x": "chars/merve/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/merve/full-neutral.webp",
+          "2x": "chars/merve/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/merve/full-happy.webp",
+          "2x": "chars/merve/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/merve/full-annoyed.webp",
+          "2x": "chars/merve/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/merve/full-suspicious.webp",
+          "2x": "chars/merve/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/merve/eyes-blink.webp",
+        "2x": "chars/merve/eyes-blink@2x.webp"
+      }
+    },
+    "nermin": {
+      "id": "nermin",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/nermin/body.webp",
+          "2x": "chars/nermin/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/nermin/head.webp",
+          "2x": "chars/nermin/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/nermin/eyes-neutral.webp",
+            "2x": "chars/nermin/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/nermin/eyes-happy.webp",
+            "2x": "chars/nermin/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/nermin/eyes-annoyed.webp",
+            "2x": "chars/nermin/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/nermin/eyes-suspicious.webp",
+            "2x": "chars/nermin/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/nermin/mouth-neutral.webp",
+            "2x": "chars/nermin/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/nermin/mouth-happy.webp",
+            "2x": "chars/nermin/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/nermin/mouth-annoyed.webp",
+            "2x": "chars/nermin/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/nermin/mouth-suspicious.webp",
+            "2x": "chars/nermin/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/nermin/full-neutral.webp",
+          "2x": "chars/nermin/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/nermin/full-happy.webp",
+          "2x": "chars/nermin/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/nermin/full-annoyed.webp",
+          "2x": "chars/nermin/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/nermin/full-suspicious.webp",
+          "2x": "chars/nermin/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/nermin/eyes-blink.webp",
+        "2x": "chars/nermin/eyes-blink@2x.webp"
+      }
+    },
+    "oguz": {
+      "id": "oguz",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/oguz/body.webp",
+          "2x": "chars/oguz/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/oguz/head.webp",
+          "2x": "chars/oguz/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/oguz/eyes-neutral.webp",
+            "2x": "chars/oguz/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/oguz/eyes-happy.webp",
+            "2x": "chars/oguz/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/oguz/eyes-annoyed.webp",
+            "2x": "chars/oguz/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/oguz/eyes-suspicious.webp",
+            "2x": "chars/oguz/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/oguz/mouth-neutral.webp",
+            "2x": "chars/oguz/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/oguz/mouth-happy.webp",
+            "2x": "chars/oguz/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/oguz/mouth-annoyed.webp",
+            "2x": "chars/oguz/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/oguz/mouth-suspicious.webp",
+            "2x": "chars/oguz/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/oguz/full-neutral.webp",
+          "2x": "chars/oguz/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/oguz/full-happy.webp",
+          "2x": "chars/oguz/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/oguz/full-annoyed.webp",
+          "2x": "chars/oguz/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/oguz/full-suspicious.webp",
+          "2x": "chars/oguz/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/oguz/eyes-blink.webp",
+        "2x": "chars/oguz/eyes-blink@2x.webp"
+      }
+    },
+    "riza": {
+      "id": "riza",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/riza/body.webp",
+          "2x": "chars/riza/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/riza/head.webp",
+          "2x": "chars/riza/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/riza/eyes-neutral.webp",
+            "2x": "chars/riza/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/riza/eyes-happy.webp",
+            "2x": "chars/riza/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/riza/eyes-annoyed.webp",
+            "2x": "chars/riza/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/riza/eyes-suspicious.webp",
+            "2x": "chars/riza/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/riza/mouth-neutral.webp",
+            "2x": "chars/riza/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/riza/mouth-happy.webp",
+            "2x": "chars/riza/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/riza/mouth-annoyed.webp",
+            "2x": "chars/riza/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/riza/mouth-suspicious.webp",
+            "2x": "chars/riza/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/riza/full-neutral.webp",
+          "2x": "chars/riza/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/riza/full-happy.webp",
+          "2x": "chars/riza/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/riza/full-annoyed.webp",
+          "2x": "chars/riza/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/riza/full-suspicious.webp",
+          "2x": "chars/riza/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/riza/eyes-blink.webp",
+        "2x": "chars/riza/eyes-blink@2x.webp"
+      }
+    },
+    "sapkali_bey": {
+      "id": "sapkali_bey",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/sapkali_bey/body.webp",
+          "2x": "chars/sapkali_bey/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/sapkali_bey/head.webp",
+          "2x": "chars/sapkali_bey/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/sapkali_bey/eyes-neutral.webp",
+            "2x": "chars/sapkali_bey/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/sapkali_bey/eyes-happy.webp",
+            "2x": "chars/sapkali_bey/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/sapkali_bey/eyes-annoyed.webp",
+            "2x": "chars/sapkali_bey/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/sapkali_bey/eyes-suspicious.webp",
+            "2x": "chars/sapkali_bey/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/sapkali_bey/mouth-neutral.webp",
+            "2x": "chars/sapkali_bey/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/sapkali_bey/mouth-happy.webp",
+            "2x": "chars/sapkali_bey/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/sapkali_bey/mouth-annoyed.webp",
+            "2x": "chars/sapkali_bey/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/sapkali_bey/mouth-suspicious.webp",
+            "2x": "chars/sapkali_bey/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/sapkali_bey/full-neutral.webp",
+          "2x": "chars/sapkali_bey/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/sapkali_bey/full-happy.webp",
+          "2x": "chars/sapkali_bey/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/sapkali_bey/full-annoyed.webp",
+          "2x": "chars/sapkali_bey/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/sapkali_bey/full-suspicious.webp",
+          "2x": "chars/sapkali_bey/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/sapkali_bey/eyes-blink.webp",
+        "2x": "chars/sapkali_bey/eyes-blink@2x.webp"
+      }
+    },
+    "selim": {
+      "id": "selim",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/selim/body.webp",
+          "2x": "chars/selim/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/selim/head.webp",
+          "2x": "chars/selim/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/selim/eyes-neutral.webp",
+            "2x": "chars/selim/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/selim/eyes-happy.webp",
+            "2x": "chars/selim/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/selim/eyes-annoyed.webp",
+            "2x": "chars/selim/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/selim/eyes-suspicious.webp",
+            "2x": "chars/selim/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/selim/mouth-neutral.webp",
+            "2x": "chars/selim/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/selim/mouth-happy.webp",
+            "2x": "chars/selim/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/selim/mouth-annoyed.webp",
+            "2x": "chars/selim/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/selim/mouth-suspicious.webp",
+            "2x": "chars/selim/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/selim/full-neutral.webp",
+          "2x": "chars/selim/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/selim/full-happy.webp",
+          "2x": "chars/selim/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/selim/full-annoyed.webp",
+          "2x": "chars/selim/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/selim/full-suspicious.webp",
+          "2x": "chars/selim/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/selim/eyes-blink.webp",
+        "2x": "chars/selim/eyes-blink@2x.webp"
+      }
+    },
+    "yalanci": {
+      "id": "yalanci",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/yalanci/body.webp",
+          "2x": "chars/yalanci/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/yalanci/head.webp",
+          "2x": "chars/yalanci/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/yalanci/eyes-neutral.webp",
+            "2x": "chars/yalanci/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/yalanci/eyes-happy.webp",
+            "2x": "chars/yalanci/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/yalanci/eyes-annoyed.webp",
+            "2x": "chars/yalanci/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/yalanci/eyes-suspicious.webp",
+            "2x": "chars/yalanci/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/yalanci/mouth-neutral.webp",
+            "2x": "chars/yalanci/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/yalanci/mouth-happy.webp",
+            "2x": "chars/yalanci/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/yalanci/mouth-annoyed.webp",
+            "2x": "chars/yalanci/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/yalanci/mouth-suspicious.webp",
+            "2x": "chars/yalanci/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/yalanci/full-neutral.webp",
+          "2x": "chars/yalanci/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/yalanci/full-happy.webp",
+          "2x": "chars/yalanci/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/yalanci/full-annoyed.webp",
+          "2x": "chars/yalanci/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/yalanci/full-suspicious.webp",
+          "2x": "chars/yalanci/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/yalanci/eyes-blink.webp",
+        "2x": "chars/yalanci/eyes-blink@2x.webp"
+      }
+    },
+    "zeynep": {
+      "id": "zeynep",
+      "canvas": 768,
+      "runtime": "layered",
+      "layerOrder": [
+        "body",
+        "head",
+        "eyes",
+        "mouth"
+      ],
+      "layers": {
+        "body": {
+          "1x": "chars/zeynep/body.webp",
+          "2x": "chars/zeynep/body@2x.webp"
+        },
+        "head": {
+          "1x": "chars/zeynep/head.webp",
+          "2x": "chars/zeynep/head@2x.webp"
+        },
+        "eyes": {
+          "neutral": {
+            "1x": "chars/zeynep/eyes-neutral.webp",
+            "2x": "chars/zeynep/eyes-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/zeynep/eyes-happy.webp",
+            "2x": "chars/zeynep/eyes-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/zeynep/eyes-annoyed.webp",
+            "2x": "chars/zeynep/eyes-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/zeynep/eyes-suspicious.webp",
+            "2x": "chars/zeynep/eyes-suspicious@2x.webp"
+          }
+        },
+        "mouth": {
+          "neutral": {
+            "1x": "chars/zeynep/mouth-neutral.webp",
+            "2x": "chars/zeynep/mouth-neutral@2x.webp"
+          },
+          "happy": {
+            "1x": "chars/zeynep/mouth-happy.webp",
+            "2x": "chars/zeynep/mouth-happy@2x.webp"
+          },
+          "annoyed": {
+            "1x": "chars/zeynep/mouth-annoyed.webp",
+            "2x": "chars/zeynep/mouth-annoyed@2x.webp"
+          },
+          "suspicious": {
+            "1x": "chars/zeynep/mouth-suspicious.webp",
+            "2x": "chars/zeynep/mouth-suspicious@2x.webp"
+          }
+        }
+      },
+      "expressions": {
+        "neutral": {
+          "1x": "chars/zeynep/full-neutral.webp",
+          "2x": "chars/zeynep/full-neutral@2x.webp"
+        },
+        "happy": {
+          "1x": "chars/zeynep/full-happy.webp",
+          "2x": "chars/zeynep/full-happy@2x.webp"
+        },
+        "annoyed": {
+          "1x": "chars/zeynep/full-annoyed.webp",
+          "2x": "chars/zeynep/full-annoyed@2x.webp"
+        },
+        "suspicious": {
+          "1x": "chars/zeynep/full-suspicious.webp",
+          "2x": "chars/zeynep/full-suspicious@2x.webp"
+        }
+      },
+      "eyesBlink": {
+        "1x": "chars/zeynep/eyes-blink.webp",
+        "2x": "chars/zeynep/eyes-blink@2x.webp"
+      }
+    }
+  },
+  "backgrounds": {
+    "day": {
+      "id": "day",
+      "flat": "backgrounds/office-day.webp",
+      "flatHalf": "backgrounds/office-day@0.5x.webp",
+      "size": [
+        1170,
+        1200
+      ],
+      "back": "backgrounds/office-day-back.webp",
+      "front": "backgrounds/office-day-front.webp",
+      "counterLipY": 700,
+      "counterTopY": 700,
+      "frontStartY": 686,
+      "visitorAnchor": {
+        "x": 585,
+        "y": 700
+      },
+      "visitorRect": {
+        "x": 420,
+        "y": 430,
+        "w": 330,
+        "h": 270
+      },
+      "stageSafeRect": {
+        "x": 60,
+        "y": 160,
+        "w": 1050,
+        "h": 570
+      },
+      "visitorLight": {
+        "multiply": "#FFFFFF",
+        "strength": 0
+      },
+      "zOrder": [
+        "back",
+        "visitor",
+        "front"
+      ]
+    },
+    "night": {
+      "id": "night",
+      "flat": "backgrounds/office-night.webp",
+      "flatHalf": "backgrounds/office-night@0.5x.webp",
+      "size": [
+        1170,
+        1200
+      ],
+      "back": "backgrounds/office-night-back.webp",
+      "front": "backgrounds/office-night-front.webp",
+      "counterLipY": 700,
+      "counterTopY": 700,
+      "frontStartY": 686,
+      "visitorAnchor": {
+        "x": 585,
+        "y": 700
+      },
+      "visitorRect": {
+        "x": 420,
+        "y": 430,
+        "w": 330,
+        "h": 270
+      },
+      "stageSafeRect": {
+        "x": 60,
+        "y": 160,
+        "w": 1050,
+        "h": 570
+      },
+      "visitorLight": {
+        "multiply": "#67646C",
+        "strength": 1,
+        "rim": {
+          "color": "#FFB060",
+          "side": "left",
+          "opacity": 0.6,
+          "width": 0.15
+        }
+      },
+      "zOrder": [
+        "back",
+        "visitor",
+        "front"
+      ],
+      "optionalLayers": [
+        {
+          "id": "glow",
+          "file": "backgrounds/office-night-glow.webp",
+          "order": "above-front",
+          "blend": "screen",
+          "opacity": 0.2
+        }
+      ]
+    },
+    "festival": {
+      "id": "festival",
+      "flat": "backgrounds/office-festival.webp",
+      "flatHalf": "backgrounds/office-festival@0.5x.webp",
+      "size": [
+        1170,
+        1200
+      ],
+      "back": "backgrounds/office-festival-back.webp",
+      "front": "backgrounds/office-festival-front.webp",
+      "counterLipY": 700,
+      "counterTopY": 700,
+      "frontStartY": 686,
+      "visitorAnchor": {
+        "x": 585,
+        "y": 700
+      },
+      "visitorRect": {
+        "x": 420,
+        "y": 430,
+        "w": 330,
+        "h": 270
+      },
+      "stageSafeRect": {
+        "x": 60,
+        "y": 160,
+        "w": 1050,
+        "h": 570
+      },
+      "visitorLight": {
+        "multiply": "#FFFFFF",
+        "strength": 0
+      },
+      "zOrder": [
+        "back",
+        "visitor",
+        "front"
+      ]
+    },
+    "rainy": {
+      "id": "rainy",
+      "flat": "backgrounds/office-rainy.webp",
+      "flatHalf": "backgrounds/office-rainy@0.5x.webp",
+      "size": [
+        1170,
+        1200
+      ],
+      "back": "backgrounds/office-rainy-back.webp",
+      "front": "backgrounds/office-rainy-front.webp",
+      "counterLipY": 700,
+      "counterTopY": 700,
+      "frontStartY": 686,
+      "visitorAnchor": {
+        "x": 585,
+        "y": 700
+      },
+      "visitorRect": {
+        "x": 420,
+        "y": 430,
+        "w": 330,
+        "h": 270
+      },
+      "stageSafeRect": {
+        "x": 60,
+        "y": 160,
+        "w": 1050,
+        "h": 570
+      },
+      "visitorLight": {
+        "multiply": "#9DABC0",
+        "strength": 1
+      },
+      "zOrder": [
+        "back",
+        "visitor",
+        "front"
+      ]
+    },
+    "tourist": {
+      "id": "tourist",
+      "flat": "backgrounds/office-tourist.webp",
+      "flatHalf": "backgrounds/office-tourist@0.5x.webp",
+      "size": [
+        1170,
+        1200
+      ],
+      "back": "backgrounds/office-tourist-back.webp",
+      "front": "backgrounds/office-tourist-front.webp",
+      "counterLipY": 700,
+      "counterTopY": 700,
+      "frontStartY": 686,
+      "visitorAnchor": {
+        "x": 585,
+        "y": 700
+      },
+      "visitorRect": {
+        "x": 420,
+        "y": 430,
+        "w": 330,
+        "h": 270
+      },
+      "stageSafeRect": {
+        "x": 60,
+        "y": 160,
+        "w": 1050,
+        "h": 570
+      },
+      "visitorLight": {
+        "multiply": "#FFFFFF",
+        "strength": 0
+      },
+      "zOrder": [
+        "back",
+        "visitor",
+        "front"
+      ]
+    },
+    "school": {
+      "id": "school",
+      "flat": "backgrounds/office-school.webp",
+      "flatHalf": "backgrounds/office-school@0.5x.webp",
+      "size": [
+        1170,
+        1200
+      ],
+      "back": "backgrounds/office-school-back.webp",
+      "front": "backgrounds/office-school-front.webp",
+      "counterLipY": 700,
+      "counterTopY": 700,
+      "frontStartY": 686,
+      "visitorAnchor": {
+        "x": 585,
+        "y": 700
+      },
+      "visitorRect": {
+        "x": 420,
+        "y": 430,
+        "w": 330,
+        "h": 270
+      },
+      "stageSafeRect": {
+        "x": 60,
+        "y": 160,
+        "w": 1050,
+        "h": 570
+      },
+      "visitorLight": {
+        "multiply": "#FFFFFF",
+        "strength": 0
+      },
+      "zOrder": [
+        "back",
+        "visitor",
+        "front"
+      ]
+    },
+    "market": {
+      "id": "market",
+      "flat": "backgrounds/office-market.webp",
+      "flatHalf": "backgrounds/office-market@0.5x.webp",
+      "size": [
+        1170,
+        1200
+      ],
+      "back": "backgrounds/office-market-back.webp",
+      "front": "backgrounds/office-market-front.webp",
+      "counterLipY": 700,
+      "counterTopY": 700,
+      "frontStartY": 686,
+      "visitorAnchor": {
+        "x": 585,
+        "y": 700
+      },
+      "visitorRect": {
+        "x": 420,
+        "y": 430,
+        "w": 330,
+        "h": 270
+      },
+      "stageSafeRect": {
+        "x": 60,
+        "y": 160,
+        "w": 1050,
+        "h": 570
+      },
+      "visitorLight": {
+        "multiply": "#FFFFFF",
+        "strength": 0
+      },
+      "zOrder": [
+        "back",
+        "visitor",
+        "front"
+      ]
+    },
+    "workshop": {
+      "id": "workshop",
+      "flat": "backgrounds/office-workshop.webp",
+      "flatHalf": "backgrounds/office-workshop@0.5x.webp",
+      "size": [
+        1170,
+        1200
+      ],
+      "back": "backgrounds/office-workshop-back.webp",
+      "front": "backgrounds/office-workshop-front.webp",
+      "counterLipY": 700,
+      "counterTopY": 700,
+      "frontStartY": 686,
+      "visitorAnchor": {
+        "x": 585,
+        "y": 700
+      },
+      "visitorRect": {
+        "x": 420,
+        "y": 430,
+        "w": 330,
+        "h": 270
+      },
+      "stageSafeRect": {
+        "x": 60,
+        "y": 160,
+        "w": 1050,
+        "h": 570
+      },
+      "visitorLight": {
+        "multiply": "#FFFFFF",
+        "strength": 0
+      },
+      "zOrder": [
+        "back",
+        "visitor",
+        "front"
+      ]
+    },
+    "park": {
+      "id": "park",
+      "flat": "backgrounds/office-park.webp",
+      "flatHalf": "backgrounds/office-park@0.5x.webp",
+      "size": [
+        1170,
+        1200
+      ],
+      "back": "backgrounds/office-park-back.webp",
+      "front": "backgrounds/office-park-front.webp",
+      "counterLipY": 700,
+      "counterTopY": 700,
+      "frontStartY": 686,
+      "visitorAnchor": {
+        "x": 585,
+        "y": 700
+      },
+      "visitorRect": {
+        "x": 420,
+        "y": 430,
+        "w": 330,
+        "h": 270
+      },
+      "stageSafeRect": {
+        "x": 60,
+        "y": 160,
+        "w": 1050,
+        "h": 570
+      },
+      "visitorLight": {
+        "multiply": "#FFFFFF",
+        "strength": 0
+      },
+      "zOrder": [
+        "back",
+        "visitor",
+        "front"
+      ]
+    }
+  },
+  "officeLayout": {
+    "zOrder": [
+      "back",
+      "visitor",
+      "front"
+    ],
+    "description": "Clean-plate offices remapped for stage crops. counterLipY=700, frontStartY=686 (locked all 9). stageSafeRect fits in 1170×585 (2:1) and in a 390:440 cover crop. Visitor bust bottom-centre at visitorAnchor; head+shoulders in visitorRect.",
+    "counterLipY": 700,
+    "counterTopY": 700,
+    "frontStartY": 686,
+    "visitorAnchor": {
+      "x": 585,
+      "y": 700
+    },
+    "visitorRect": {
+      "x": 420,
+      "y": 430,
+      "w": 330,
+      "h": 270
+    },
+    "stageSafeRect": {
+      "x": 60,
+      "y": 160,
+      "w": 1050,
+      "h": 570
+    },
+    "canvas": [
+      1170,
+      1200
+    ],
+    "signage": "Hanging plaque top-left (inside stageSafeRect). Cork upper-right. Centre wall empty.",
+    "visitorScale": {
+      "headFractionOfScene": 0.3,
+      "counterCutFractionOfBust": 0.82,
+      "layers": [
+        "body",
+        "head",
+        "eyes-{expr}",
+        "mouth-{expr}"
+      ]
+    }
+  },
+  "characterRuntime": "layered",
+  "importedFrom": "art/final",
+  "missingTypes": [],
+  "tintTable": "tint-table.json",
+  "tintMode": "luma-contrast",
+  "typePermissions": {
+    "semsiye": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "cuzdan": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "anahtarlik": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "sapka": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "eldiven": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "kitap": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "ayi": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "gozluk": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "atki": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "telefon": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "tespih": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "nazarlik": {
+      "tintable": true,
+      "patternable": false,
+      "allowedColors": [
+        "mavi",
+        "lacivert"
+      ],
+      "status": "ready"
+    },
+    "termos": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "cayseti": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "kolsaati": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "bere": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "cantasirt": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "ayakkabi": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "kulaklik": {
+      "tintable": true,
+      "patternable": true,
+      "status": "stub"
+    },
+    "kalemlik": {
+      "tintable": true,
+      "patternable": true,
+      "status": "stub"
+    },
+    "foto": {
+      "tintable": true,
+      "patternable": true,
+      "status": "stub"
+    },
+    "mektup": {
+      "tintable": true,
+      "patternable": true,
+      "status": "stub"
+    },
+    "yelpaze": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "emzik": {
+      "tintable": true,
+      "patternable": true,
+      "status": "stub"
+    },
+    "radyocik": {
+      "tintable": true,
+      "patternable": true,
+      "status": "stub"
+    },
+    "simit": {
+      "tintable": false,
+      "patternable": false,
+      "status": "ready"
+    },
+    "caybardagi": {
+      "tintable": false,
+      "patternable": false,
+      "status": "ready"
+    },
+    "mendil": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "canta": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "oyuncak": {
+      "tintable": true,
+      "patternable": true,
+      "status": "stub"
+    },
+    "biskuvikutusu": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "anahtar": {
+      "tintable": true,
+      "patternable": false,
+      "status": "stub"
+    },
+    "cuzdan_kart": {
+      "tintable": true,
+      "patternable": true,
+      "status": "stub"
+    },
+    "saksi": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "top": {
+      "tintable": true,
+      "patternable": true,
+      "status": "stub"
+    },
+    "mum": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "gozluk_gunes": {
+      "tintable": true,
+      "patternable": true,
+      "status": "stub"
+    },
+    "fener": {
+      "tintable": true,
+      "patternable": true,
+      "status": "stub"
+    },
+    "bisiklettok": {
+      "tintable": true,
+      "patternable": true,
+      "status": "stub"
+    },
+    "sal": {
+      "tintable": true,
+      "patternable": true,
+      "status": "ready"
+    },
+    "ceptelefonu": {
+      "tintable": true,
+      "patternable": true,
+      "status": "stub"
+    }
+  }
+}
