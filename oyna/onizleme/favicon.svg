@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF7E8"/>
+      <stop offset="100%" stop-color="#EBD8BA"/>
+    </linearGradient>
+    <linearGradient id="bell" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F6D587"/>
+      <stop offset="52%" stop-color="#D7A74F"/>
+      <stop offset="100%" stop-color="#A6762A"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9E6E42"/>
+      <stop offset="100%" stop-color="#6E4726"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)" stroke="#C4A78B" stroke-width="2.5"/>
+  <ellipse cx="32" cy="50" rx="20" ry="4" fill="#6E4726" opacity=".2"/>
+  <rect x="11" y="42" width="42" height="8" rx="4" fill="url(#base)"/>
+  <path d="M16 42 C16 26, 22 20, 32 20 C42 20, 48 26, 48 42 Z" fill="url(#bell)"/>
+  <path d="M22 36 C22 28, 25 24, 30 23" fill="none" stroke="#FFF8E6" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <rect x="29.5" y="15" width="5" height="6" rx="2" fill="#A6762A"/>
+  <ellipse cx="32" cy="14" rx="6.5" ry="3.2" fill="#E89A6C"/>
+  <ellipse cx="30.5" cy="13" rx="2.5" ry="1.1" fill="#FFF3E0" opacity=".75"/>
+</svg>

@@ -1,0 +1,126 @@
+[
+ {
+  "id": "ch01",
+  "chapter": 1,
+  "titleTR": "İlk Tezgâh",
+  "office": "day",
+  "accent": "#D4B45A",
+  "item": "caybardagi",
+  "variant": "tabakli",
+  "attrs": []
+ },
+ {
+  "id": "ch02",
+  "chapter": 2,
+  "titleTR": "Vapur İskelesi",
+  "office": "rainy",
+  "accent": "#376EAF",
+  "item": "semsiye",
+  "variant": null,
+  "attrs": [
+   "j_sap"
+  ]
+ },
+ {
+  "id": "ch03",
+  "chapter": 3,
+  "titleTR": "Pazar Günü",
+  "office": "market",
+  "accent": "#C47A3A",
+  "item": "simit",
+  "variant": null,
+  "attrs": []
+ },
+ {
+  "id": "ch04",
+  "chapter": 4,
+  "titleTR": "Okul Bahçesi",
+  "office": "school",
+  "accent": "#C43C37",
+  "item": "kalemlik",
+  "variant": "cetvel",
+  "attrs": []
+ },
+ {
+  "id": "ch05",
+  "chapter": 5,
+  "titleTR": "Gece Mesaisi",
+  "office": "night",
+  "accent": "#2F3F5F",
+  "item": "fener",
+  "variant": "acik",
+  "attrs": []
+ },
+ {
+  "id": "ch06",
+  "chapter": 6,
+  "titleTR": "Unutkanlar",
+  "office": "day",
+  "accent": "#6A5A8A",
+  "item": "mektup",
+  "variant": null,
+  "attrs": [
+   "pul"
+  ]
+ },
+ {
+  "id": "ch07",
+  "chapter": 7,
+  "titleTR": "Telefon Nöbeti",
+  "office": "rainy",
+  "accent": "#8A7E6E",
+  "item": "ceptelefonu",
+  "variant": "kilifli",
+  "attrs": []
+ },
+ {
+  "id": "ch08",
+  "chapter": 8,
+  "titleTR": "Onarım Köşesi",
+  "office": "workshop",
+  "accent": "#6B4A32",
+  "item": "tornavida",
+  "variant": "yildiz_uc",
+  "attrs": []
+ },
+ {
+  "id": "ch09",
+  "chapter": 9,
+  "titleTR": "Kayıp Dostlar",
+  "office": "park",
+  "accent": "#468255",
+  "item": "tasma",
+  "variant": "madalyon",
+  "attrs": []
+ },
+ {
+  "id": "ch10",
+  "chapter": 10,
+  "titleTR": "Turist Sezonu",
+  "office": "tourist",
+  "accent": "#C97A8A",
+  "item": "foto",
+  "variant": "kayis",
+  "attrs": []
+ },
+ {
+  "id": "ch11",
+  "chapter": 11,
+  "titleTR": "Yoğun Saat",
+  "office": "day",
+  "accent": "#C43C37",
+  "item": "zil",
+  "variant": null,
+  "attrs": []
+ },
+ {
+  "id": "ch12",
+  "chapter": 12,
+  "titleTR": "Festival Finali",
+  "office": "festival",
+  "accent": "#FF8A7A",
+  "item": "maske",
+  "variant": "tuylu",
+  "attrs": []
+ }
+]

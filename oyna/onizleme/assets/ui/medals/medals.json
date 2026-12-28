@@ -1,0 +1,170 @@
+[
+ {
+  "id": "first_shift",
+  "tier": "clay",
+  "emblem": "stamp",
+  "enamel": "walnut",
+  "file": "01-first_shift"
+ },
+ {
+  "id": "pier_master",
+  "tier": "bronze",
+  "emblem": "anchor",
+  "enamel": "blue",
+  "file": "02-pier_master"
+ },
+ {
+  "id": "night_watch",
+  "tier": "silver",
+  "emblem": "moon",
+  "enamel": "navy",
+  "file": "03-night_watch"
+ },
+ {
+  "id": "case_1998b",
+  "tier": "gold",
+  "emblem": "folder",
+  "enamel": "red",
+  "file": "04-case_1998b"
+ },
+ {
+  "id": "star_collector",
+  "tier": "gold",
+  "emblem": "crown",
+  "enamel": "butter",
+  "file": "05-star_collector"
+ },
+ {
+  "id": "sharp_question",
+  "tier": "clay",
+  "emblem": "magnifier",
+  "enamel": "coral",
+  "file": "06-sharp_question"
+ },
+ {
+  "id": "trickster_bane",
+  "tier": "silver",
+  "emblem": "shield",
+  "enamel": "plum",
+  "file": "07-trickster_bane"
+ },
+ {
+  "id": "solomon_desk",
+  "tier": "bronze",
+  "emblem": "scales",
+  "enamel": "terra",
+  "file": "08-solomon_desk"
+ },
+ {
+  "id": "memory_helper",
+  "tier": "clay",
+  "emblem": "key",
+  "enamel": "rose",
+  "file": "09-memory_helper"
+ },
+ {
+  "id": "quick_hands",
+  "tier": "bronze",
+  "emblem": "bolt",
+  "enamel": "butter",
+  "file": "10-quick_hands"
+ },
+ {
+  "id": "fever_ten",
+  "tier": "silver",
+  "emblem": "flame",
+  "enamel": "red",
+  "file": "11-fever_ten"
+ },
+ {
+  "id": "vip_whisperer",
+  "tier": "bronze",
+  "emblem": "bell",
+  "enamel": "plum",
+  "file": "12-vip_whisperer"
+ },
+ {
+  "id": "ferry_hero",
+  "tier": "silver",
+  "emblem": "ferry",
+  "enamel": "teal",
+  "file": "13-ferry_hero"
+ },
+ {
+  "id": "perfect_five",
+  "tier": "gold",
+  "emblem": "star",
+  "enamel": "butter",
+  "file": "14-perfect_five"
+ },
+ {
+  "id": "daily_gold",
+  "tier": "gold",
+  "emblem": "sun",
+  "enamel": "terra",
+  "file": "15-daily_gold"
+ },
+ {
+  "id": "daily_streak_7",
+  "tier": "silver",
+  "emblem": "calendar",
+  "enamel": "sage",
+  "file": "16-daily_streak_7"
+ },
+ {
+  "id": "endless_50",
+  "tier": "gold",
+  "emblem": "infinity",
+  "enamel": "navy",
+  "file": "17-endless_50"
+ },
+ {
+  "id": "cozy_bureau",
+  "tier": "gold",
+  "emblem": "house",
+  "enamel": "green",
+  "file": "18-cozy_bureau"
+ },
+ {
+  "id": "daily_bronze",
+  "tier": "bronze",
+  "emblem": "ticket",
+  "enamel": "terra",
+  "file": "19-daily_bronze"
+ },
+ {
+  "id": "daily_silver",
+  "tier": "silver",
+  "emblem": "clock",
+  "enamel": "blue",
+  "file": "20-daily_silver"
+ },
+ {
+  "id": "daily_gold_medal",
+  "tier": "gold",
+  "emblem": "umbrella",
+  "enamel": "red",
+  "file": "21-daily_gold_medal"
+ },
+ {
+  "id": "endless_10",
+  "tier": "clay",
+  "emblem": "tea",
+  "enamel": "sage",
+  "file": "22-endless_10"
+ },
+ {
+  "id": "endless_25",
+  "tier": "bronze",
+  "emblem": "book",
+  "enamel": "blue",
+  "file": "23-endless_25"
+ },
+ {
+  "id": "endless_100",
+  "tier": "silver",
+  "emblem": "heart",
+  "enamel": "coral",
+  "file": "24-endless_100"
+ }
+]

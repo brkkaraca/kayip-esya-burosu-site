@@ -1,0 +1,109 @@
+{
+ "screen": [
+  390,
+  844
+ ],
+ "unit": "pt",
+ "layers": [
+  {
+   "file": "backdrop.webp",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "z": 0
+  },
+  {
+   "file": "cloud-a.webp",
+   "x": 14,
+   "y": 84,
+   "w": 88,
+   "h": 44,
+   "z": 1
+  },
+  {
+   "file": "cloud-b.webp",
+   "x": 304,
+   "y": 92,
+   "w": 64,
+   "h": 34,
+   "z": 2
+  },
+  {
+   "file": "hills.webp",
+   "x": 0,
+   "y": 280,
+   "w": 390,
+   "h": 260,
+   "z": 3
+  },
+  {
+   "file": "coast.webp",
+   "x": 0,
+   "y": 372,
+   "w": 390,
+   "h": 70,
+   "z": 4
+  },
+  {
+   "file": "ferry.webp",
+   "x": 8,
+   "y": 366,
+   "w": 56,
+   "h": 31,
+   "z": 5
+  },
+  {
+   "file": "ground-shadow.webp",
+   "x": 45,
+   "y": 500,
+   "w": 300,
+   "h": 38,
+   "z": 6
+  },
+  {
+   "file": "house@2x.webp",
+   "x": 57,
+   "y": 190,
+   "w": 276,
+   "h": 326,
+   "z": 7
+  },
+  {
+   "file": "window-glow.webp",
+   "x": 85.4,
+   "y": 348.1,
+   "w": 198.9,
+   "h": 109.5,
+   "z": 8
+  },
+  {
+   "file": "title-plate.webp",
+   "x": 50,
+   "y": 124,
+   "w": 290,
+   "h": 68,
+   "z": 9
+  }
+ ],
+ "houseTextPlates": {
+  "sign": [
+   0.25,
+   0.184,
+   0.485,
+   0.132
+  ],
+  "door": [
+   0.624,
+   0.739,
+   0.138,
+   0.062
+  ],
+  "note": "normalized x,y,w,h of house image"
+ },
+ "optionalProps": [
+  "prop-umbrella.webp",
+  "prop-cat.webp",
+  "prop-plant.webp"
+ ]
+}
