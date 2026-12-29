@@ -1,38 +1,131 @@
 <!DOCTYPE html>
+<!-- iletisim@burakkaraca.com.tr is the only placeholder to replace before publishing. -->
 <html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Destek — Kayıp Eşya Bürosu</title>
+<title>Destek / Support — Kayıp Eşya Bürosu</title>
+<meta name="color-scheme" content="light">
 <style>
-  :root { --ink:#3D2B1F; --cream:#F5EBD8; --teal:#3D6B6B; }
-  body { margin:0; font-family: system-ui, -apple-system, sans-serif; background:var(--cream); color:var(--ink); line-height:1.55; }
-  main { max-width:720px; margin:0 auto; padding:28px 18px 48px; }
-  h1 { font-size:1.45rem; margin:0 0 6px; }
-  h2 { font-size:1.05rem; margin:22px 0 6px; }
-  .card { background:#fff; border:2.5px solid var(--ink); border-radius:14px; padding:16px 18px; box-shadow:3px 4px 0 rgba(61,43,31,.15); margin-bottom:16px; }
-  a { color:var(--teal); }
-  .meta { opacity:.75; font-size:.9rem; }
+  :root { --ink:#3D2B1F; --cream:#F5EBD8; --paper:#FFF9ED; --teal:#2F5D5B; --mustard:#D9A441; --red:#A54735; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--cream); color:var(--ink); line-height:1.65; overflow-wrap:break-word; }
+  main { max-width:760px; margin:0 auto; padding:24px 16px 48px; }
+  header { padding:8px 0 20px; border-bottom:2px dashed rgba(61,43,31,.3); margin-bottom:20px; }
+  .brand { display:flex; align-items:center; gap:14px; }
+  .brand svg { width:52px; height:52px; flex:none; }
+  .brand-name { margin:0; font-family:Georgia,"Times New Roman",serif; font-size:1.65rem; line-height:1.2; }
+  .brand-sub { margin:3px 0 0; font-size:.95rem; color:#5E4938; }
+  nav.lang { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+  nav.lang a { display:inline-block; padding:8px 18px; border:2px solid var(--ink); border-radius:999px; background:var(--paper); color:var(--ink); font-weight:600; text-decoration:none; }
+  nav.lang a:hover, nav.lang a:focus-visible { background:var(--mustard); }
+  section.language { background:var(--paper); border:2.5px solid var(--ink); border-radius:14px; padding:22px 20px; box-shadow:3px 4px 0 rgba(61,43,31,.15); scroll-margin-top:12px; }
+  h1, h2 { font-family:Georgia,"Times New Roman",serif; line-height:1.25; }
+  h1 { font-size:1.85rem; margin:0 0 8px; }
+  h2 { font-size:1.25rem; margin:28px 0 8px; }
+  p { margin:0 0 12px; }
+  ul, ol { margin:0 0 12px; padding-left:1.35em; }
+  li { margin-bottom:5px; }
+  .meta { color:#5E4938; font-size:.9rem; margin-bottom:18px; }
+  .lead { background:#F5EBD8; border-left:5px solid var(--mustard); border-radius:6px; padding:12px 14px; }
+  a { color:var(--teal); text-underline-offset:3px; overflow-wrap:anywhere; }
+  a:focus-visible, summary:focus-visible { outline:3px solid var(--red); outline-offset:3px; }
+  details { border-top:1px solid rgba(61,43,31,.22); padding:12px 0 0; }
+  details:last-of-type { border-bottom:1px solid rgba(61,43,31,.22); }
+  summary { cursor:pointer; font-weight:650; padding-bottom:12px; }
+  .back { margin:20px 0 0; font-size:.9rem; }
+  hr { border:0; margin:28px 0; }
+  footer { text-align:center; margin-top:28px; color:#5E4938; font-size:.9rem; }
+  @media (min-width:600px) { main { padding:40px 24px 56px; } section.language { padding:30px 34px; } }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 </style>
 </head>
-<body>
+<body id="top">
 <main>
-  <div class="card">
-    <h1>Destek / Support</h1>
-    <p class="meta">Kayıp Eşya Bürosu · Lost &amp; Found Desk</p>
-    <h2>Türkçe</h2>
-    <p>Oyun tamamen çevrimdışıdır. İlerleme cihazınızda saklanır. Sorun yaşarsanız uygulamayı silip yeniden yüklemek çoğu zaman yeterlidir (ilerleme silinir).</p>
-    <p>İletişim e-postası: <strong>TODO: App Store destek e-postası henüz yok / support email not set yet</strong> (App Store Connect’te aynı adresi girin)</p>
-    <p><a href="../privacy/">Gizlilik politikası</a></p>
-    <h2>English</h2>
-    <p>The game is fully offline. Progress is stored on your device. Reinstalling usually fixes issues (progress will reset).</p>
-    <p>Contact: <strong>TODO: App Store destek e-postası henüz yok / support email not set yet</strong></p>
-    <p><a href="../privacy/">Privacy policy</a></p>
-  </div>
-  <div class="card">
-    <h2>Hosting note</h2>
-    <p>Publish this <code>release/</code> folder (or at least <code>privacy/</code> and <code>support/</code>) with <strong>GitHub Pages</strong>, then paste the HTTPS URLs into App Store Connect metadata.</p>
-  </div>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect x="2" y="2" width="60" height="60" rx="14" fill="#D9A441" stroke="#3D2B1F" stroke-width="2.5"/><path d="M12 31c0-12 9-19 20-19s20 7 20 19c-6-4-13-4-20 0-7-4-14-4-20 0z" fill="#A54735" stroke="#3D2B1F" stroke-width="2.5" stroke-linejoin="round"/><path d="M32 31v15c0 7-10 7-10 0" fill="none" stroke="#3D2B1F" stroke-width="3" stroke-linecap="round"/></svg>
+      <div>
+        <p class="brand-name">Kayıp Eşya Bürosu</p>
+        <p class="brand-sub" lang="en">Lost &amp; Found Desk</p>
+      </div>
+    </div>
+    <nav class="lang" aria-label="Dil / Language">
+      <a href="#tr" lang="tr">Türkçe</a>
+      <a href="#en" lang="en">English</a>
+    </nav>
+  </header>
+
+  <section id="tr" class="language" lang="tr">
+    <h1>Destek</h1>
+    <p class="meta">Sık sorulan sorular</p>
+    <details open>
+      <summary>Oyun internet olmadan oynanabilir mi?</summary>
+      <p>Evet. Oyunu indirdikten sonra hikâye vardiyalarını, Günlük Vardiya'yı ve Sonsuz Mesai'yi çevrimdışı oynayabilirsiniz. Günlük Vardiya her gün 00:00 UTC'de (Türkiye saatiyle 03:00) yenilenir. İnternet yalnızca isteğe bağlı başarımları ve liderlik tablolarını ilgili platforma aktarmak için gerekir.</p>
+    </details>
+    <details open>
+      <summary>Dil nasıl değiştirilir?</summary>
+      <p><strong>Büro Ayarları → Dil</strong> bölümünden Türkçe veya English seçeneğini seçin. Dil anında değişir ve ilerlemeniz korunur.</p>
+    </details>
+    <details open>
+      <summary>İlerlemem nerede saklanıyor?</summary>
+      <p>Tüm ilerlemeniz yalnızca oynadığınız cihazda saklanır. Oyun kayıtları farklı cihazlar arasında veya iOS ile Android arasında aktarılmaz. Uygulamayı silmeden ya da tarayıcı verilerini temizlemeden önce dikkat edin; yerel ilerlemeniz silinebilir. Baştan başlamak isterseniz ana menüden <strong>Büro Ayarları → Kayıt → Defteri Sıfırla</strong> yolunu izleyin.</p>
+    </details>
+    <details open>
+      <summary>Game Center ve Google Play Games Services nasıl kullanılır?</summary>
+      <p>iOS'ta Apple Game Center, Android'de Google Play Games Services; başarımlarınızı ve üç liderlik tablosunu (Günlük Vardiya, Sonsuz Mesai, En Uzun Seri) gösterir. Bu hizmetler isteğe bağlıdır. iPhone'da cihazın <strong>Ayarlar → Game Center</strong> bölümünden hesabınızı kontrol edebilirsiniz. Android'de cihazınızda Play Games profilinizin ve Google Play Hizmetleri'nin etkin olduğundan emin olun. Puanınız görünmüyorsa internet bağlantınızı ve doğru hesapla oturum açtığınızı kontrol edin.</p>
+    </details>
+    <details open>
+      <summary>Günlük puanım neden değişmiyor?</summary>
+      <p>Her gün tamamladığınız ilk Günlük Vardiya resmî puanınızı belirler. Aynı gün sonraki denemeler alıştırma olarak oynanır.</p>
+    </details>
+    <details open>
+      <summary>Nasıl bir hata bildirebilirim?</summary>
+      <p>Aşağıdaki adrese e-posta gönderin. Cihaz modelinizi, iOS veya Android sürümünüzü, oyun sürümünüzü (ana menü → <strong>Büro Ayarları → Hakkında</strong>), hatanın çıktığı bölümü veya modu ve hata öncesinde yaptıklarınızı yazın. Mümkünse bir ekran görüntüsü ekleyin. E-postanıza şifre veya başka hassas bilgiler eklemeyin.</p>
+    </details>
+    <h2 id="tr-contact">İletişim</h2>
+    <p>Başka bir sorunuz varsa veya hata bildirmek isterseniz bize yazın: <a href="mailto:iletisim@burakkaraca.com.tr">iletisim@burakkaraca.com.tr</a></p>
+    <p><a href="../privacy/#tr">Gizlilik Politikası</a></p>
+    <p class="back"><a href="#top">Başa dön</a></p>
+  </section>
+
+  <hr>
+
+  <section id="en" class="language" lang="en">
+    <h1>Support</h1>
+    <p class="meta">Frequently asked questions</p>
+    <details open>
+      <summary>Can I play offline?</summary>
+      <p>Yes. After downloading the game, you can play the story shifts, Daily Shift and Endless Shift offline. Daily Shift resets every day at 00:00 UTC. An internet connection is only needed to send achievements and leaderboard scores to the optional platform services.</p>
+    </details>
+    <details open>
+      <summary>How do I change the language?</summary>
+      <p>Open <strong>Office Settings → Language</strong> and choose Türkçe or English. The language changes immediately and your progress is kept.</p>
+    </details>
+    <details open>
+      <summary>Where is my progress saved?</summary>
+      <p>All your progress is saved only on the device you play on. Game saves are not transferred between devices or between iOS and Android. Be careful before deleting the app or clearing your browser data, as your local progress may be lost. To start over, go to the main menu and open <strong>Office Settings → Save Data → Reset the Ledger</strong>.</p>
+    </details>
+    <details open>
+      <summary>How do Game Center and Google Play Games Services work?</summary>
+      <p>Apple Game Center on iOS and Google Play Games Services on Android show your achievements and three leaderboards (Daily Shift, Endless Shift and Longest Streak). These services are optional. On iPhone, check your account under the device's <strong>Settings → Game Center</strong>. On Android, make sure your Play Games profile and Google Play services are active. If a score does not appear, check your internet connection and that you are signed in to the correct account.</p>
+    </details>
+    <details open>
+      <summary>Why doesn't my daily score change?</summary>
+      <p>The first Daily Shift you complete each day sets your official score. Further attempts on the same day are practice runs.</p>
+    </details>
+    <details open>
+      <summary>How do I report a bug?</summary>
+      <p>Send an email to the address below. Include your device model, iOS or Android version, game version (main menu → <strong>Office Settings → About</strong>), the chapter or mode where the problem occurred, and what you did just before it happened. Attach a screenshot if you can. Please do not include passwords or other sensitive information.</p>
+    </details>
+    <h2 id="en-contact">Contact</h2>
+    <p>For any other question or to report a bug, write to us: <a href="mailto:iletisim@burakkaraca.com.tr">iletisim@burakkaraca.com.tr</a></p>
+    <p><a href="../privacy/#en">Privacy Policy</a></p>
+    <p class="back"><a href="#top">Back to top</a></p>
+  </section>
+
+  <footer>Kayıp Eşya Bürosu · <span lang="en">Lost &amp; Found Desk</span></footer>
 </main>
 </body>
 </html>

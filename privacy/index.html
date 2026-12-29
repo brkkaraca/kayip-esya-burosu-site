@@ -1,55 +1,137 @@
 <!DOCTYPE html>
+<!-- iletisim@burakkaraca.com.tr is the only placeholder to replace before publishing. -->
 <html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gizlilik Politikası — Kayıp Eşya Bürosu</title>
+<title>Gizlilik Politikası / Privacy Policy — Kayıp Eşya Bürosu</title>
+<meta name="color-scheme" content="light">
 <style>
-  :root { --ink:#3D2B1F; --cream:#F5EBD8; --teal:#3D6B6B; }
-  body { margin:0; font-family: system-ui, -apple-system, sans-serif; background:var(--cream); color:var(--ink); line-height:1.55; }
-  main { max-width:720px; margin:0 auto; padding:28px 18px 48px; }
-  h1 { font-size:1.45rem; margin:0 0 6px; }
-  h2 { font-size:1.1rem; margin:28px 0 8px; }
-  .meta { opacity:.75; font-size:.9rem; margin-bottom:20px; }
-  .card { background:#fff; border:2.5px solid var(--ink); border-radius:14px; padding:16px 18px; box-shadow:3px 4px 0 rgba(61,43,31,.15); }
-  a { color:var(--teal); }
-  hr { border:none; border-top:2px solid var(--ink); opacity:.15; margin:32px 0; }
-  .lang { font-size:.85rem; margin-bottom:18px; }
+  :root { --ink:#3D2B1F; --cream:#F5EBD8; --paper:#FFF9ED; --teal:#2F5D5B; --mustard:#D9A441; --red:#A54735; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--cream); color:var(--ink); line-height:1.65; overflow-wrap:break-word; }
+  main { max-width:760px; margin:0 auto; padding:24px 16px 48px; }
+  header { padding:8px 0 20px; border-bottom:2px dashed rgba(61,43,31,.3); margin-bottom:20px; }
+  .brand { display:flex; align-items:center; gap:14px; }
+  .brand svg { width:52px; height:52px; flex:none; }
+  .brand-name { margin:0; font-family:Georgia,"Times New Roman",serif; font-size:1.65rem; line-height:1.2; }
+  .brand-sub { margin:3px 0 0; font-size:.95rem; color:#5E4938; }
+  nav.lang { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+  nav.lang a { display:inline-block; padding:8px 18px; border:2px solid var(--ink); border-radius:999px; background:var(--paper); color:var(--ink); font-weight:600; text-decoration:none; }
+  nav.lang a:hover, nav.lang a:focus-visible { background:var(--mustard); }
+  section.language { background:var(--paper); border:2.5px solid var(--ink); border-radius:14px; padding:22px 20px; box-shadow:3px 4px 0 rgba(61,43,31,.15); scroll-margin-top:12px; }
+  h1, h2 { font-family:Georgia,"Times New Roman",serif; line-height:1.25; }
+  h1 { font-size:1.85rem; margin:0 0 8px; }
+  h2 { font-size:1.25rem; margin:28px 0 8px; }
+  p { margin:0 0 12px; }
+  ul, ol { margin:0 0 12px; padding-left:1.35em; }
+  li { margin-bottom:5px; }
+  .meta { color:#5E4938; font-size:.9rem; margin-bottom:18px; }
+  .lead { background:#F5EBD8; border-left:5px solid var(--mustard); border-radius:6px; padding:12px 14px; }
+  a { color:var(--teal); text-underline-offset:3px; overflow-wrap:anywhere; }
+  a:focus-visible, summary:focus-visible { outline:3px solid var(--red); outline-offset:3px; }
+  details { border-top:1px solid rgba(61,43,31,.22); padding:12px 0 0; }
+  details:last-of-type { border-bottom:1px solid rgba(61,43,31,.22); }
+  summary { cursor:pointer; font-weight:650; padding-bottom:12px; }
+  .back { margin:20px 0 0; font-size:.9rem; }
+  hr { border:0; margin:28px 0; }
+  footer { text-align:center; margin-top:28px; color:#5E4938; font-size:.9rem; }
+  @media (min-width:600px) { main { padding:40px 24px 56px; } section.language { padding:30px 34px; } }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 </style>
 </head>
-<body>
+<body id="top">
 <main>
-  <p class="lang"><a href="#tr">Türkçe</a> · <a href="#en">English</a></p>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect x="2" y="2" width="60" height="60" rx="14" fill="#D9A441" stroke="#3D2B1F" stroke-width="2.5"/><path d="M12 31c0-12 9-19 20-19s20 7 20 19c-6-4-13-4-20 0-7-4-14-4-20 0z" fill="#A54735" stroke="#3D2B1F" stroke-width="2.5" stroke-linejoin="round"/><path d="M32 31v15c0 7-10 7-10 0" fill="none" stroke="#3D2B1F" stroke-width="3" stroke-linecap="round"/></svg>
+      <div>
+        <p class="brand-name">Kayıp Eşya Bürosu</p>
+        <p class="brand-sub" lang="en">Lost &amp; Found Desk</p>
+      </div>
+    </div>
+    <nav class="lang" aria-label="Dil / Language">
+      <a href="#tr" lang="tr">Türkçe</a>
+      <a href="#en" lang="en">English</a>
+    </nav>
+  </header>
 
-  <section id="tr" class="card">
+  <section id="tr" class="language" lang="tr">
     <h1>Gizlilik Politikası</h1>
-    <p class="meta">Kayıp Eşya Bürosu · Son güncelleme: 27 Ekim 2026</p>
-    <p><strong>Veri toplamıyoruz.</strong> Bu uygulama reklam göstermez, analitik kullanmaz, hesap istemez ve sizi takip etmez.</p>
-    <h2>Ne saklanır?</h2>
-    <p>Oyun ilerlemesi (açılan günler, jeton, ofis dekoru, ses ayarı) yalnızca cihazınızdaki yerel depolamada (<code>localStorage</code>) tutulur. Bu veriler sunucuya gönderilmez.</p>
+    <p class="meta">Son güncelleme: <time datetime="2026-12-29">29 Aralık 2026</time></p>
+    <p class="lead"><strong>Kayıp Eşya Bürosu sizden hiçbir kişisel veri toplamaz.</strong> Oyunun sunucusu veya arka uç veritabanı yoktur; analitik, reklam, uygulama içi satın alma ve takip içermez.</p>
+
+    <h2>Cihazınızda saklanan bilgiler</h2>
+    <p>Tüm oyun ilerlemeniz yalnızca kendi cihazınızdaki yerel depolamada tutulur. Buna hikâye bölümleri ve vardiyalar, yıldızlar, jetonlar, ofis dekoru, albüm kartları, rozetler, Günlük Vardiya ve Sonsuz Mesai rekorları ile dil, ses ve erişilebilirlik ayarlarınız dahildir. Oyun bu kayıtları geliştiriciye göndermez.</p>
+
+    <h2>Kayıtlarınızı silme</h2>
+    <p>Ana menüden <strong>Büro Ayarları</strong> ekranını açıp <strong>Kayıt</strong> bölümündeki <strong>Defteri Sıfırla</strong> seçeneğini kullanabilirsiniz. Uygulamayı cihazınızdan silmek de uygulamanın yerel verilerini siler. Tarayıcıda oynuyorsanız tarayıcınızın bu siteye ait verilerini temizleyebilirsiniz.</p>
+
+    <h2>Apple Game Center (iOS) ve Google Play Games Services (Android)</h2>
+    <p>Bu platform hizmetleri isteğe bağlıdır ve oyunun tamamı bunları kullanmadan oynanabilir. iOS'ta <strong>Apple Game Center</strong>, Android'de <strong>Google Play Games Services</strong> yalnızca başarımlar ve liderlik tabloları için sunulur. Bu hizmetleri yalnız Apple ve Google, kendi gizlilik politikaları kapsamında işletir.</p>
+    <ul>
+      <li>iOS: <a href="https://www.apple.com/legal/privacy/">Apple Gizlilik Politikası</a></li>
+      <li>Android: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a></li>
+    </ul>
+    <p>Bu hizmetlere bağlanırsanız kazandığınız başarımlar ve liderlik tablosu puanlarınız ilgili platforma aktarılır. Apple veya Google, platform ayarlarınıza göre oyuncu adınızı, profilinizi ve puanlarınızı diğer oyunculara gösterebilir. Geliştirici bu süreçte kişisel veri almaz ve herhangi bir sunucu çalıştırmaz.</p>
+    <p>Platform kaydınızı veya oradaki oyun verilerinizi silmek için ilgili Apple ya da Google hesap ayarlarını kullanın. Oyundaki yerel kaydı silmek, platformdaki başarım ve puanları otomatik olarak silmez.</p>
+
     <h2>Çocuklar</h2>
-    <p>Uygulama her yaş için uygundur (4+). Çocuklardan bilerek kişisel veri toplanmaz.</p>
-    <h2>Üçüncü taraflar</h2>
-    <p>Üçüncü taraf SDK’sı, reklam ağı veya analitik hizmeti yoktur.</p>
+    <p>Oyun, çocuklar dahil hiçbir oyuncudan kişisel veri toplamaz.</p>
+
+    <h2>Bu sayfalar ve destek e-postaları</h2>
+    <p>Bu sayfalar çerez, analitik veya takip aracı kullanmaz. Bu sayfaları barındıran GitHub Pages ile oyunu indirdiğiniz App Store ve Google Play, hizmetlerini sunarken IP adresi gibi teknik bilgileri kendi politikalarına göre işleyebilir: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Gizlilik Bildirimi</a>.</p>
+    <p>Bize destek e-postası gönderirseniz e-posta adresinizi ve iletinizde paylaştığınız bilgileri yalnızca isteğinizi yanıtlamak için kullanırız.</p>
+
+    <h2>Politika değişiklikleri</h2>
+    <p>Bu politika değişirse güncel metni ve değişiklik tarihini bu sayfada yayımlarız.</p>
+
     <h2>İletişim</h2>
-    <p>Sorularınız için: <a href="../support/">Destek sayfası</a></p>
+    <p>Gizlilikle ilgili sorularınız için: <a href="mailto:iletisim@burakkaraca.com.tr">iletisim@burakkaraca.com.tr</a></p>
+    <p><a href="../support/#tr">Destek sayfası</a></p>
+    <p class="back"><a href="#top">Başa dön</a></p>
   </section>
 
   <hr>
 
-  <section id="en" class="card">
+  <section id="en" class="language" lang="en">
     <h1>Privacy Policy</h1>
-    <p class="meta">Lost &amp; Found Desk · Last updated: 27 October 2026</p>
-    <p><strong>We do not collect data.</strong> This app shows no ads, uses no analytics, requires no account, and does not track you.</p>
-    <h2>What is stored?</h2>
-    <p>Game progress (unlocked days, coins, office decor, sound setting) is kept only in on-device local storage (<code>localStorage</code>). Nothing is sent to a server.</p>
+    <p class="meta">Last updated: <time datetime="2026-12-29">December 29, 2026</time></p>
+    <p class="lead"><strong>Kayıp Eşya Bürosu (Lost &amp; Found Desk) collects no personal data.</strong> The game has no servers and no backend database, and contains no analytics, no ads, no in-app purchases and no tracking.</p>
+
+    <h2>Information stored on your device</h2>
+    <p>All game progress is stored locally on your device only. This includes story chapters and shifts, stars, coins, office decorations, album cards, badges, Daily Shift and Endless Shift records, and your language, sound and accessibility settings. The game does not send these records to the developer.</p>
+
+    <h2>Deleting your saved data</h2>
+    <p>Open <strong>Office Settings</strong> from the main menu and choose <strong>Reset the Ledger</strong> under <strong>Save Data</strong>. Deleting the app from your device also deletes the app's local data. If you play in a browser, you can clear that browser's data for this site.</p>
+
+    <h2>Apple Game Center (iOS) and Google Play Games Services (Android)</h2>
+    <p>These platform services are optional, and the entire game can be played without them. <strong>Apple Game Center</strong> on iOS and <strong>Google Play Games Services</strong> on Android are offered only for achievements and leaderboards. They are operated solely by Apple and Google under their respective privacy policies.</p>
+    <ul>
+      <li>iOS: <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
+      <li>Android: <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+    </ul>
+    <p>If you connect to these services, your unlocked achievements and leaderboard scores are sent to the relevant platform. Depending on your platform settings, Apple or Google may show your player name, profile and scores to other players. The developer receives no personal data and runs no server.</p>
+    <p>To delete your platform data, use the relevant Apple or Google account settings. Deleting the local game save does not automatically delete achievements or scores stored by the platform.</p>
+
     <h2>Children</h2>
-    <p>The app is suitable for all ages (4+). We do not knowingly collect personal data from children.</p>
-    <h2>Third parties</h2>
-    <p>There are no third-party SDKs, ad networks, or analytics services.</p>
+    <p>The game collects no personal data from any player, including children.</p>
+
+    <h2>These pages and support emails</h2>
+    <p>These pages use no cookies, analytics or tracking tools. GitHub Pages, which hosts these pages, and the App Store and Google Play, where you download the game, may process technical information such as IP addresses to provide their services, under their own policies: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+    <p>If you send us a support email, we use your email address and the information in your message only to respond to your request.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, we will publish the updated text and the date of the change on this page.</p>
+
     <h2>Contact</h2>
-    <p>Questions: see the <a href="../support/">support page</a>.</p>
+    <p>For privacy questions: <a href="mailto:iletisim@burakkaraca.com.tr">iletisim@burakkaraca.com.tr</a></p>
+    <p><a href="../support/#en">Support page</a></p>
+    <p class="back"><a href="#top">Back to top</a></p>
   </section>
+
+  <footer>Kayıp Eşya Bürosu · <span lang="en">Lost &amp; Found Desk</span></footer>
 </main>
 </body>
 </html>
