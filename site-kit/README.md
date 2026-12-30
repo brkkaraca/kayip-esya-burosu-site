@@ -674,7 +674,7 @@ Character portraits and item sprites were composited from the game's current lay
 
 | Path | Dimensions | Depicts | Recommended placement |
 |---|---|---|---|
-| `assets/branding/icon-512.png` | 512×512 | App icon: a red umbrella with a yellow duck-head handle and a luggage tag, on mustard. | Header logo, favicon, Download CTA |
+| `assets/branding/icon-512.png` | 512×512 | App icon: a 3D soft clay brass reception bell and a wooden-handled magnifying glass, with a cream luggage tag and a brass key tied with red twine, on a sage-to-cream background. | Header logo, favicon, Download CTA |
 | `assets/branding/feature-graphic-tr.png` | 1024×500 | Turkish store banner with the office building, two characters, and the title Kayıp Eşya Bürosu. | Hero alternative (TR), Download CTA, OG/Social Share (TR) |
 | `assets/branding/feature-graphic-en.png` | 1024×500 | English store banner with the office building, two characters, and the title Lost & Found Desk. | Hero alternative (EN), Download CTA, OG/Social Share (EN) |
 | `assets/screenshots/tr/01-title.webp` | 1080×1920 | TR: Title screen showing the striped-awning lost-and-found office and main menu. | Hero, Download CTA |
