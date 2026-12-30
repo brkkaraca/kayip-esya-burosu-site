@@ -1,0 +1,1986 @@
+{
+  "locale": "en-US",
+  "title": "Lost & Found Desk",
+  "navigation": [
+    {
+      "id": "how-to-play",
+      "label": "How to Play"
+    },
+    {
+      "id": "chapters",
+      "label": "Chapters"
+    },
+    {
+      "id": "characters",
+      "label": "Townsfolk"
+    },
+    {
+      "id": "modes",
+      "label": "Modes"
+    },
+    {
+      "id": "collection",
+      "label": "Collection"
+    },
+    {
+      "id": "faq",
+      "label": "FAQ"
+    }
+  ],
+  "hero": {
+    "eyebrow": "Kıyıbükü Lost & Found",
+    "title": "Lost & Found Desk",
+    "headline": "Listen for the clue, find the owner",
+    "body": "Step behind Old Rasim's forty-year desk, listen to Kıyıbükü's townsfolk, and reunite lost keepsakes. Free, ad-free, and playable offline.",
+    "primaryCta": "Coming soon to the App Store and Google Play",
+    "secondaryCta": "How does it play?",
+    "note": "Free · No ads · Offline · Turkish and English",
+    "image": "assets/screenshots/en/03-gameplay.webp",
+    "background": "assets/backgrounds/office-day.webp"
+  },
+  "stats": [
+    {
+      "value": 12,
+      "label": "Chapters"
+    },
+    {
+      "value": 36,
+      "label": "Story shifts"
+    },
+    {
+      "value": 41,
+      "label": "Album cards"
+    },
+    {
+      "value": 24,
+      "label": "Badges"
+    },
+    {
+      "value": 20,
+      "label": "Office decorations"
+    }
+  ],
+  "valueProps": [
+    {
+      "title": "Every object has a story",
+      "body": "A duck-handled umbrella, a scarf knit by a mother, a stamped envelope… Study the small details to reunite keepsakes with their owners.",
+      "image": "assets/items/semsiye.webp"
+    },
+    {
+      "title": "A year in a coastal town",
+      "body": "From the first autumn shifts to winter nights, from the spring park to the summer fair: 12 chapters, 36 shifts.",
+      "image": "assets/backgrounds/office-rainy.webp"
+    },
+    {
+      "title": "Familiar faces",
+      "body": "Auntie Nermin, Ahmet the Simit Seller, and Mr. Kemal keep returning to your counter. Each visit moves their stories forward.",
+      "image": "assets/characters/nermin.webp"
+    },
+    {
+      "title": "Your own cozy office",
+      "body": "Spend earned coins on a radio, a lamp, a rug, and other decorations, and collect all 41 item types in your album.",
+      "image": "assets/screenshots/en/05-album-shop.webp"
+    }
+  ],
+  "controls": {
+    "ask": "Ask",
+    "give": "Give",
+    "notHere": "Not Here",
+    "putBack": "Back to Shelf",
+    "ledger": "Ledger"
+  },
+  "howItWorks": {
+    "title": "One visitor at the counter",
+    "intro": "Read, compare, ask if needed, and decide.",
+    "steps": [
+      {
+        "id": "arrive",
+        "title": "A visitor arrives",
+        "body": "Someone from Kıyıbükü steps up to the counter and describes what they lost. Read the description in the speech bubble.",
+        "image": "assets/screenshots/en/03-gameplay.webp"
+      },
+      {
+        "id": "inspect",
+        "title": "Inspect the shelf and tags",
+        "body": "Tap an item and compare its color, pattern, small details, and found-location tag with the description.",
+        "image": "assets/screenshots/en/03-gameplay.webp"
+      },
+      {
+        "id": "ask",
+        "title": "Ask (Free)",
+        "body": "If the description is unclear, tap «Ask». The first question to each visitor is free; the second costs 1 patience and halves the tip. You cannot ask a second question when only 1 patience remains."
+      },
+      {
+        "id": "deliver",
+        "title": "Give / Not Here",
+        "body": "Select the right item and tap «Give», or drag it straight to the visitor for a Quick Hand bonus. If the item is not on the shelf or the visitor contradicts themselves, use «Not Here».",
+        "image": "assets/screenshots/en/03-gameplay.webp"
+      },
+      {
+        "id": "storage",
+        "title": "Storage — Chapter 2",
+        "body": "Tap an item in the delivery crate, then place it in the cubby for where it was found. Each cubby holds 3 items; you can take back or swap items. Correctly sorted cubbies light up later to make searching easier."
+      },
+      {
+        "id": "ledger",
+        "title": "Ledger — Chapter 3",
+        "body": "Open the «Ledger» and compare the record number, name, item, place, and time on the receipt or ID with the office record. The Ledger is not used in Chapters 1–2."
+      },
+      {
+        "id": "dual",
+        "title": "Dual Claim — Chapter 3",
+        "body": "Two neighbors claim the same item. Compare both descriptions with a small detail on the item and choose the true owner. A correct decision pays 12 coins; a wrong one costs 2 patience."
+      },
+      {
+        "id": "ferry",
+        "title": "Ferry Rush — Chapter 2",
+        "body": "Cem announces that the ferry has docked: coins are doubled for 20 seconds (combined multiplier capped at 3.5). Three correct deliveries during the rush earn 15 bonus coins. Serving an Impatient VIP within 10 seconds pays 15 bonus coins."
+      },
+      {
+        "id": "fever",
+        "title": "Fever streaks and tips",
+        "body": "Three correct decisions in a row start Fever I (×1.5), five start Fever II (×2), and seven start Fever III / Legend! (×2.5). Fast deliveries earn tips: 8 coins within the first 35% of the tip window, 6 within the first 50%, and 3 before it ends. A wrong decision resets the streak."
+      },
+      {
+        "id": "mistakes",
+        "title": "Patience and the end of a shift",
+        "body": "Giving the wrong item, or choosing «Not Here» for an honest visitor whose item is on the shelf, costs 1 patience. When patience runs out, the shift is lost and you keep half the coins earned in it. A completed shift earns 3 stars with every visitor served correctly and no mistakes, 2 stars with up to 2 mistakes, and 1 star otherwise. A flawless shift pays 25 bonus coins.",
+        "image": "assets/screenshots/en/04-summary-badge.webp"
+      },
+      {
+        "id": "decor",
+        "title": "Decorate the office",
+        "body": "Use coins earned in play to decorate: preview any of the 20 basic office decorations in the office, then buy it if you like it. Returned item types are added to the 41-card album.",
+        "image": "assets/screenshots/en/05-album-shop.webp"
+      }
+    ]
+  },
+  "chaptersSection": {
+    "title": "Twelve chapters in Kıyıbükü",
+    "intro": "Each chapter has three shifts: a warm-up, an intense shift, and a chapter finale.",
+    "shiftRules": "A warm-up shift has one fewer visitor than usual (minimum 5), one extra patience, fewer items on the shelf, and 20 extra seconds in timed shifts. Shifts unlock in order, and completed shifts can be replayed.",
+    "spoilerNote": "Chapter endings and character stories contain later plot details."
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "First Shift",
+      "place": "Town Office",
+      "season": "Autumn",
+      "weather": "Clear",
+      "summary": "Match lost items and check their tags.",
+      "mechanic": "Basic matching and tag inspection. Compare the visitor's description with each shelf item's color, pattern, details, and tag. Tricksters may appear after the first visitor.",
+      "intro": {
+        "title": "First Morning",
+        "body": "Mr. Rasim's desk is yours now. Read the tags, hand over the right piece—a whole town learns to trust a new clerk on day one."
+      },
+      "outro": {
+        "body": "Auntie Nermin was already singing your praises on the way out. Weather turns tomorrow—Cem says the morning ferry is bringing a full crate.",
+        "spoiler": true
+      },
+      "unlock": "Available from the start",
+      "recommendedBackground": "assets/backgrounds/office-day.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 1,
+          "tier": "Warm-up",
+          "title": "Opening the Shutters",
+          "brief": "Old Rasim's ledger sits open on the counter—take your time reading the tags and returning each keepsake."
+        },
+        {
+          "number": 2,
+          "overall": 2,
+          "tier": "Rush",
+          "title": "Morning Rush",
+          "brief": "Ahmet dropped his wallet in the bakery rush, and every small tag detail now counts twice as fast."
+        },
+        {
+          "number": 3,
+          "overall": 3,
+          "tier": "Chapter Finale",
+          "title": "Tuesday's Rainy Keepsake",
+          "brief": "Auntie Nermin is looking for her mother's duck-handled umbrella—your first real test behind the desk."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Ferry Pier",
+      "place": "The Pier",
+      "season": "Autumn",
+      "weather": "Rainy",
+      "summary": "Sort incoming items into limited shelves.",
+      "mechanic": "Storage, ferry rushes, and Impatient VIPs unlock. Before serving visitors, sort the delivery crate into cubbies by where each item was found; each cubby holds 3 items.",
+      "intro": {
+        "title": "Rain at the Pier",
+        "body": "The morning ferry docked in a downpour, and the crate is brimming. Sort things into the right cubbies before the crowd piles up."
+      },
+      "outro": {
+        "body": "Ahmet got his metal-clasp wallet back, and Mr. Kemal saved his mother's scarf. Market opens this weekend, and Uncle Selim swears slips will get mixed up.",
+        "spoiler": true
+      },
+      "unlock": "Complete all 3 shifts of Chapter 1",
+      "recommendedBackground": "assets/backgrounds/office-rainy.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 4,
+          "tier": "Warm-up",
+          "title": "First Ferry Wave",
+          "brief": "Rain has hit the pier—tuck incoming items neatly into the tight cubbies before the counter jams up."
+        },
+        {
+          "number": 2,
+          "overall": 5,
+          "tier": "Rush",
+          "title": "Racing the Ferry Horn",
+          "brief": "Ahmet's cap washed onto the shelves in the squall—clear space fast before Cem calls the next ferry."
+        },
+        {
+          "number": 3,
+          "overall": 6,
+          "tier": "Chapter Finale",
+          "title": "The Navy Scarf",
+          "brief": "Mr. Kemal is coming for his mother's knit scarf—and quietly asking about a missing letter."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Market Day",
+      "place": "Market Square",
+      "season": "Autumn",
+      "weather": "Sunny",
+      "summary": "Check receipts against the ledger.",
+      "mechanic": "The Ledger and Dual Claims unlock. Compare a visitor's receipt or ID with the office record. When two people claim the same item, choose the owner whose description matches.",
+      "intro": {
+        "title": "Market Rush",
+        "body": "Everyone sounds certain on market morning. Never hand an item across the counter until its claim slip matches your ledger."
+      },
+      "outro": {
+        "body": "Mr. Kemal left red-faced for rushing without his glasses, but he respects the ledger now. Tomorrow the school bell rings—get ready for kids.",
+        "spoiler": true
+      },
+      "unlock": "Complete all 3 shifts of Chapter 2",
+      "recommendedBackground": "assets/backgrounds/office-market.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 7,
+          "tier": "Warm-up",
+          "title": "Stalls Going Up",
+          "brief": "Sunny market morning—check every claim slip and ID against the ledger before handing anything over."
+        },
+        {
+          "number": 2,
+          "overall": 8,
+          "tier": "Rush",
+          "title": "Midday Market Bustle",
+          "brief": "Look-alike slips and hurried claims are piling up—verify the ledger stamp before a single item leaves."
+        },
+        {
+          "number": 3,
+          "overall": 9,
+          "tier": "Chapter Finale",
+          "title": "The Mixed-Up Glasses",
+          "brief": "Rushing without his specs, Mr. Kemal is eyeing the wrong frames—trust your ledger and stay sharp."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Schoolyard",
+      "place": "Hill School",
+      "season": "Late Autumn",
+      "weather": "Cloudy",
+      "summary": "Kids give fuzzy clues — ask to narrow it down.",
+      "mechanic": "After school, children give vague descriptions. The clue still names the type of item but may leave out its color. Use «Ask» to learn the missing detail.",
+      "intro": {
+        "title": "After the Bell",
+        "body": "School's out and the counter is full of kids with half-remembered clues. Ask patiently—one small detail brings the match right out."
+      },
+      "outro": {
+        "body": "Auntie Nermin left beaming with her grandson's toy, and Can left a paper plane on the counter. Days are shorter—tomorrow's shift needs the lamp.",
+        "spoiler": true
+      },
+      "unlock": "Complete all 3 shifts of Chapter 3",
+      "recommendedBackground": "assets/backgrounds/office-school.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 10,
+          "tier": "Warm-up",
+          "title": "Recess Bell",
+          "brief": "Kids are dashing in from the autumn yard with half-finished clues—be patient and ask the right question."
+        },
+        {
+          "number": 2,
+          "overall": 11,
+          "tier": "Rush",
+          "title": "Backpack Mix-Up",
+          "brief": "The dismissal bell brings a chorus of vague descriptions—pin down colors and patterns before picking."
+        },
+        {
+          "number": 3,
+          "overall": 12,
+          "tier": "Chapter Finale",
+          "title": "The Wooden Toy",
+          "brief": "Auntie Nermin is hunting for the little wooden toy she bought for Can—find the sweetest keepsake of the day."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Night Shift",
+      "place": "The Office",
+      "season": "Winter",
+      "weather": "Night",
+      "summary": "Dim light — flip the lamp to spot details.",
+      "mechanic": "The shelves are dim on a winter night. Switch on the desk lamp to distinguish dark colors and small details.",
+      "intro": {
+        "title": "By Lamplight",
+        "body": "Winter dusk fell early and the shelves sit in shadow. Flip the desk lamp on first so dark colors and fine marks stay clear."
+      },
+      "outro": {
+        "body": "Ahmet grabbed his cap and made the final boat. Tomorrow's wind is already picking up—Uncle Selim says half the town can't remember a thing.",
+        "spoiler": true
+      },
+      "unlock": "Complete all 3 shifts of Chapter 4",
+      "recommendedBackground": "assets/backgrounds/office-night.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 13,
+          "tier": "Warm-up",
+          "title": "Winter Desk Lamp",
+          "brief": "A chilly winter night has settled over Kıyıbükü—colors blur in the dim shelves until you flick the lamp on."
+        },
+        {
+          "number": 2,
+          "overall": 14,
+          "tier": "Rush",
+          "title": "Last Ferry Shadows",
+          "brief": "Late commuters are ducking in from the dark—sweep the lamp across every detail before you hand it over."
+        },
+        {
+          "number": 3,
+          "overall": 15,
+          "tier": "Chapter Finale",
+          "title": "Catching the Night Bus",
+          "brief": "Ahmet needs his bag before the night bus pulls out—keep the beam steady and earn two warm simits."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Fuzzy Memories",
+      "place": "Around Town",
+      "season": "Winter",
+      "weather": "Cloudy",
+      "summary": "One detail might be off — ask to be sure.",
+      "mechanic": "Neighbors may misremember one detail. That does not necessarily make them tricksters: the first question corrects the faulty clue.",
+      "intro": {
+        "title": "South-Wind Fog",
+        "body": "The warm sea wind has everyone mixing up a detail or two today. If something sounds off, ask once—the real clue comes right out."
+      },
+      "outro": {
+        "body": "Mr. Kemal came back with a proper apology and a quiet tip: a stranger was asking about old claim slips. Tomorrow the desk phone won't stop.",
+        "spoiler": true
+      },
+      "unlock": "Complete all 3 shifts of Chapter 5",
+      "recommendedBackground": "assets/backgrounds/office-day.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 16,
+          "tier": "Warm-up",
+          "title": "A Hazy Morning",
+          "brief": "Memories are running foggy this crisp morning—if a detail sounds off, ask once to set it straight."
+        },
+        {
+          "number": 2,
+          "overall": 17,
+          "tier": "Rush",
+          "title": "Tangled Recollections",
+          "brief": "Auntie Nermin stops by with warm pastries while stories get tangled—dig a little deeper to spot the truth."
+        },
+        {
+          "number": 3,
+          "overall": 18,
+          "tier": "Chapter Finale",
+          "title": "The Stamped Envelope",
+          "brief": "Mr. Kemal is back with an apology and a proper slip—time to reunite him with his daughter's lost letter."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Phone Desk",
+      "place": "The Office",
+      "season": "Winter",
+      "weather": "Rainy",
+      "summary": "Callers reserve items and drop by later.",
+      "mechanic": "The office phone rings. Set aside the item the caller describes, then hand it over when its owner comes to the desk later.",
+      "intro": {
+        "title": "Busy Lines",
+        "body": "Rain won't quit, so neighbors are calling ahead. Pick up the phone, set their item aside, and keep it ready for when they walk in."
+      },
+      "outro": {
+        "body": "Auntie Nermin dropped off warm pastries, and Ms. Fulya mentioned a missing fair keepsake. Tomorrow Master Rıza sets up his repair tools here.",
+        "spoiler": true
+      },
+      "unlock": "Complete all 3 shifts of Chapter 6",
+      "recommendedBackground": "assets/backgrounds/office-rainy.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 19,
+          "tier": "Warm-up",
+          "title": "First Ring on the Line",
+          "brief": "The desk phone won't stop ringing in the winter rain—set aside each caller's item and tag it cleanly."
+        },
+        {
+          "number": 2,
+          "overall": 20,
+          "tier": "Rush",
+          "title": "Keeping Lines Clear",
+          "brief": "Callers and walk-ins are overlapping—keep every reserved item straight until its owner steps inside."
+        },
+        {
+          "number": 3,
+          "overall": 21,
+          "tier": "Chapter Finale",
+          "title": "Late-Afternoon Pickups",
+          "brief": "Everyone who phoned ahead is arriving at once—match each caller to the keepsake you held for them."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Fix-It Corner",
+      "place": "The Workshop",
+      "season": "Early Spring",
+      "weather": "Clear",
+      "summary": "Patch up damaged items before handoff.",
+      "mechanic": "Master Rıza's repair corner. Tap the 2–3 damaged spots to repair an item before handing it over; a completed repair pays 6–7 bonus coins.",
+      "intro": {
+        "title": "Rıza's Bench",
+        "body": "A few items took a beating on the road, so Master Rıza left his toolkit here. Patch up damaged pieces before handoff for happy neighbors."
+      },
+      "outro": {
+        "body": "Ahmet saved his bakery shutter, and Master Rıza left a tiny carved bird on the desk. Spring arrives tomorrow—along with the park's tabby cat.",
+        "spoiler": true
+      },
+      "unlock": "Complete all 3 shifts of Chapter 7",
+      "recommendedBackground": "assets/backgrounds/office-workshop.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 22,
+          "tier": "Warm-up",
+          "title": "Master Rıza's Bench",
+          "brief": "The fix-it corner is open—mend loose clasps and straps before handover to earn a neat coin bonus."
+        },
+        {
+          "number": 2,
+          "overall": 23,
+          "tier": "Rush",
+          "title": "Wrenches at Full Speed",
+          "brief": "Scuffed keepsakes are arriving back-to-back—keep your repair rhythm brisk without missing shelf details."
+        },
+        {
+          "number": 3,
+          "overall": 24,
+          "tier": "Chapter Finale",
+          "title": "The Bakery Shutter Key",
+          "brief": "Ahmet's spare bakery shutter key turned up by Rıza's bench—patch it up so the ovens open on time."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Stray Friends",
+      "place": "Town Park",
+      "season": "Spring",
+      "weather": "Clear",
+      "summary": "Mind the wandering cat and lost pets.",
+      "mechanic": "The park's tabby cat sits in cubbies or knocks items; tap it to shoo it away gently. One visitor looks for a lost cat named Pamuk by describing the item it was last sleeping on.",
+      "intro": {
+        "title": "Shelf Guest",
+        "body": "Spring is here, and the park's tabby is napping in the warm cubbies again. Shoo him gently—sometimes a pet's owner peeks in too."
+      },
+      "outro": {
+        "body": "Mr. Kemal now brings in lost items he spots by the door. Summer starts tomorrow—Deniz sent word that the first tourist ferry is docking.",
+        "spoiler": true
+      },
+      "unlock": "Complete all 3 shifts of Chapter 8",
+      "recommendedBackground": "assets/backgrounds/office-park.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 25,
+          "tier": "Warm-up",
+          "title": "Paws on the Shelves",
+          "brief": "Spring sunshine lured the park cat indoors again—gently shoo the little loafer off the shelf cubbies."
+        },
+        {
+          "number": 2,
+          "overall": 26,
+          "tier": "Rush",
+          "title": "Calls from the Park",
+          "brief": "Stray collars and curious paws are keeping the desk lively—spot the right item before the cat claims it."
+        },
+        {
+          "number": 3,
+          "overall": 27,
+          "tier": "Chapter Finale",
+          "title": "Kemal's Turn to Help",
+          "brief": "With his daughter's letter safe in his pocket, Mr. Kemal now brings strays in—wrap the park shift strong."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Tourist Season",
+      "place": "The Coast",
+      "season": "Summer",
+      "weather": "Sunny",
+      "summary": "Phrasebook clues plus a quick sketch hint.",
+      "mechanic": "Summer tourists arrive: Emma, Marco, Sofia, Liam, Clara, and Jonas. Combine their short clues with small picture hints.",
+      "intro": {
+        "title": "Summer Guests",
+        "body": "The coast is lively, and visitors are trying out phrasebook Turkish with quick sketches. Catch a word or two and send them off smiling."
+      },
+      "outro": {
+        "body": "Ahmet left two crisp simits on the counter before catching his bus. Watch out, though: Oğuz spotted that old-slip stranger back in town.",
+        "spoiler": true
+      },
+      "unlock": "Complete all 3 shifts of Chapter 9",
+      "recommendedBackground": "assets/backgrounds/office-tourist.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 28,
+          "tier": "Warm-up",
+          "title": "First Coast Visitors",
+          "brief": "Summer sun has filled Kıyıbükü's shore—read the phrasebook hints and little sketches to help visitors out."
+        },
+        {
+          "number": 2,
+          "overall": 29,
+          "tier": "Rush",
+          "title": "Postcards at the Pier",
+          "brief": "Sunhats, shades, and beach bags are pouring in—bridge the language gap with a sharp eye and a smile."
+        },
+        {
+          "number": 3,
+          "overall": 30,
+          "tier": "Chapter Finale",
+          "title": "Sunset Ferry Crowd",
+          "brief": "The last wave of travelers is racing for the sunset ferry—send them home with a fond Kıyıbükü memory."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Rush Hour",
+      "place": "Town Center",
+      "season": "Summer",
+      "weather": "Cloudy",
+      "summary": "Double queues and a ticking shift clock.",
+      "mechanic": "A timed queue with several waiting visitors begins. Tap a visitor in the queue to switch to them. The shift is lost if time runs out.",
+      "intro": {
+        "title": "Fairground Eve",
+        "body": "The square is packed, the line spills outside, and the clock is ticking. Mr. Kemal is holding the door—stay quick and sharp at the desk."
+      },
+      "outro": {
+        "body": "Mr. Kemal held the queue, and Auntie Nermin got her fan back. Tomorrow's the Fairground Finale—Ahmet warned us not to fall for any old slip!",
+        "spoiler": true
+      },
+      "unlock": "Complete all 3 shifts of Chapter 10",
+      "recommendedBackground": "assets/backgrounds/office-market.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 31,
+          "tier": "Warm-up",
+          "title": "Picking Up the Pace",
+          "brief": "Town center is buzzing on fairground eve—keep your cool and clear multiple lines before the clock runs down."
+        },
+        {
+          "number": 2,
+          "overall": 32,
+          "tier": "Rush",
+          "title": "The Red-Rose Fan",
+          "brief": "Auntie Nermin is frantic over her red-rose fan as the queue stretches—Mr. Kemal steps in to steady the line."
+        },
+        {
+          "number": 3,
+          "overall": 33,
+          "tier": "Chapter Finale",
+          "title": "Fairground Eve Watch",
+          "brief": "Mr. Kemal is managing the door while whispers of an old 1998-B slip circulate—finish rush hour spotless."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Fairground Finale",
+      "place": "The Fairground",
+      "season": "Summer",
+      "weather": "Sunny",
+      "summary": "Festival keepsakes, lights, and one last bluff.",
+      "mechanic": "The Kıyıbükü fair: themed items and decorations, a timed queue, and, in the final shift, a last trickster carrying a fake receipt.",
+      "intro": {
+        "title": "Kıyıbükü Fair",
+        "body": "Banners are up and the whole town is out. Return the festival keepsakes—and watch out for that slick stranger chasing an old slip."
+      },
+      "outro": {
+        "body": "The fake slip got caught and the square cheered. Nermin's letter, Ahmet's wildflowers, and Kemal's daughter's envelope all met at one desk.",
+        "spoiler": true
+      },
+      "unlock": "Complete all 3 shifts of Chapter 11",
+      "recommendedBackground": "assets/backgrounds/office-festival.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 34,
+          "tier": "Warm-up",
+          "title": "Fairground Lights Up",
+          "brief": "The Kıyıbükü fair is live and Ahmet brought wildflowers—put every skill to work for the festive crowd."
+        },
+        {
+          "number": 2,
+          "overall": 35,
+          "tier": "Rush",
+          "title": "Peak of the Fair",
+          "brief": "Fairground keepsakes, double claims, and rumors of a flipped-stamp slip collide—keep your eyes wide open.",
+          "spoiler": true
+        },
+        {
+          "number": 3,
+          "overall": 36,
+          "tier": "Chapter Finale",
+          "title": "Grand Finale & the Letter",
+          "brief": "Mr. Tarık arrives with the forged 1998-B slip—catch his bluff, hear the square cheer, and claim Auntie Nermin's letter.",
+          "spoiler": true
+        }
+      ]
+    }
+  ],
+  "modes": {
+    "story": {
+      "title": "Story",
+      "description": "Take over Mr. Rasim's counter and work 36 shifts across 12 chapters in Kıyıbükü.",
+      "unlock": "Available from the start"
+    },
+    "daily": {
+      "title": "Daily Shift",
+      "description": "The same shift for everyone, renewed every day at 00:00 UTC.",
+      "unlock": "Unlocks after Chapter 2",
+      "reset": "00:00 UTC",
+      "resetLocal": "03:00 Türkiye time (UTC+3)",
+      "visitors": 7,
+      "shelfItems": [
+        8,
+        9
+      ],
+      "startingPatience": 4,
+      "rules": [
+        "Each day's shift is generated on the device from a fixed seed based on the UTC date, so everyone plays the same shift, even offline.",
+        "There are 7 visitors and 8 or 9 items on the shelf. You normally start with 4 patience.",
+        "Your first run sets the official score.",
+        "Later runs are practice; only a better medal pays the difference.",
+        "Complete the Daily Shift on consecutive days to grow your streak. The Daily Shift resets every day at 00:00 UTC.",
+        "Each day uses one of 10 daily modifiers. On Sundays, a second modifier from a different group is added.",
+        "A 3-day streak pays 40 bonus coins; a 7-day streak pays 120."
+      ],
+      "score": {
+        "formula": "correct × 100 + dayCoins × 4 + maxStreak × 25 + (wrong = 0 ? 150 : 0) + patienceLeft × 30"
+      },
+      "medals": [
+        {
+          "id": "bronze",
+          "name": "Bronze",
+          "coins": 25,
+          "condition": "Complete the shift without meeting the gold or silver conditions"
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "coins": 50,
+          "condition": "At most 1 mistake and at least 850 points"
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "coins": 85,
+          "condition": "No mistakes and at least 1150 points"
+        }
+      ],
+      "perfect": "A flawless completed day is also recorded as perfect; 10 different perfect days earn a separate badge.",
+      "modifiers": [
+        {
+          "id": "lodos_ferry",
+          "name": "Gale Ferry Day",
+          "description": "The ferry docks twice; clearing it pays +20 coins."
+        },
+        {
+          "id": "double_claim_desk",
+          "name": "Double Claim Desk",
+          "description": "Two Double Claims today; each fair call pays +18 coins."
+        },
+        {
+          "id": "foggy_tags",
+          "name": "Foggy Tags",
+          "description": "Found tags take a moment to clear; trust details and questions."
+        },
+        {
+          "id": "rush_pier",
+          "name": "Rush Pier",
+          "description": "Two rushed passengers arrive; on-time handoffs pay +22 coins."
+        },
+        {
+          "id": "forgetful_town",
+          "name": "Forgetful Town",
+          "description": "Two neighbors misremember; the first question fixes it, Good Question +5."
+        },
+        {
+          "id": "night_lantern",
+          "name": "Night Lantern",
+          "description": "The shelf is dim; with the lamp on, Quick Hand pays +4 coins."
+        },
+        {
+          "id": "golden_closing",
+          "name": "Golden Closing",
+          "description": "The last 3 visitors pay 1.75x coins."
+        },
+        {
+          "id": "sharp_inspector",
+          "name": "Sharp Detective",
+          "description": "Start with 3 patience; each caught trickster gives +20 coins and +1 patience."
+        },
+        {
+          "id": "tourist_ferry",
+          "name": "Coast Visitors",
+          "description": "Two summer visitors drop by; a right handoff pays +15 coins."
+        },
+        {
+          "id": "craft_bench",
+          "name": "Craft Bench",
+          "description": "Two items need mending; a clean repair pays +8 coins."
+        }
+      ]
+    },
+    "endless": {
+      "title": "Endless Shift",
+      "description": "Pick a card after each wave and last as long as you can.",
+      "unlock": "Unlocks after Chapter 4",
+      "rules": [
+        "Each wave gets a little harder.",
+        "Cards bring both a perk and a cost.",
+        "Your best is the farthest wave you reach.",
+        "Each wave has 5 visitors. After a wave, choose one of 2 cards offered from a deck of 6; the card you just picked is not offered again immediately.",
+        "The shelf has 7 items in wave 1, 8 in wave 2, and 9 from wave 3 onward (Tea Break can add one). Difficulty rises as the waves continue."
+      ],
+      "cards": [
+        {
+          "id": "ferry_express",
+          "name": "Ferry Express",
+          "pro": "Every handoff pays +25% coins",
+          "con": "A ferry rush is certain next wave"
+        },
+        {
+          "id": "tea_break",
+          "name": "Tea Break",
+          "pro": "+1 patience, up to 5",
+          "con": "One extra shelf slot next wave"
+        },
+        {
+          "id": "vip_favor",
+          "name": "VIP Favor",
+          "pro": "Rushed passenger reward +25 coins",
+          "con": "70% chance of a rushed passenger"
+        },
+        {
+          "id": "sharp_eye",
+          "name": "Sharp Eye",
+          "pro": "Catching a trickster pays +20 coins",
+          "con": "One extra trickster in the wave"
+        },
+        {
+          "id": "twin_confrontation",
+          "name": "Twin Confrontation",
+          "pro": "A fair Double Claim call pays +22 coins",
+          "con": "A Double Claim is certain next wave"
+        },
+        {
+          "id": "quick_counter",
+          "name": "Quick Counter",
+          "pro": "Quick Hand +5 coins, 1.5x at closing",
+          "con": "Patience does not refill"
+        }
+      ],
+      "milestones": [
+        {
+          "deliveries": 10,
+          "coins": 20
+        },
+        {
+          "deliveries": 25,
+          "coins": 40
+        },
+        {
+          "deliveries": 50,
+          "coins": 75
+        },
+        {
+          "deliveries": 75,
+          "coins": 100
+        },
+        {
+          "deliveries": 100,
+          "coins": 150
+        }
+      ]
+    }
+  },
+  "charactersSection": {
+    "title": "The people of Kıyıbükü",
+    "intro": "Every time the door bell rings, familiar neighbors or summer visitors come to the counter."
+  },
+  "characters": [
+    {
+      "id": "nermin",
+      "name": "Auntie Nermin",
+      "description": "A warm, generous neighbor who searches for her mother's duck-handled umbrella, a toy bought for her grandson Can, her handkerchief, and a rose-patterned fan. She leaves a warm pastry on the counter.",
+      "portrait": "assets/characters/nermin.webp",
+      "story": [
+        {
+          "id": "nermin1",
+          "text": "Her mother's umbrella, left at the pier on a rainy Tuesday. She walked out praising the new clerk to Hatice.",
+          "spoiler": true,
+          "chapter": 1,
+          "shift": 3
+        },
+        {
+          "id": "nermin2",
+          "text": "Auntie Nermin came hunting for her grandson's wooden toy and left chatting about taking Can to the park.",
+          "spoiler": true,
+          "chapter": 4,
+          "shift": 3
+        },
+        {
+          "id": "nermin3",
+          "text": "She practically knows the shelves by heart now. She left a warm pastry for her handkerchief and smiled at Kemal.",
+          "spoiler": true,
+          "chapter": 7,
+          "shift": 3
+        },
+        {
+          "id": "nermin4",
+          "text": "She panicked over her red-rose fan on fairground eve. Once it was safe, she sighed: 'Now I can enjoy the square.'",
+          "spoiler": true,
+          "chapter": 11,
+          "shift": 2
+        },
+        {
+          "id": "nermin5",
+          "text": "Auntie Nermin's handwritten letter sits on the desk. The last line reads: 'You're Kıyıbükü's memory now.'",
+          "spoiler": true,
+          "chapter": 12,
+          "shift": 3
+        }
+      ]
+    },
+    {
+      "id": "ahmet",
+      "name": "Ahmet the Simit Seller",
+      "description": "A simit seller always rushing somewhere. He looks for his wallet, cap, spare bakery key, and bag, and shows his thanks with simits and wildflowers.",
+      "portrait": "assets/characters/ahmet.webp",
+      "story": [
+        {
+          "id": "ahmet1",
+          "text": "Ahmet the Simit Seller's buckled wallet with an old photo tucked inside. 'That's my bread money—thanks!' he called, sprinting.",
+          "spoiler": true,
+          "chapter": 2,
+          "shift": 2
+        },
+        {
+          "id": "ahmet2",
+          "text": "Ahmet dropped his cap rushing hot simits to the stormy pier. He grabbed it and waved to Cem at the ferry horn.",
+          "spoiler": true,
+          "chapter": 5,
+          "shift": 3
+        },
+        {
+          "id": "ahmet3",
+          "text": "His spare bakery shutter key came out of Rıza's corner good as new. 'Couldn't have opened without you!' he laughed.",
+          "spoiler": true,
+          "chapter": 8,
+          "shift": 3
+        },
+        {
+          "id": "ahmet4",
+          "text": "Ahmet grabbed his bag just before the night bus left—still making time to leave two crisp simits on the counter.",
+          "spoiler": true,
+          "chapter": 10,
+          "shift": 3
+        },
+        {
+          "id": "ahmet5",
+          "text": "On fairground morning Ahmet showed up with potted wildflowers. 'You saved me all year—this desk earned these.'",
+          "spoiler": true,
+          "chapter": 12,
+          "shift": 3
+        }
+      ]
+    },
+    {
+      "id": "kemal",
+      "name": "Mr. Kemal",
+      "description": "A polite, slightly absent-minded gentleman in glasses. He treasures the navy scarf his mother knit; after recovering his daughter's lost letter, he starts bringing found items to the office and helps organize the queue.",
+      "portrait": "assets/characters/kemal.webp",
+      "story": [
+        {
+          "id": "kemal1",
+          "text": "Mr. Kemal held his mother's knit navy scarf close, then asked softly if his daughter's lost letter had turned up.",
+          "spoiler": true,
+          "chapter": 2,
+          "shift": 3
+        },
+        {
+          "id": "kemal2",
+          "text": "Rushing without his glasses, Mr. Kemal claimed the wrong pair. He left embarrassed, still hunting for that letter.",
+          "spoiler": true,
+          "chapter": 3,
+          "shift": 3
+        },
+        {
+          "id": "kemal3",
+          "text": "Mr. Kemal returned with an apology and a proper slip. The stamped cream envelope was hers: 'I'm a friend here now.'",
+          "spoiler": true,
+          "chapter": 6,
+          "shift": 3
+        },
+        {
+          "id": "kemal4",
+          "text": "Mr. Kemal picked up his old navy book and dropped off a stray item he found outside. The letter stayed in his pocket.",
+          "spoiler": true,
+          "chapter": 9,
+          "shift": 3
+        },
+        {
+          "id": "kemal5",
+          "text": "Mr. Kemal kept the fairground-eve line moving. 'This desk gave me back my daughter's letter,' he told the crowd.",
+          "spoiler": true,
+          "chapter": 11,
+          "shift": 3
+        }
+      ]
+    },
+    {
+      "id": "rasim",
+      "name": "Mr. Rasim",
+      "description": "The previous clerk, who spent forty years at the Kıyıbükü lost-and-found office. The player takes over his counter and finds his notes on the desk. This kit contains no separate portrait of him.",
+      "portrait": null
+    },
+    {
+      "id": "riza",
+      "name": "Master Rıza",
+      "description": "A repairman of few words. He leaves his toolkit on the counter in Chapter 8 and carves a small wooden bird as a thank-you.",
+      "portrait": "assets/characters/riza.webp"
+    },
+    {
+      "id": "cem",
+      "name": "Cem",
+      "description": "Works at the pier ticket booth and announces arriving ferries.",
+      "portrait": "assets/characters/cem.webp"
+    },
+    {
+      "id": "hasan",
+      "name": "Uncle Hasan",
+      "description": "An older neighbor who visits the library; he leaves a tasseled wooden bookmark as thanks.",
+      "portrait": "assets/characters/hasan.webp"
+    },
+    {
+      "id": "hatice",
+      "name": "Auntie Hatice",
+      "description": "Auntie Nermin's neighbor and a tailor for forty years, she checks every stitch of her belongings.",
+      "portrait": "assets/characters/hatice.webp"
+    },
+    {
+      "id": "can",
+      "name": "Can",
+      "description": "Auntie Nermin's grandson. He jumps for joy when his item is found and leaves behind a paper airplane.",
+      "portrait": "assets/characters/can.webp"
+    },
+    {
+      "id": "selim",
+      "name": "Uncle Selim",
+      "description": "A loud-voiced market stallholder who leaves a handful of fresh walnuts as thanks.",
+      "portrait": null
+    },
+    {
+      "id": "deniz",
+      "name": "Deniz",
+      "description": "A young sailor who stops by the office during the summer crowds.",
+      "portrait": null
+    },
+    {
+      "id": "oguz",
+      "name": "Oğuz",
+      "description": "A reporter who admires the tidy office and gives the clerk a pocket magnifying glass for old tags.",
+      "portrait": null
+    },
+    {
+      "id": "t_emma",
+      "name": "Emma",
+      "chapter": 10,
+      "description": "One of the tourists visiting the Kıyıbükü coast in summer, in Chapter 10. An honest visitor who looks for a lost item using short phrases and a small picture hint.",
+      "portrait": "assets/characters/t_emma.webp"
+    },
+    {
+      "id": "t_marco",
+      "name": "Marco",
+      "chapter": 10,
+      "description": "One of the tourists visiting the Kıyıbükü coast in summer, in Chapter 10. An honest visitor who looks for a lost item using short phrases and a small picture hint.",
+      "portrait": "assets/characters/t_marco.webp"
+    },
+    {
+      "id": "t_sofia",
+      "name": "Sofia",
+      "chapter": 10,
+      "description": "One of the tourists visiting the Kıyıbükü coast in summer, in Chapter 10. An honest visitor who looks for a lost item using short phrases and a small picture hint.",
+      "portrait": null
+    },
+    {
+      "id": "t_liam",
+      "name": "Liam",
+      "chapter": 10,
+      "description": "One of the tourists visiting the Kıyıbükü coast in summer, in Chapter 10. An honest visitor who looks for a lost item using short phrases and a small picture hint.",
+      "portrait": null
+    },
+    {
+      "id": "t_clara",
+      "name": "Clara",
+      "chapter": 10,
+      "description": "One of the tourists visiting the Kıyıbükü coast in summer, in Chapter 10. An honest visitor who looks for a lost item using short phrases and a small picture hint.",
+      "portrait": null
+    },
+    {
+      "id": "t_jonas",
+      "name": "Jonas",
+      "chapter": 10,
+      "description": "One of the tourists visiting the Kıyıbükü coast in summer, in Chapter 10. An honest visitor who looks for a lost item using short phrases and a small picture hint.",
+      "portrait": null
+    },
+    {
+      "id": "tarik",
+      "name": "Mr. Tarık",
+      "chapter": 12,
+      "spoiler": true,
+      "description": "The trickster who arrives in the festival finale with a fake 1998-B receipt. The stamp on his receipt is reversed.",
+      "portrait": null
+    }
+  ],
+  "collection": {
+    "badges": {
+      "title": "24 badges",
+      "total": 24,
+      "totalPoints": 965,
+      "items": [
+        {
+          "id": "st_first_shift",
+          "title": "First Shift",
+          "description": "You finished your first shift.",
+          "goal": "Finish your first shift.",
+          "category": "Story",
+          "tier": "Bronze",
+          "points": 25,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 10,
+          "reward": "+10 coins",
+          "icon": "assets/badges/keb_ach_st_first_shift.webp"
+        },
+        {
+          "id": "st_half_town",
+          "title": "Halfway Home",
+          "description": "You finished 6 chapters.",
+          "goal": "Finish 6 chapters.",
+          "category": "Story",
+          "tier": "Bronze",
+          "points": 25,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 30,
+          "reward": "+30 coins",
+          "icon": "assets/badges/keb_ach_st_half_town.webp"
+        },
+        {
+          "id": "st_festival_finale",
+          "title": "Festival Finale",
+          "description": "You finished chapter 12.",
+          "goal": "Finish chapter 12.",
+          "category": "Story",
+          "tier": "Gold",
+          "points": 60,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 0,
+          "reward": "Title: Festival Clerk",
+          "icon": "assets/badges/keb_ach_st_festival_finale.webp"
+        },
+        {
+          "id": "st_arcs_all",
+          "title": "Neighborhood Stories",
+          "description": "You completed every story of Nermin, Ahmet and Kemal.",
+          "goal": "Complete every story of Nermin, Ahmet and Kemal.",
+          "category": "Story",
+          "tier": "Gold",
+          "points": 60,
+          "type": "incremental",
+          "steps": 15,
+          "coinReward": 0,
+          "reward": "Title: Festival Clerk",
+          "icon": "assets/badges/keb_ach_st_arcs_all.webp"
+        },
+        {
+          "id": "st_three_star_all",
+          "title": "Star Office",
+          "description": "You earned 3 stars in all 12 chapters.",
+          "goal": "Earn 3 stars in all 12 chapters.",
+          "category": "Story",
+          "tier": "Gold",
+          "points": 60,
+          "type": "incremental",
+          "steps": 12,
+          "coinReward": 0,
+          "reward": "Title: Festival Clerk",
+          "icon": "assets/badges/keb_ach_st_three_star_all.webp"
+        },
+        {
+          "id": "dt_good_ask",
+          "title": "Good Question",
+          "description": "You earned the Good Question bonus.",
+          "goal": "Earn the Good Question bonus.",
+          "category": "Detection",
+          "tier": "Bronze",
+          "points": 25,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 10,
+          "reward": "+10 coins",
+          "icon": "assets/badges/keb_ach_dt_good_ask.webp"
+        },
+        {
+          "id": "dt_good_ask_25",
+          "title": "Careful Ear",
+          "description": "You earned the Good Question bonus 25 times.",
+          "goal": "Earn the Good Question bonus 25 times.",
+          "category": "Detection",
+          "tier": "Silver",
+          "points": 40,
+          "type": "incremental",
+          "steps": 25,
+          "coinReward": 40,
+          "reward": "+40 coins",
+          "icon": "assets/badges/keb_ach_dt_good_ask_25.webp"
+        },
+        {
+          "id": "dt_trickster_10",
+          "title": "Trickster Catcher",
+          "description": "You caught 10 tricksters.",
+          "goal": "Catch 10 tricksters.",
+          "category": "Detection",
+          "tier": "Silver",
+          "points": 40,
+          "type": "incremental",
+          "steps": 10,
+          "coinReward": 0,
+          "reward": "Title: Festival Clerk",
+          "icon": "assets/badges/keb_ach_dt_trickster_10.webp"
+        },
+        {
+          "id": "dt_dual_clean",
+          "title": "Rightful Owner",
+          "description": "You picked the true owner in a Dual Claim without a mistake.",
+          "goal": "Pick the true owner in a Dual Claim without a mistake.",
+          "category": "Detection",
+          "tier": "Bronze",
+          "points": 25,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 15,
+          "reward": "+15 coins",
+          "icon": "assets/badges/keb_ach_dt_dual_clean.webp"
+        },
+        {
+          "id": "dt_fever3",
+          "title": "Legendary Streak",
+          "description": "You reached Fever III.",
+          "goal": "Reach Fever III.",
+          "category": "Detection",
+          "tier": "Silver",
+          "points": 40,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 25,
+          "reward": "+25 coins",
+          "icon": "assets/badges/keb_ach_dt_fever3.webp"
+        },
+        {
+          "id": "dt_perfect_shift",
+          "title": "Perfect Shift",
+          "description": "You finished a shift with no mistakes and no lost patience.",
+          "goal": "Finish a shift with no mistakes and no lost patience.",
+          "category": "Detection",
+          "tier": "Silver",
+          "points": 40,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 25,
+          "reward": "+25 coins",
+          "icon": "assets/badges/keb_ach_dt_perfect_shift.webp"
+        },
+        {
+          "id": "dt_honest_missing",
+          "title": "Honest Answer",
+          "description": "You correctly said an item was not on the shelf.",
+          "goal": "Correctly say an item was not on the shelf.",
+          "category": "Detection",
+          "tier": "Bronze",
+          "points": 25,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 10,
+          "reward": "+10 coins",
+          "icon": "assets/badges/keb_ach_dt_honest_missing.webp"
+        },
+        {
+          "id": "dy_first_daily",
+          "title": "Today's Shift",
+          "description": "You finished your first Daily Shift.",
+          "goal": "Finish your first Daily Shift.",
+          "category": "Daily Shift",
+          "tier": "Bronze",
+          "points": 25,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 15,
+          "reward": "+15 coins",
+          "icon": "assets/badges/keb_ach_dy_first_daily.webp"
+        },
+        {
+          "id": "dy_streak_7",
+          "title": "One Good Week",
+          "description": "You played the Daily Shift 7 days in a row.",
+          "goal": "Play the Daily Shift 7 days in a row.",
+          "category": "Daily Shift",
+          "tier": "Silver",
+          "points": 40,
+          "type": "incremental",
+          "steps": 7,
+          "coinReward": 0,
+          "reward": "Title: Festival Clerk",
+          "icon": "assets/badges/keb_ach_dy_streak_7.webp"
+        },
+        {
+          "id": "dy_streak_30",
+          "title": "Clerk of the Month",
+          "description": "You played the Daily Shift 30 days in a row.",
+          "goal": "Play the Daily Shift 30 days in a row.",
+          "category": "Daily Shift",
+          "tier": "Gold",
+          "points": 60,
+          "type": "incremental",
+          "steps": 30,
+          "coinReward": 0,
+          "reward": "Title: Festival Clerk",
+          "icon": "assets/badges/keb_ach_dy_streak_30.webp"
+        },
+        {
+          "id": "dy_perfect_10",
+          "title": "Ten Perfect Days",
+          "description": "You finished the Daily Shift flawlessly on 10 different days.",
+          "goal": "Finish the Daily Shift flawlessly on 10 different days.",
+          "category": "Daily Shift",
+          "tier": "Gold",
+          "points": 60,
+          "type": "incremental",
+          "steps": 10,
+          "coinReward": 0,
+          "reward": "Title: Festival Clerk",
+          "icon": "assets/badges/keb_ach_dy_perfect_10.webp"
+        },
+        {
+          "id": "al_album_half",
+          "title": "Half the Album",
+          "description": "You filled half of the album.",
+          "goal": "Fill half of the album.",
+          "category": "Collection",
+          "tier": "Bronze",
+          "points": 25,
+          "type": "incremental",
+          "steps": 21,
+          "coinReward": 20,
+          "reward": "+20 coins",
+          "icon": "assets/badges/keb_ach_al_album_half.webp"
+        },
+        {
+          "id": "al_album_full",
+          "title": "Full Album",
+          "description": "You added all 41 item types to the album.",
+          "goal": "Add all 41 item types to the album.",
+          "category": "Collection",
+          "tier": "Gold",
+          "points": 60,
+          "type": "incremental",
+          "steps": 41,
+          "coinReward": 0,
+          "reward": "Title: Festival Clerk",
+          "icon": "assets/badges/keb_ach_al_album_full.webp"
+        },
+        {
+          "id": "al_decor_first",
+          "title": "First Decoration",
+          "description": "You bought your first office decoration.",
+          "goal": "Buy your first office decoration.",
+          "category": "Collection",
+          "tier": "Bronze",
+          "points": 25,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 10,
+          "reward": "+10 coins",
+          "icon": "assets/badges/keb_ach_al_decor_first.webp"
+        },
+        {
+          "id": "al_decor_all",
+          "title": "Cozy Office",
+          "description": "You bought all 20 basic office decorations.",
+          "goal": "Buy all 20 basic office decorations.",
+          "category": "Collection",
+          "tier": "Silver",
+          "points": 40,
+          "type": "incremental",
+          "steps": 20,
+          "coinReward": 0,
+          "reward": "Title: Festival Clerk",
+          "icon": "assets/badges/keb_ach_al_decor_all.webp"
+        },
+        {
+          "id": "en_round_10",
+          "title": "Tenth Round",
+          "description": "You reached round 10 in Endless Shift.",
+          "goal": "Reach round 10 in Endless Shift.",
+          "category": "Endless Shift",
+          "tier": "Bronze",
+          "points": 25,
+          "type": "incremental",
+          "steps": 10,
+          "coinReward": 30,
+          "reward": "+30 coins",
+          "icon": "assets/badges/keb_ach_en_round_10.webp"
+        },
+        {
+          "id": "en_round_20",
+          "title": "Night Watch",
+          "description": "You reached round 20 in Endless Shift.",
+          "goal": "Reach round 20 in Endless Shift.",
+          "category": "Endless Shift",
+          "tier": "Silver",
+          "points": 40,
+          "type": "incremental",
+          "steps": 20,
+          "coinReward": 0,
+          "reward": "Title: Festival Clerk",
+          "icon": "assets/badges/keb_ach_en_round_20.webp"
+        },
+        {
+          "id": "en_modifiers_all",
+          "title": "Ready for Any Weather",
+          "description": "You won a wave with each of the 6 Endless Shift cards.",
+          "goal": "Win a wave with each of the 6 Endless Shift cards.",
+          "category": "Endless Shift",
+          "tier": "Gold",
+          "points": 60,
+          "type": "incremental",
+          "steps": 6,
+          "coinReward": 0,
+          "reward": "Title: Festival Clerk",
+          "icon": "assets/badges/keb_ach_en_modifiers_all.webp"
+        },
+        {
+          "id": "en_hard_clean",
+          "title": "Quick Counter, Clean Work",
+          "description": "You finished a Short Patience or Quick Counter round with no mistakes.",
+          "goal": "Finish a Quick Counter wave with no mistakes.",
+          "category": "Endless Shift",
+          "tier": "Silver",
+          "points": 40,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 40,
+          "reward": "+40 coins",
+          "icon": "assets/badges/keb_ach_en_hard_clean.webp"
+        }
+      ]
+    },
+    "album": {
+      "title": "The 41-card album",
+      "description": "Each item type is one album card. Cards you have not found appear locked; found cards tell the item's story. The 15 stories of Nermin, Ahmet, and Kemal are also collected as story arcs.",
+      "total": 41,
+      "items": [
+        {
+          "id": "semsiye",
+          "name": "umbrella",
+          "image": "assets/items/semsiye.webp"
+        },
+        {
+          "id": "cuzdan",
+          "name": "wallet",
+          "image": "assets/items/cuzdan.webp"
+        },
+        {
+          "id": "anahtarlik",
+          "name": "keychain",
+          "image": null
+        },
+        {
+          "id": "sapka",
+          "name": "hat",
+          "image": null
+        },
+        {
+          "id": "eldiven",
+          "name": "gloves",
+          "image": null
+        },
+        {
+          "id": "kitap",
+          "name": "book",
+          "image": null
+        },
+        {
+          "id": "ayi",
+          "name": "teddy bear",
+          "image": null
+        },
+        {
+          "id": "gozluk",
+          "name": "glasses",
+          "image": "assets/items/gozluk.webp"
+        },
+        {
+          "id": "atki",
+          "name": "scarf",
+          "image": "assets/items/atki.webp"
+        },
+        {
+          "id": "telefon",
+          "name": "phone case",
+          "image": null
+        },
+        {
+          "id": "tespih",
+          "name": "prayer beads",
+          "image": "assets/items/tespih.webp"
+        },
+        {
+          "id": "nazarlik",
+          "name": "evil-eye charm",
+          "image": "assets/items/nazarlik.webp"
+        },
+        {
+          "id": "termos",
+          "name": "thermos",
+          "image": "assets/items/termos.webp"
+        },
+        {
+          "id": "cayseti",
+          "name": "tea set",
+          "image": null
+        },
+        {
+          "id": "kolsaati",
+          "name": "watch",
+          "image": null
+        },
+        {
+          "id": "bere",
+          "name": "beanie",
+          "image": null
+        },
+        {
+          "id": "cantasirt",
+          "name": "backpack",
+          "image": null
+        },
+        {
+          "id": "ayakkabi",
+          "name": "kids' shoes",
+          "image": null
+        },
+        {
+          "id": "kulaklik",
+          "name": "headphones",
+          "image": null
+        },
+        {
+          "id": "kalemlik",
+          "name": "pencil case",
+          "image": null
+        },
+        {
+          "id": "foto",
+          "name": "camera",
+          "image": "assets/items/foto.webp"
+        },
+        {
+          "id": "mektup",
+          "name": "letter",
+          "image": "assets/items/mektup.webp"
+        },
+        {
+          "id": "yelpaze",
+          "name": "fan",
+          "image": "assets/items/yelpaze.webp"
+        },
+        {
+          "id": "emzik",
+          "name": "pacifier",
+          "image": null
+        },
+        {
+          "id": "radyocik",
+          "name": "pocket radio",
+          "image": "assets/items/radyocik.webp"
+        },
+        {
+          "id": "simit",
+          "name": "simit",
+          "image": "assets/items/simit.webp"
+        },
+        {
+          "id": "caybardagi",
+          "name": "tea glass",
+          "image": "assets/items/caybardagi.webp"
+        },
+        {
+          "id": "mendil",
+          "name": "handkerchief",
+          "image": "assets/items/mendil.webp"
+        },
+        {
+          "id": "canta",
+          "name": "handbag",
+          "image": null
+        },
+        {
+          "id": "oyuncak",
+          "name": "toy car",
+          "image": null
+        },
+        {
+          "id": "biskuvikutusu",
+          "name": "biscuit tin",
+          "image": null
+        },
+        {
+          "id": "anahtar",
+          "name": "key",
+          "image": "assets/items/anahtar.webp"
+        },
+        {
+          "id": "cuzdan_kart",
+          "name": "ID card",
+          "image": null
+        },
+        {
+          "id": "saksi",
+          "name": "flowerpot",
+          "image": "assets/items/saksi.webp"
+        },
+        {
+          "id": "top",
+          "name": "ball",
+          "image": null
+        },
+        {
+          "id": "mum",
+          "name": "candle",
+          "image": null
+        },
+        {
+          "id": "gozluk_gunes",
+          "name": "sunglasses",
+          "image": null
+        },
+        {
+          "id": "fener",
+          "name": "flashlight",
+          "image": null
+        },
+        {
+          "id": "bisiklettok",
+          "name": "bike lock",
+          "image": null
+        },
+        {
+          "id": "sal",
+          "name": "shawl",
+          "image": null
+        },
+        {
+          "id": "ceptelefonu",
+          "name": "phone",
+          "image": null
+        }
+      ]
+    },
+    "decorations": {
+      "title": "20 office decorations",
+      "description": "Make the office cozy, just the way you like it.",
+      "total": 20,
+      "items": [
+        {
+          "id": "bitki",
+          "name": "Potted Plant",
+          "description": "A touch of green by the desk",
+          "price": 30
+        },
+        {
+          "id": "radyo",
+          "name": "Old Radio",
+          "description": "A crackly radio on the shelf",
+          "price": 50
+        },
+        {
+          "id": "kedi",
+          "name": "Cat Bed",
+          "description": "The cat naps here, sometimes",
+          "price": 70
+        },
+        {
+          "id": "poster",
+          "name": "Town Poster",
+          "description": "A poster hung on the wall",
+          "price": 40
+        },
+        {
+          "id": "lamba",
+          "name": "Desk Lamp",
+          "description": "A warm glow",
+          "price": 55
+        },
+        {
+          "id": "saatduvar",
+          "name": "Wall Clock Trim",
+          "description": "An extra pendulum ornament",
+          "price": 45
+        },
+        {
+          "id": "cicek",
+          "name": "Vase of Flowers",
+          "description": "Fresh flowers on the desk",
+          "price": 35
+        },
+        {
+          "id": "kitap",
+          "name": "Old Notebooks",
+          "description": "A stack of books by the shelf",
+          "price": 40
+        },
+        {
+          "id": "fincan",
+          "name": "Tea Cup",
+          "description": "A steaming cup of tea",
+          "price": 25
+        },
+        {
+          "id": "pencere",
+          "name": "Curtain",
+          "description": "A lace curtain at the window",
+          "price": 60
+        },
+        {
+          "id": "halı",
+          "name": "Small Rug",
+          "description": "A kilim in front of the desk",
+          "price": 80
+        },
+        {
+          "id": "ayna",
+          "name": "Wall Mirror",
+          "description": "A round mirror",
+          "price": 65
+        },
+        {
+          "id": "bayrak",
+          "name": "Town Flag",
+          "description": "A festive flag",
+          "price": 55
+        },
+        {
+          "id": "kutu",
+          "name": "Cardboard Box",
+          "description": "A corner for storage",
+          "price": 20
+        },
+        {
+          "id": "mumluk",
+          "name": "Candle Holder",
+          "description": "Evening light",
+          "price": 45
+        },
+        {
+          "id": "tablo",
+          "name": "Oil Painting",
+          "description": "A view of the town",
+          "price": 90
+        },
+        {
+          "id": "sef",
+          "name": "Chief Badge",
+          "description": "A badge hung on the wall",
+          "price": 100
+        },
+        {
+          "id": "zil",
+          "name": "Desk Bell",
+          "description": "Ding!",
+          "price": 50
+        },
+        {
+          "id": "askilik",
+          "name": "Coat Rack",
+          "description": "Beside the door",
+          "price": 70
+        },
+        {
+          "id": "terlik",
+          "name": "Guest Slippers",
+          "description": "By the doorway",
+          "price": 30
+        }
+      ]
+    },
+    "itemAttributes": {
+      "colors": [
+        {
+          "id": "kirmizi",
+          "name": "red"
+        },
+        {
+          "id": "mavi",
+          "name": "blue"
+        },
+        {
+          "id": "yesil",
+          "name": "green"
+        },
+        {
+          "id": "sari",
+          "name": "yellow"
+        },
+        {
+          "id": "kahve",
+          "name": "brown"
+        },
+        {
+          "id": "pembe",
+          "name": "pink"
+        },
+        {
+          "id": "mor",
+          "name": "purple"
+        },
+        {
+          "id": "turuncu",
+          "name": "orange"
+        },
+        {
+          "id": "gri",
+          "name": "gray"
+        },
+        {
+          "id": "siyah",
+          "name": "black"
+        },
+        {
+          "id": "lacivert",
+          "name": "navy"
+        },
+        {
+          "id": "krem",
+          "name": "cream"
+        }
+      ],
+      "patterns": [
+        "plain",
+        "striped",
+        "polka-dot",
+        "plaid"
+      ]
+    },
+    "sound": {
+      "title": "The sounds of the counter",
+      "body": "A brass bell, turning ledger pages, a heavy stamp, wooden shelves, and clinking coins, set against coastal ferry, night harbor, and window-rain ambience. The music changes for day, night, and rain, and adds layers as your streak grows."
+    }
+  },
+  "screenshots": [
+    {
+      "image": "assets/screenshots/en/01-title.webp",
+      "alt": "Lost & Found Desk title screen with the coastal town office"
+    },
+    {
+      "image": "assets/screenshots/en/02-map-shifts.webp",
+      "alt": "Chapter map and the three shifts of the first chapter"
+    },
+    {
+      "image": "assets/screenshots/en/03-gameplay.webp",
+      "alt": "A visitor at the counter, a speech bubble, and a shelf of items"
+    },
+    {
+      "image": "assets/screenshots/en/04-summary-badge.webp",
+      "alt": "Summary of a three-star perfect shift"
+    },
+    {
+      "image": "assets/screenshots/en/05-album-shop.webp",
+      "alt": "Office decoration shop where items are bought with coins"
+    }
+  ],
+  "privacy": {
+    "title": "Completely free. Completely yours.",
+    "body": "No ads, no in-app purchases, no tracking. The whole game is playable offline; you do not need an account, and your progress is stored only on your device.",
+    "points": [
+      "100% free; coins are earned only by playing.",
+      "No ads, in-app purchases, analytics, or tracking.",
+      "Playable offline; the game has no custom server or database.",
+      "Optional Apple Game Center and Google Play Games Services provide achievements and leaderboards; only Apple or Google processes that data."
+    ],
+    "link": "https://brkkaraca.github.io/kayip-esya-burosu-site/privacy/"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "Is the game really free?",
+        "answer": "Yes. The game is completely free, with no ads and no in-app purchases. You earn coins only by playing."
+      },
+      {
+        "question": "Can I play without internet?",
+        "answer": "Yes. Story, Daily Shift, and Endless Shift are playable offline. An internet connection is only needed to sync achievements and scores with the optional game services."
+      },
+      {
+        "question": "Which languages are available?",
+        "answer": "The entire game is in Turkish and English. You can change the language at any time in Office Settings."
+      },
+      {
+        "question": "When do Daily Shift and Endless Shift unlock?",
+        "answer": "Daily Shift unlocks after Chapter 2, and Endless Shift unlocks after Chapter 4."
+      },
+      {
+        "question": "When does the Daily Shift reset?",
+        "answer": "It resets every day at 00:00 UTC (03:00 in Türkiye). Everyone plays the same shift on the same day."
+      },
+      {
+        "question": "How do I unlock the next chapter?",
+        "answer": "Complete all 3 shifts of the current chapter. Chapters are not locked behind reputation points."
+      },
+      {
+        "question": "Do I need Game Center or Play Games?",
+        "answer": "No. These services are optional, and the entire game can be played without them."
+      },
+      {
+        "question": "Where is my progress saved, and how do I delete it?",
+        "answer": "Your progress is stored only on your device. From the main menu, open Office Settings → Save Data → Reset the Ledger. Progress cannot be reset during a shift. Deleting the local save does not automatically delete achievements and scores held by Apple or Google."
+      },
+      {
+        "question": "Are there accessibility options?",
+        "answer": "Yes: large text, reduced motion, a vibration setting, and separate controls for music, counter sounds, and ambience."
+      },
+      {
+        "question": "How can I get support?",
+        "answer": "Visit the support page or write to iletisim@burakkaraca.com.tr."
+      }
+    ]
+  },
+  "download": {
+    "title": "The tea is ready, and the counter is waiting",
+    "body": "Welcome to Kıyıbükü. Free for iOS and Android.",
+    "image": "assets/branding/feature-graphic-en.png"
+  },
+  "footer": {
+    "support": "https://brkkaraca.github.io/kayip-esya-burosu-site/support/",
+    "privacy": "https://brkkaraca.github.io/kayip-esya-burosu-site/privacy/",
+    "contact": "mailto:iletisim@burakkaraca.com.tr",
+    "contactEmail": "iletisim@burakkaraca.com.tr"
+  },
+  "store": {
+    "version": "3.0.0",
+    "title": "Lost & Found Desk",
+    "bundleId": "com.kayipesya.burosu",
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "price": "Free",
+    "genre": "Puzzle",
+    "releaseStatus": "In preparation; not publicly released on the stores as of December 30, 2026.",
+    "appStore": {
+      "appId": "6853811289",
+      "name": "Lost & Found Desk",
+      "url": "https://apps.apple.com/app/id6853811289",
+      "subtitle": "Cozy clue-matching puzzles",
+      "promotionalText": "36 story shifts, Daily Shift and Endless Shift, now in full Turkish and English. Completely free, with no ads and no purchases.",
+      "keywords": [
+        "puzzle",
+        "matching",
+        "clue",
+        "detective",
+        "cozy",
+        "relaxing",
+        "story",
+        "shelf",
+        "office",
+        "town",
+        "offline",
+        "casual",
+        "turkish",
+        "logic"
+      ],
+      "description": "You run the busiest lost-and-found office in town.\n\nSomeone walks in and describes what they lost: an umbrella, a string of prayer beads, an evil-eye charm, a thermos… You check the shelf. Colour, tag, one small detail: which one is really theirs? If two items look alike, ask the visitor a question. Hand over the right item and someone goes home happy. If the visitor is an impostor, it's up to you to turn them away.\n\nFULL TURKISH & ENGLISH SUPPORT\nThe whole game is available in Turkish and English. Switch languages at any time in Office Settings.\n\nHOW TO PLAY\n• Listen to the visitor's description\n• Inspect the items on the shelf and their tags\n• Ask a question when you're unsure\n• Hand over the right item and turn away impostors\n• Use the coins you earn to decorate your office\n\nSTORY\n12 Chapters × 3 Shifts = 36 Story Shifts. From the ferry pier to the market, from the schoolyard to the night shift and the town festival, every chapter brings a new rule. Meet Nermin, Ahmet, Kemal and the other familiar faces of town.\n• Build a streak with correct handoffs and earn tips\n• Handle the rush when the ferry arrives and help hurried passengers\n• When two people claim the same item, find its rightful owner\n\nBEYOND THE STORY\n• Daily Shift (resets 00:00 UTC): a new shift every day, with medals and daily streaks\n• Endless Shift with modifiers: between rounds, pick cards that each bring an advantage and a drawback, and beat your own record\n• 24 achievements/badges & 41 album cards: collect the town's belongings in your album and decorate the office your way\n\nLEADERBOARDS\nOptionally connect Apple Game Center on iOS or Google Play Games Services on Android to share your achievements and compete on 3 leaderboards: Daily Shift, Endless Shift and Longest Streak.\n\nFREE AND OFFLINE\n100% free, no ads, no IAP, no data collection, playable offline. No developer server and no game account are needed; your progress is saved on your device. Only if you choose to use Game Center or Play Games Services do Apple or Google process your achievement and leaderboard data.\n\nThe office lights are on and the tea is ready. The desk is yours."
+    },
+    "googlePlay": {
+      "package": "com.kayipesya.burosu",
+      "name": "Lost & Found Desk",
+      "url": "https://play.google.com/store/apps/details?id=com.kayipesya.burosu",
+      "shortDescription": "36 story shifts and daily puzzles. In Turkish and English. Free, no ads.",
+      "fullDescription": "You run the busiest lost-and-found office in town.\n\nSomeone walks in and describes what they lost: an umbrella, a string of prayer beads, an evil-eye charm, a thermos… You check the shelf. Colour, tag, one small detail: which one is really theirs? If two items look alike, ask the visitor a question. Hand over the right item and someone goes home happy. If the visitor is an impostor, it's up to you to turn them away.\n\nFULL TURKISH & ENGLISH SUPPORT\nThe whole game is available in Turkish and English. Switch languages at any time in Office Settings.\n\nHOW TO PLAY\n• Listen to the visitor's description\n• Inspect the items on the shelf and their tags\n• Ask a question when you're unsure\n• Hand over the right item and turn away impostors\n• Use the coins you earn to decorate your office\n\nSTORY\n12 Chapters × 3 Shifts = 36 Story Shifts. From the ferry pier to the market, from the schoolyard to the night shift and the town festival, every chapter brings a new rule. Meet Nermin, Ahmet, Kemal and the other familiar faces of town.\n• Build a streak with correct handoffs and earn tips\n• Handle the rush when the ferry arrives and help hurried passengers\n• When two people claim the same item, find its rightful owner\n\nBEYOND THE STORY\n• Daily Shift (resets 00:00 UTC): a new shift every day, with medals and daily streaks\n• Endless Shift with modifiers: between rounds, pick cards that each bring an advantage and a drawback, and beat your own record\n• 24 achievements/badges & 41 album cards: collect the town's belongings in your album and decorate the office your way\n\nLEADERBOARDS\nOptionally connect Google Play Games Services to share your achievements and compete on 3 leaderboards: Daily Shift, Endless Shift and Longest Streak.\n\nFREE AND OFFLINE\n100% free, no ads, no IAP, no data collection, playable offline. No developer server and no game account are needed; your progress is saved on your device. Only if you choose to use Google Play Games Services does Google process your achievement and leaderboard data.\n\nThe office lights are on and the tea is ready. The desk is yours."
+    },
+    "leaderboards": [
+      {
+        "id": "keb_lb_daily_utc",
+        "name": "Daily Shift"
+      },
+      {
+        "id": "keb_lb_endless",
+        "name": "Endless Shift"
+      },
+      {
+        "id": "keb_lb_best_streak",
+        "name": "Longest Streak"
+      }
+    ],
+    "links": {
+      "support": "https://brkkaraca.github.io/kayip-esya-burosu-site/support/",
+      "privacy": "https://brkkaraca.github.io/kayip-esya-burosu-site/privacy/",
+      "contactEmail": "iletisim@burakkaraca.com.tr",
+      "contact": "mailto:iletisim@burakkaraca.com.tr"
+    }
+  }
+}

@@ -1,0 +1,1983 @@
+{
+  "locale": "tr-TR",
+  "title": "Kayıp Eşya Bürosu: Kıyıbükü",
+  "navigation": [
+    {
+      "id": "how-to-play",
+      "label": "Nasıl Oynanır"
+    },
+    {
+      "id": "chapters",
+      "label": "Bölümler"
+    },
+    {
+      "id": "characters",
+      "label": "Kasabalılar"
+    },
+    {
+      "id": "modes",
+      "label": "Modlar"
+    },
+    {
+      "id": "collection",
+      "label": "Koleksiyon"
+    },
+    {
+      "id": "faq",
+      "label": "Sıkça Sorulanlar"
+    }
+  ],
+  "hero": {
+    "eyebrow": "Kıyıbükü Kayıp Eşya Bürosu",
+    "title": "Kayıp Eşya Bürosu: Kıyıbükü",
+    "headline": "İpucunu dinle, sahibini bul",
+    "body": "Rasim Bey'in kırk yıllık tezgâhını devral, kasabalıları dinle ve kaybolan hatıraları sahiplerine ulaştır. Ücretsiz, reklamsız ve çevrimdışı oynanır.",
+    "primaryCta": "Yakında App Store ve Google Play'de",
+    "secondaryCta": "Nasıl oynanır?",
+    "note": "Ücretsiz · Reklamsız · Çevrimdışı · Türkçe ve İngilizce",
+    "image": "assets/screenshots/tr/03-gameplay.webp",
+    "background": "assets/backgrounds/office-day.webp"
+  },
+  "stats": [
+    {
+      "value": 12,
+      "label": "Bölüm"
+    },
+    {
+      "value": 36,
+      "label": "Hikâye vardiyası"
+    },
+    {
+      "value": 41,
+      "label": "Albüm kartı"
+    },
+    {
+      "value": 24,
+      "label": "Rozet"
+    },
+    {
+      "value": 20,
+      "label": "Ofis dekoru"
+    }
+  ],
+  "valueProps": [
+    {
+      "title": "Her eşyanın bir hikâyesi var",
+      "body": "Ördek başlı bir şemsiye, annenin ördüğü bir atkı, pullu bir zarf… Küçük ayrıntılara bakarak emanetleri sahiplerine kavuştur.",
+      "image": "assets/items/semsiye.webp"
+    },
+    {
+      "title": "Bir kıyı kasabasında bir yıl",
+      "body": "Sonbaharda açık tezgâhtan kış gecelerine, bahar parkından yaz panayırına: 12 bölüm, 36 vardiya.",
+      "image": "assets/backgrounds/office-rainy.webp"
+    },
+    {
+      "title": "Tanıdık yüzler",
+      "body": "Nermin Teyze, Simitçi Ahmet ve Kemal Bey tezgâha tekrar tekrar gelir. Her ziyaret onların hikâyesini biraz daha ilerletir.",
+      "image": "assets/characters/nermin.webp"
+    },
+    {
+      "title": "Kendi sıcak büron",
+      "body": "Kazandığın jetonlarla radyo, lamba, kilim ve başka süsler al; 41 eşya türünü albümünde topla.",
+      "image": "assets/screenshots/tr/05-album-shop.webp"
+    }
+  ],
+  "controls": {
+    "ask": "Soru sor",
+    "give": "Teslim Et",
+    "notHere": "Burada yok",
+    "putBack": "Rafa Koy",
+    "ledger": "Defter"
+  },
+  "howItWorks": {
+    "title": "Tezgâhta bir ziyaretçi",
+    "intro": "Oku, karşılaştır, gerekirse sor ve karar ver.",
+    "steps": [
+      {
+        "id": "arrive",
+        "title": "Ziyaretçi gelir",
+        "body": "Kıyıbükü'nden biri tezgâhın karşısına gelir ve kaybettiği eşyayı anlatır. Konuşma balonundaki tarifi oku.",
+        "image": "assets/screenshots/tr/03-gameplay.webp"
+      },
+      {
+        "id": "inspect",
+        "title": "Rafı ve etiketleri incele",
+        "body": "Bir eşyaya dokun; rengini, desenini, küçük ayrıntılarını ve eşyanın nerede bulunduğunu gösteren etiketini tarifle karşılaştır.",
+        "image": "assets/screenshots/tr/03-gameplay.webp"
+      },
+      {
+        "id": "ask",
+        "title": "Soru sor (Ücretsiz)",
+        "body": "Tarif belirsizse «Soru sor» düğmesine dokun. Her ziyaretçiye ilk soru ücretsizdir; ikinci soru 1 sabır götürür ve bahşişi yarıya indirir. Son sabırdayken ikinci soru sorulamaz."
+      },
+      {
+        "id": "deliver",
+        "title": "Teslim Et / Burada yok",
+        "body": "Doğru eşyayı seçip «Teslim Et» de ya da eşyayı doğrudan ziyaretçiye sürükle; hızlı sürükleme Hızlı El bonusu verir. Eşya rafta yoksa veya ziyaretçinin anlattıkları çelişiyorsa «Burada yok» düğmesini kullan.",
+        "image": "assets/screenshots/tr/03-gameplay.webp"
+      },
+      {
+        "id": "storage",
+        "title": "Depo — Bölüm 2",
+        "body": "Gelen kutudaki eşyaya dokun, sonra bulunduğu yere ait göze yerleştir. Her göz 3 eşya alır; dolu bir gözdeki eşyayı geri alabilir veya başka eşyayla değiştirebilirsin. Doğru yerleştirilen göz daha sonra ararken parlar."
+      },
+      {
+        "id": "ledger",
+        "title": "Defter — Bölüm 3",
+        "body": "«Defter» düğmesini açıp fiş veya kimlikteki kayıt numarasını, adı, eşyayı, yeri ve zamanı bürodaki kayıtla karşılaştır. Defter Bölüm 1 ve 2'de kullanılmaz."
+      },
+      {
+        "id": "dual",
+        "title": "İkili İddia — Bölüm 3",
+        "body": "İki komşu aynı eşyayı ister. İki tarifi eşyadaki küçük ayrıntıyla karşılaştır ve gerçek sahibini seç. Doğru karar 12 jeton verir; yanlış karar 2 sabır götürür."
+      },
+      {
+        "id": "ferry",
+        "title": "Vapur Yoğunluğu — Bölüm 2",
+        "body": "Cem vapurun yanaştığını duyurur: 20 saniye boyunca jetonlar iki katıdır (birleşik çarpan en çok 3,5). Vapur sırasında 3 doğru teslim 15 bonus jeton kazandırır. Aceleci VIP yolculara 10 saniye içinde teslim etmek 15 bonus jeton verir."
+      },
+      {
+        "id": "fever",
+        "title": "Ateş serisi ve bahşişler",
+        "body": "Art arda 3 doğru kararda Ateş I (×1,5), 5'te Ateş II (×2), 7'de Ateş III / Efsane! (×2,5) başlar. Hızlı teslimler bahşiş kazandırır: bahşiş süresinin ilk %35'inde 8, %50'sine kadar 6, süre bitmeden 3 jeton. Yanlış karar ateş serisini sıfırlar."
+      },
+      {
+        "id": "mistakes",
+        "title": "Sabır ve vardiya sonu",
+        "body": "Yanlış teslim veya eşyası rafta duran dürüst bir ziyaretçiye «Burada yok» demek 1 sabır götürür. Sabır biterse vardiya kaybedilir ve o vardiyada kazanılan jetonların yarısı kalır. Tamamlanan vardiya, doğru hizmet sayısı tamsa ve hata yoksa 3 yıldız, en çok 2 hatayla 2 yıldız, daha fazla hatayla 1 yıldız alır. Hatasız vardiya 25 bonus jeton verir.",
+        "image": "assets/screenshots/tr/04-summary-badge.webp"
+      },
+      {
+        "id": "decor",
+        "title": "Büroyu süsle",
+        "body": "Oyunda kazandığın jetonlarla 20 temel ofis dekorundan birini önce büroda önizle, beğenirsen satın al. İade edilen eşya türleri 41 kartlık albüme eklenir.",
+        "image": "assets/screenshots/tr/05-album-shop.webp"
+      }
+    ]
+  },
+  "chaptersSection": {
+    "title": "Kıyıbükü'nde on iki bölüm",
+    "intro": "Her bölüm üç vardiyadan oluşur: Isınma, Yoğunlaşma ve Bölüm Finali.",
+    "shiftRules": "Isınma vardiyasında normalden bir ziyaretçi az gelir (en az 5), 1 fazla sabırla başlarsın, rafta daha az eşya bulunur ve zamanlı vardiyalarda 20 saniye ek süre alırsın. Vardiyalar sırayla açılır; tamamlanan vardiyalar tekrar oynanabilir.",
+    "spoilerNote": "Bölüm sonları ve karakter hikâyeleri sona dair ayrıntılar içerir."
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "İlk Tezgâh",
+      "place": "Kasaba bürosu",
+      "season": "Sonbahar",
+      "weather": "Açık",
+      "summary": "Temel eşleştirme ve etiket inceleme.",
+      "mechanic": "Temel eşleştirme ve etiket inceleme. Ziyaretçinin tarifini raftaki eşyanın rengi, deseni, ayrıntısı ve etiketiyle karşılaştır. İlk ziyaretçiden sonra düzenbazlar gelebilir.",
+      "intro": {
+        "title": "İlk Sabah",
+        "body": "Rasim Bey'in tezgâhı artık senin. Etiketleri dikkatle oku, doğru eşyayı uzat; kasabanın yeni memuruna güveni ilk günden kurulur."
+      },
+      "outro": {
+        "body": "Nermin Teyze çıkarken komşulara seni övdü bile. Yarın hava bozuyor; Cem sabah vapurundan kasa dolusu eşya geleceğini haber verdi.",
+        "spoiler": true
+      },
+      "unlock": "Başlangıçtan itibaren açık",
+      "recommendedBackground": "assets/backgrounds/office-day.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 1,
+          "tier": "Isınma",
+          "title": "Kepenkler Açılıyor",
+          "brief": "Rasim Bey'in eski defteri masada; ilk sabah etiketleri sakin sakin oku, emanetleri sahiplerine ulaştır."
+        },
+        {
+          "number": 2,
+          "overall": 2,
+          "tier": "Yoğunlaşma",
+          "title": "Sabah Koşuşturması",
+          "brief": "Simitçi Ahmet fırın telaşıyla cüzdanını düşürmüş; etiketlerdeki ufak ayrıntılar artık hız istiyor."
+        },
+        {
+          "number": 3,
+          "overall": 3,
+          "tier": "Bölüm Finali",
+          "title": "Salı Yağmurunun Emaneti",
+          "brief": "Nermin Teyze annesinden kalma ördek başlı şemsiyesinin peşinde; tezgâhın ilk gerçek sınavı başlıyor."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Vapur İskelesi",
+      "place": "İskele",
+      "season": "Sonbahar",
+      "weather": "Yağmurlu",
+      "summary": "Gelen eşyaları sınırlı gözlere yerleştir.",
+      "mechanic": "Depo, vapur yoğunluğu ve Aceleci VIP açılır. Servise başlamadan önce gelen kutudaki eşyaları, bulundukları yere göre her biri 3 eşya alan gözlere yerleştir.",
+      "intro": {
+        "title": "Yağmurlu İskele",
+        "body": "Sabah vapuru sağanakla yanaştı, emanet kasası ağzına kadar dolu. Eşyaları önce kendi gözlerine ayır ki yolcular beklerken karışmasın."
+      },
+      "outro": {
+        "body": "Ahmet metal tokalı cüzdanını, Kemal Bey annesinin atkısını kurtardı. Hafta sonu pazar kuruluyor; Selim Amca bu kez fişlerin karışacağından dertli.",
+        "spoiler": true
+      },
+      "unlock": "1. bölümün 3 vardiyasını tamamla",
+      "recommendedBackground": "assets/backgrounds/office-rainy.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 4,
+          "tier": "Isınma",
+          "title": "İlk Vapur Dalgası",
+          "brief": "Yağmur iskeleyi bastı; gelen emanetleri sınırlı gözlere düzenli yerleştir ki tezgâh kilitlenmesin."
+        },
+        {
+          "number": 2,
+          "overall": 5,
+          "tier": "Yoğunlaşma",
+          "title": "Düdük Sesinde Telaş",
+          "brief": "Fırtınalı rıhtımda Ahmet'in şapkası raflara düştü; Cem'in anonsuyla kasa dolmadan yer aç."
+        },
+        {
+          "number": 3,
+          "overall": 6,
+          "tier": "Bölüm Finali",
+          "title": "Lacivert Atkı ve Bir Soru",
+          "brief": "Kemal Bey annesinin ördüğü atkıyı ve kayıp bir mektubun izini sormaya geliyor; gözleri temiz tut."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Pazar Günü",
+      "place": "Pazar yeri",
+      "season": "Sonbahar",
+      "weather": "Güneşli",
+      "summary": "Fiş / kimlik ile defteri karşılaştır.",
+      "mechanic": "Defter ve İkili İddia açılır. Ziyaretçinin fişini veya kimliğini bürodaki kayıtla karşılaştır. İki kişi aynı eşyayı istediğinde tarife uyan gerçek sahibi seç.",
+      "intro": {
+        "title": "Pazar Kalabalığı",
+        "body": "Pazar sabahı tezgâhın önü hareketli, herkes eşyasından emin konuşuyor. Defterdeki kayıtla fişi karşılaştırmadan kimseye teslim etme."
+      },
+      "outro": {
+        "body": "Kemal Bey gözlüksüz acele ettiği için mahcup ayrıldı ama defterin kıymetini anladı. Yarın okul zili çalıyor; küçüklerin tarifine hazır ol.",
+        "spoiler": true
+      },
+      "unlock": "2. bölümün 3 vardiyasını tamamla",
+      "recommendedBackground": "assets/backgrounds/office-market.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 7,
+          "tier": "Isınma",
+          "title": "Tezgâhlar Kurulurken",
+          "brief": "Güneşli pazar açıldı; kimlik veya fiş uzatan herkese inanmadan önce defter satırını mutlaka tut."
+        },
+        {
+          "number": 2,
+          "overall": 8,
+          "tier": "Yoğunlaşma",
+          "title": "Pazar Kalabalığı",
+          "brief": "Benzer fişler ve aceleci iddialar artıyor; defterdeki mührü doğrulamadan tek emanet bile verme."
+        },
+        {
+          "number": 3,
+          "overall": 9,
+          "tier": "Bölüm Finali",
+          "title": "Karışan Gözlükler",
+          "brief": "Kemal Bey gözlüksüz aceleyle yanlış çerçeveye yöneliyor; keskin gözün ve defterin son sözü söyleyecek."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Okul Bahçesi",
+      "place": "Okul",
+      "season": "Sonbahar sonu",
+      "weather": "Bulutlu",
+      "summary": "Çocuklar belirsiz tarif eder.",
+      "mechanic": "Okul çıkışında çocuklar eşyalarını belirsiz tarif eder; tarifte eşyanın türü kalır ama renk söylenmeyebilir. «Soru sor» ile eksik ayrıntıyı öğren.",
+      "intro": {
+        "title": "Zil Çaldı",
+        "body": "Okul çıkışı tezgâh miniklerle doldu, tarifleri yarım yamalak. Sabırla soru sor; bir küçük ipucuyla aradıkları eşya hemen ortaya çıkar."
+      },
+      "outro": {
+        "body": "Nermin Teyze torununun oyuncağını gülümseyerek aldı, Can kâğıt uçağını tezgâha bıraktı. Günler kısaldı; yarın akşam nöbeti lambayla sürecek.",
+        "spoiler": true
+      },
+      "unlock": "3. bölümün 3 vardiyasını tamamla",
+      "recommendedBackground": "assets/backgrounds/office-school.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 10,
+          "tier": "Isınma",
+          "title": "Teneffüs Zili",
+          "brief": "Sonbahar bahçesinden koşup gelen küçükler eşyalarını yarım yamalak tarif ediyor; sabırla soru sor."
+        },
+        {
+          "number": 2,
+          "overall": 11,
+          "tier": "Yoğunlaşma",
+          "title": "Çanta Çanta Karışıklık",
+          "brief": "Zil çalınca tezgâh çocuk sesleriyle doluyor; renk ve desen sorularıyla sisli tarifleri netleştir."
+        },
+        {
+          "number": 3,
+          "overall": 12,
+          "tier": "Bölüm Finali",
+          "title": "Parka Giden Oyuncak",
+          "brief": "Nermin Teyze torunu Can için aldığı ahşap oyuncağı arıyor; okul çıkışının en tatlı emanetini bul."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Gece Mesaisi",
+      "place": "Büro",
+      "season": "Kış",
+      "weather": "Gece",
+      "summary": "Loş ışık — lambayı aç, detayı gör.",
+      "mechanic": "Kış gecesinde raf loştur. Masa lambasını açarak koyu renkleri ve küçük ayrıntıları görünür kıl.",
+      "intro": {
+        "title": "Fener Işığında",
+        "body": "Kış akşamı erken indi, raflar gölgede kaldı. Önce masa lambasını aç ki koyu renklerle ince detaylar birbirine karışmasın."
+      },
+      "outro": {
+        "body": "Ahmet şapkasını kapıp son vapura yetişti. Yarın rüzgârlı bir sabah; Selim Amca şimdiden herkesin aklının karışık olduğunu söylüyor.",
+        "spoiler": true
+      },
+      "unlock": "4. bölümün 3 vardiyasını tamamla",
+      "recommendedBackground": "assets/backgrounds/office-night.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 13,
+          "tier": "Isınma",
+          "title": "Kış Akşamı Lambası",
+          "brief": "Kıyıbükü'ne soğuk kış gecesi indi; loş rafta renkler birbirine karışıyor, önce masa lambasını yak."
+        },
+        {
+          "number": 2,
+          "overall": 14,
+          "tier": "Yoğunlaşma",
+          "title": "Son Vapurun Gölgeleri",
+          "brief": "Sokak ışıkları titreşirken geç kalanlar tezgâha sığınıyor; lambayı gezdirmeden acele karar verme."
+        },
+        {
+          "number": 3,
+          "overall": 15,
+          "tier": "Bölüm Finali",
+          "title": "Gece Otobüsüne Yetiş",
+          "brief": "Ahmet şehir dışına kalkacak gece otobüsünden önce çantasını bekliyor; ışığı doğru tut, simitler soğumasın."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Unutkanlar",
+      "place": "Kasaba",
+      "season": "Kış",
+      "weather": "Bulutlu",
+      "summary": "Bir ipucu yanlış olabilir — soru sorunca netleşir.",
+      "mechanic": "Komşular bir ayrıntıyı yanlış hatırlayabilir. Bu, ziyaretçinin mutlaka düzenbaz olduğu anlamına gelmez: ilk soru yanlış hatırlanan ipucunu düzeltir.",
+      "intro": {
+        "title": "Lodos Dalgınlığı",
+        "body": "Bugün komşuların hafızası biraz karışık, bir ayrıntıyı yanlış söyleyebilirler. Şüphelenirsen soru sor; doğru detay hemen açığa çıkar."
+      },
+      "outro": {
+        "body": "Kemal Bey temiz bir özürle gönlünü aldı, hatta eski fiş soran bir yabancıyı gördüğünü fısıldadı. Yarın büronun telefonu hiç susmayacak.",
+        "spoiler": true
+      },
+      "unlock": "5. bölümün 3 vardiyasını tamamla",
+      "recommendedBackground": "assets/backgrounds/office-day.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 16,
+          "tier": "Isınma",
+          "title": "Dalgın Sabah",
+          "brief": "Sonbahar serinliğinde hafızalar bugün biraz bulanık; bir ipucu tuhaf gelirse soru sorup düzelt."
+        },
+        {
+          "number": 2,
+          "overall": 17,
+          "tier": "Yoğunlaşma",
+          "title": "Çelişkili Tarifler",
+          "brief": "Nermin Teyze poğaçasıyla uğrarken tezgâhta çelişkili tarifler artıyor; ikinci soruyla gerçeği yakala."
+        },
+        {
+          "number": 3,
+          "overall": 18,
+          "tier": "Bölüm Finali",
+          "title": "Pullu Krem Zarf",
+          "brief": "Kemal Bey özür dileyip nizami fişiyle döndü; kızının kayıp mektubunu doğru elden teslim etme vakti."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Telefon Nöbeti",
+      "place": "Büro",
+      "season": "Kış",
+      "weather": "Yağmurlu",
+      "summary": "Arayan eşya ayırtır; sonra gelir.",
+      "mechanic": "Büro telefonu çalar. Arayanın tarif ettiği eşyayı rafta ayır ve sahibi daha sonra kapıdan geldiğinde ona teslim et.",
+      "intro": {
+        "title": "Hatlar Meşgul",
+        "body": "Yağmur dinmiyor, kasabalılar eşyasını telefondan ayırtıyor. Zil çalınca tarifi dinle, eşyayı kenara ayır; sahibi az sonra kapıdadır."
+      },
+      "outro": {
+        "body": "Nermin Teyze tezgâha sıcak poğaça bıraktı, Fulya Hanım ise panayır emanetinin izini sürdüğünü söyledi. Yarın Rıza Usta tamir tezgâhını açıyor.",
+        "spoiler": true
+      },
+      "unlock": "6. bölümün 3 vardiyasını tamamla",
+      "recommendedBackground": "assets/backgrounds/office-rainy.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 19,
+          "tier": "Isınma",
+          "title": "Ahize İlk Kez Çalıyor",
+          "brief": "Yağmurlu kış sabahında büro telefonu susmuyor; arayanın eşyasını kenara ayırıp etiketini not al."
+        },
+        {
+          "number": 2,
+          "overall": 20,
+          "tier": "Yoğunlaşma",
+          "title": "Hatlar Karışmadan",
+          "brief": "Hem ahize hem tezgâh aynı anda bekliyor; ayrılan emaneti sahibi kapıdan girene kadar gözünden kaçırma."
+        },
+        {
+          "number": 3,
+          "overall": 21,
+          "tier": "Bölüm Finali",
+          "title": "Akşamüstü Randevusu",
+          "brief": "Gün boyu telefonla ayrılan son emanetlerin sahipleri kapıda; doğru eşyayı doğru arayana teslim et."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Onarım Köşesi",
+      "place": "Atölye",
+      "season": "İlkbahar başı",
+      "weather": "Açık",
+      "summary": "Hasarlı eşyayı hızlı onar.",
+      "mechanic": "Rıza Usta'nın tamir köşesi. Hasarlı eşyadaki 2–3 kırık noktaya dokunarak eşyayı teslimden önce onar; onarım 6–7 bonus jeton verir.",
+      "intro": {
+        "title": "Rıza Usta'nın Köşesi",
+        "body": "Bazı eşyalar yolda hırpalanmış ama Rıza Usta tamir takımını tezgâha bıraktı. Hasarlı olanı hızla onarıp teslim et, hem komşun hem kasan sevinsin."
+      },
+      "outro": {
+        "body": "Ahmet fırının kepengini kurtardı, Rıza Usta tezgâha küçük bir ahşap kuş bıraktı. Yarın bahar açıyor ama parkın sarman kedisi kapıya dayanmış.",
+        "spoiler": true
+      },
+      "unlock": "7. bölümün 3 vardiyasını tamamla",
+      "recommendedBackground": "assets/backgrounds/office-workshop.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 22,
+          "tier": "Isınma",
+          "title": "Rıza Usta'nın Tezgâhı",
+          "brief": "Atölye köşesi açıldı; gevşeyen kulp ve tokaları teslimden önce hızlıca onar, ekstra jeton kazan."
+        },
+        {
+          "number": 2,
+          "overall": 23,
+          "tier": "Yoğunlaşma",
+          "title": "Tornavida ve Tempo",
+          "brief": "Hasarlı emanetler peş peşe geliyor; onarım ritmini tuttururken raftaki ayrıntıları da elden bırakma."
+        },
+        {
+          "number": 3,
+          "overall": 24,
+          "tier": "Bölüm Finali",
+          "title": "Fırın Kepenginin Anahtarı",
+          "brief": "Ahmet'in yedek kepenk anahtarı Rıza Usta'nın köşesinden çıktı; tamiri bitir, yarın fırın açılsın."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Kayıp Dostlar",
+      "place": "Park",
+      "season": "İlkbahar",
+      "weather": "Açık",
+      "summary": "Ofiste dolaşan kedi; kov / kayıp hayvan.",
+      "mechanic": "Parkın sarman kedisi gözlere oturur veya eşyalara çarpar; dokunarak nazikçe kışkışla. Bir ziyaretçi de Pamuk adlı kayıp kedisini, en son üzerinde uyuduğu eşyayı tarif ederek arar.",
+      "intro": {
+        "title": "Rafta Misafir Var",
+        "body": "Bahar geldi, parkın sarman kedisi yine sıcak gözlerde uyukluyor. Nazikçe indirip eşyaları koru; bazen meraklı sahibi de kapıdan başını uzatır."
+      },
+      "outro": {
+        "body": "Kemal Bey artık kapıda bulduğu emanetleri kendi getiriyor. Yarın yaz sezonu açılıyor; Deniz sahile ilk turist vapurunun yanaşacağını haber verdi.",
+        "spoiler": true
+      },
+      "unlock": "8. bölümün 3 vardiyasını tamamla",
+      "recommendedBackground": "assets/backgrounds/office-park.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 25,
+          "tier": "Isınma",
+          "title": "Raflarda Patiler",
+          "brief": "Bahar güneşiyle parkın kedisi yine büroya sızdı; gözlere kurulan minik misafiri nazikçe kışkışla."
+        },
+        {
+          "number": 2,
+          "overall": 26,
+          "tier": "Yoğunlaşma",
+          "title": "Parktan Gelen İhbarlar",
+          "brief": "Kayıp tasmalar ve meraklı patiler tezgâhı şenlendiriyor; kedi gözleri kapatmadan eşyaları seç."
+        },
+        {
+          "number": 3,
+          "overall": 27,
+          "tier": "Bölüm Finali",
+          "title": "Emanet Getiren Kemal",
+          "brief": "Kemal Bey cebinde kızının mektubuyla artık kapıda bulduğu emanetleri getiriyor; park nöbetini güzel kapat."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Turist Sezonu",
+      "place": "Sahil",
+      "season": "Yaz",
+      "weather": "Güneşli",
+      "summary": "Basit İngilizce ipuçları + resim.",
+      "mechanic": "Yaz turistleri gelir: Emma, Marco, Sofia, Liam, Clara ve Jonas. Kısa ipuçlarını küçük resim ipuçlarıyla birlikte kullan.",
+      "intro": {
+        "title": "Yaz Misafirleri",
+        "body": "Sahil cıvıl cıvıl, yabancı konuklar kısa İngilizce sözlerle ve resimlerle eşyasını arıyor. Birkaç kelimeyi kap, misafirleri gülümseterek uğurla."
+      },
+      "outro": {
+        "body": "Ahmet otobüsüne yetişirken tezgâha iki çıtır simit bıraktı. Ama dikkat: Oğuz, panayır öncesi eski fiş soran yabancının yine göründüğünü yazdı.",
+        "spoiler": true
+      },
+      "unlock": "9. bölümün 3 vardiyasını tamamla",
+      "recommendedBackground": "assets/backgrounds/office-tourist.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 28,
+          "tier": "Isınma",
+          "title": "Sahile İlk Misafirler",
+          "brief": "Yaz güneşiyle Kıyıbükü sahili doldu; kısa İngilizce ipuçlarını ve küçük çizimleri okuyup yol göster."
+        },
+        {
+          "number": 2,
+          "overall": 29,
+          "tier": "Yoğunlaşma",
+          "title": "İskele Kartpostalı",
+          "brief": "Şapka, gözlük ve plaj çantaları art arda geliyor; çizim ipuçlarıyla dil engelini gülümseyerek aş."
+        },
+        {
+          "number": 3,
+          "overall": 30,
+          "tier": "Bölüm Finali",
+          "title": "Gün Batımı Kafilesi",
+          "brief": "Dönüş vapuruna yetişen son turist kafilesi kapıda; Kıyıbükü'nü akıllarda güzel bir anıyla uğurla."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Yoğun Saat",
+      "place": "Merkez",
+      "season": "Yaz",
+      "weather": "Bulutlu",
+      "summary": "Çoklu kuyruk + vardiya süresi.",
+      "mechanic": "Birden fazla ziyaretçinin beklediği zamanlı kuyruk başlar. Kuyruktaki bir ziyaretçiye dokunarak ona geçebilirsin. Süre biterse vardiya kaybedilir.",
+      "intro": {
+        "title": "Panayır Arifesi",
+        "body": "Meydan tıklım tıklım, kuyruk kapıdan taşıyor ve saat ilerliyor. Kemal Bey dışarıda sırayı tutuyor; sen tezgâhta hızlı ve isabetli kal."
+      },
+      "outro": {
+        "body": "Kemal Bey sırayı sırtladı, Nermin Teyze yelpazesini kaptı. Yarın Panayır Finali — Ahmet uyardı: eski seri fişle gelen olursa sakın kanma!",
+        "spoiler": true
+      },
+      "unlock": "10. bölümün 3 vardiyasını tamamla",
+      "recommendedBackground": "assets/backgrounds/office-market.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 31,
+          "tier": "Isınma",
+          "title": "Merkezde Tempo Artıyor",
+          "brief": "Panayır arifesinde merkez kalabalıklaştı; saat işlerken birden fazla kuyruğu soğukkanlılıkla erit."
+        },
+        {
+          "number": 2,
+          "overall": 32,
+          "tier": "Yoğunlaşma",
+          "title": "Güllü Yelpaze Telaşı",
+          "brief": "Nermin Teyze panayır yelpazesini ararken kuyruk uzuyor; Kemal Bey kapıda düzeni tutmaya koştu."
+        },
+        {
+          "number": 3,
+          "overall": 33,
+          "tier": "Bölüm Finali",
+          "title": "Panayır Arifesi Nöbeti",
+          "brief": "Kemal Bey kuyrukta gönüllü, kulaklarda eski 1998-B fişinin fısıltısı var; son yoğun saati hatasız bitir."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Festival Finali",
+      "place": "Panayır",
+      "season": "Yaz",
+      "weather": "Güneşli",
+      "summary": "Temalı eşyalar + süslemeler + boss.",
+      "mechanic": "Kıyıbükü panayırı: temalı eşyalar ve süsler, zamanlı kuyruk ve son vardiyada sahte fişle gelen son düzenbaz.",
+      "intro": {
+        "title": "Kıyıbükü Panayırı",
+        "body": "Flamalar asıldı, bütün kasaba meydanda! Panayır eşyalarını sahiplerine kavuştur; ama gözün açık olsun, eski fiş peşindeki uyanık bugün deneyecek."
+      },
+      "outro": {
+        "body": "Sahte fiş yakalandı, meydan alkışladı. Nermin'in mektubu, Ahmet'in çiçekleri ve Kemal'in kızının mektubu aynı tezgâhta buluştu.",
+        "spoiler": true
+      },
+      "unlock": "11. bölümün 3 vardiyasını tamamla",
+      "recommendedBackground": "assets/backgrounds/office-festival.webp",
+      "shifts": [
+        {
+          "number": 1,
+          "overall": 34,
+          "tier": "Isınma",
+          "title": "Panayır Işıkları Yanıyor",
+          "brief": "Kıyıbükü panayırı açıldı; Ahmet kapıya kır çiçekleri bıraktı, tüm ustalıklarınla şenlik tezgâhını karşıla."
+        },
+        {
+          "number": 2,
+          "overall": 35,
+          "tier": "Yoğunlaşma",
+          "title": "Meydanda Büyük Kalabalık",
+          "brief": "Festival emanetleri, çift iddialar ve ters mühürlü bir fiş söylentisi aynı tezgâhta kesişiyor; gözün açık olsun.",
+          "spoiler": true
+        },
+        {
+          "number": 3,
+          "overall": 36,
+          "tier": "Bölüm Finali",
+          "title": "Büyük Final ve Mektup",
+          "brief": "Tarık Bey sahte 1998-B fişiyle tezgâha iniyor; onu yakala, meydan alkışlasın ve Nermin'in mektubu baş köşeye yerleşsin.",
+          "spoiler": true
+        }
+      ]
+    }
+  ],
+  "modes": {
+    "story": {
+      "title": "Hikâye",
+      "description": "Rasim Bey'in tezgâhını devral ve Kıyıbükü'nün 12 bölümünde 36 vardiya çalış.",
+      "unlock": "Başlangıçtan itibaren açık"
+    },
+    "daily": {
+      "title": "Günlük Vardiya",
+      "description": "Her gün herkes için aynı vardiya. Her gün 00:00 UTC'de yenilenir.",
+      "unlock": "2. bölüm tamamlanınca açılır",
+      "reset": "00:00 UTC",
+      "resetLocal": "03:00 Türkiye saati (UTC+3)",
+      "visitors": 7,
+      "shelfItems": [
+        8,
+        9
+      ],
+      "startingPatience": 4,
+      "rules": [
+        "Her günün vardiyası, cihazında UTC tarihinden belirlenen sabit bir tohumla üretilir; bu yüzden internet olmadan da herkes aynı vardiyayı oynar.",
+        "7 ziyaretçi gelir; rafta 8 veya 9 eşya bulunur. Normalde 4 sabırla başlarsın.",
+        "İlk tur günün resmi skorudur.",
+        "Sonraki turlar alıştırmadır; madalya farkı ödenir.",
+        "Arka arkaya her gün Günlük Vardiya'yı tamamlarsan serin büyür. Günlük Vardiya her gün 00:00 UTC'de yenilenir.",
+        "Her gün 10 günlük değiştiriciden biri seçilir. Pazar günleri farklı bir gruptan ikinci bir değiştirici eklenir.",
+        "3 günlük seri 40, 7 günlük seri 120 ek jeton verir."
+      ],
+      "score": {
+        "formula": "correct × 100 + dayCoins × 4 + maxStreak × 25 + (wrong = 0 ? 150 : 0) + patienceLeft × 30"
+      },
+      "medals": [
+        {
+          "id": "bronze",
+          "name": "Bronz",
+          "coins": 25,
+          "condition": "Vardiyayı tamamla (altın veya gümüş koşulu yoksa)"
+        },
+        {
+          "id": "silver",
+          "name": "Gümüş",
+          "coins": 50,
+          "condition": "En çok 1 hata ve en az 850 puan"
+        },
+        {
+          "id": "gold",
+          "name": "Altın",
+          "coins": 85,
+          "condition": "Hiç hata yok ve en az 1150 puan"
+        }
+      ],
+      "perfect": "Hatasız tamamlanan gün ayrıca kusursuz olarak kaydedilir; 10 farklı kusursuz gün ayrı bir rozet kazandırır.",
+      "modifiers": [
+        {
+          "id": "lodos_ferry",
+          "name": "Lodos Vapur Günü",
+          "description": "Vapur iki kez yanaşır; temizleme bonusu +20 jeton."
+        },
+        {
+          "id": "double_claim_desk",
+          "name": "İki İddia Tek Masa",
+          "description": "İki kez İkili İddia çıkar; doğru karar +18 jeton."
+        },
+        {
+          "id": "foggy_tags",
+          "name": "Sisli Etiketler",
+          "description": "Buluntu etiketi biraz geç netleşir; ayrıntıya ve soruya güven."
+        },
+        {
+          "id": "rush_pier",
+          "name": "Aceleci İskele",
+          "description": "İki aceleci yolcu gelir; zamanında teslim +22 jeton."
+        },
+        {
+          "id": "forgetful_town",
+          "name": "Unutkan Kasaba",
+          "description": "İki komşu yanlış hatırlar; ilk soru düzeltir, İyi Soru +5."
+        },
+        {
+          "id": "night_lantern",
+          "name": "Gece Feneri",
+          "description": "Raf loş; lamba açıkken Hızlı El +4 jeton."
+        },
+        {
+          "id": "golden_closing",
+          "name": "Altın Kapanış",
+          "description": "Son 3 ziyaretçide jetonlar ×1,75."
+        },
+        {
+          "id": "sharp_inspector",
+          "name": "Keskin Dedektif",
+          "description": "3 sabırla başlarsın; her yakalanan düzenbaz +20 jeton ve +1 sabır."
+        },
+        {
+          "id": "tourist_ferry",
+          "name": "Sahil Ziyaretçileri",
+          "description": "İki yaz misafiri gelir; doğru teslim +15 jeton."
+        },
+        {
+          "id": "craft_bench",
+          "name": "Usta Tezgâhı",
+          "description": "İki eşya onarım ister; kusursuz onarım +8 jeton."
+        }
+      ]
+    },
+    "endless": {
+      "title": "Sonsuz Mesai",
+      "description": "Her dalgadan sonra bir kart seç, dayanabildiğin kadar sürdür.",
+      "unlock": "4. bölüm tamamlanınca açılır",
+      "rules": [
+        "Her dalga biraz daha zorlaşır.",
+        "Kartlar hem avantaj hem bedel getirir.",
+        "Rekorun en uzak dalgadır.",
+        "Her dalgada 5 ziyaretçi gelir. Dalga sonunda 6 kartlık desteden sunulan 2 karttan birini seçersin; bir önceki kart hemen yeniden sunulmaz.",
+        "İlk dalgada rafta 7, ikincide 8, üçüncüden itibaren 9 eşya bulunur (Çay Molası bir eşya ekleyebilir). Zorluk dalgalar ilerledikçe artar."
+      ],
+      "cards": [
+        {
+          "id": "ferry_express",
+          "name": "Vapur Ekspresi",
+          "pro": "Tüm teslimler +%25 jeton",
+          "con": "Sonraki dalgada vapur kesin gelir"
+        },
+        {
+          "id": "tea_break",
+          "name": "Çay Molası",
+          "pro": "+1 sabır, en çok 5",
+          "con": "Sonraki dalgada rafa +1 göz"
+        },
+        {
+          "id": "vip_favor",
+          "name": "VIP Hatırı",
+          "pro": "Aceleci yolcu ödülü +25 jeton",
+          "con": "%70 olasılıkla aceleci yolcu gelir"
+        },
+        {
+          "id": "sharp_eye",
+          "name": "Keskin Göz",
+          "pro": "Düzenbaz yakalama +20 jeton",
+          "con": "Dalgada +1 düzenbaz"
+        },
+        {
+          "id": "twin_confrontation",
+          "name": "İkili Yüzleşme",
+          "pro": "Doğru İkili İddia kararı +22 jeton",
+          "con": "Sonraki dalgada İkili İddia kesin"
+        },
+        {
+          "id": "quick_counter",
+          "name": "Hızlı Tezgâh",
+          "pro": "Hızlı El +5 jeton, kapanışta ×1,5",
+          "con": "Sabır yenilenmez"
+        }
+      ],
+      "milestones": [
+        {
+          "deliveries": 10,
+          "coins": 20
+        },
+        {
+          "deliveries": 25,
+          "coins": 40
+        },
+        {
+          "deliveries": 50,
+          "coins": 75
+        },
+        {
+          "deliveries": 75,
+          "coins": 100
+        },
+        {
+          "deliveries": 100,
+          "coins": 150
+        }
+      ]
+    }
+  },
+  "charactersSection": {
+    "title": "Kıyıbükü sakinleri",
+    "intro": "Kapıdaki zil çaldıkça tanıdık komşular ve yaz misafirleri tezgâha gelir."
+  },
+  "characters": [
+    {
+      "id": "nermin",
+      "name": "Nermin Teyze",
+      "description": "Kasabanın şefkatli ve cömert komşusu; annesinden kalma ördek başlı şemsiyesini, torunu Can için aldığı oyuncağı, mendilini ve güllü yelpazesini arar. Tezgâha sıcak poğaça bırakır.",
+      "portrait": "assets/characters/nermin.webp",
+      "story": [
+        {
+          "id": "nermin1",
+          "text": "Nermin Teyze'nin yağmurlu Salı günü iskelede unuttuğu annesinden kalma şemsiyesi. Çıkarken komşusu Hatice'ye yeni memuru öve öve bitiremedi.",
+          "spoiler": true,
+          "chapter": 1,
+          "shift": 3
+        },
+        {
+          "id": "nermin2",
+          "text": "Nermin Teyze bu kez torunu için aldığı küçük ahşap oyuncağın peşindeydi. Oyuncağı poşetine koyarken Can'la parkta nasıl oynayacaklarını anlattı.",
+          "spoiler": true,
+          "chapter": 4,
+          "shift": 3
+        },
+        {
+          "id": "nermin3",
+          "text": "Nermin Teyze artık rafları neredeyse ezbere biliyor. Nakışlı mendilini alırken tezgâha sıcak bir poğaça bıraktı; Kemal Bey'in gözlüğüne de gülümsedi.",
+          "spoiler": true,
+          "chapter": 7,
+          "shift": 3
+        },
+        {
+          "id": "nermin4",
+          "text": "Nermin Teyze panayır arifesinde kırmızı güllü yelpazesini telaşla kaybetmişti. Sapasağlam görünce «Şimdi gönül rahatlığıyla meydana inerim» dedi.",
+          "spoiler": true,
+          "chapter": 11,
+          "shift": 2
+        },
+        {
+          "id": "nermin5",
+          "text": "Nermin Teyze'nin teşekkür mektubu baş köşede. Son satır: «Kıyıbükü'nün hafızası artık sizsiniz.»",
+          "spoiler": true,
+          "chapter": 12,
+          "shift": 3
+        }
+      ]
+    },
+    {
+      "id": "ahmet",
+      "name": "Simitçi Ahmet",
+      "description": "Her an bir yere yetişmeye çalışan simitçi. Cüzdanını, şapkasını, yedek fırın anahtarını ve çantasını arar; teşekkür olarak simit ve kır çiçekleri getirir.",
+      "portrait": "assets/characters/ahmet.webp",
+      "story": [
+        {
+          "id": "ahmet1",
+          "text": "Simitçi Ahmet'in sabah telaşında düşürdüğü metal tokalı cüzdanı; içindeki eski fotoğraf hâlâ yerinde. «Ekmek param içindeydi, sağ olasın» deyip fırına koştu.",
+          "spoiler": true,
+          "chapter": 2,
+          "shift": 2
+        },
+        {
+          "id": "ahmet2",
+          "text": "Ahmet fırtınalı gecede sıcak tepsiyle iskeleye yetişirken şapkasını bırakmış. Şapkasını kapar kapmaz vapur düdüğüne koşarken Cem'e el salladı.",
+          "spoiler": true,
+          "chapter": 5,
+          "shift": 3
+        },
+        {
+          "id": "ahmet3",
+          "text": "Ahmet'in fırın kepenginin yedek anahtarı Rıza Usta'nın köşesinden sağ salim çıktı. «Sabah tezgâhı açamayacaktım, hızır gibi yetiştin» dedi.",
+          "spoiler": true,
+          "chapter": 8,
+          "shift": 3
+        },
+        {
+          "id": "ahmet4",
+          "text": "Ahmet şehir dışına giden gece otobüsüne yetişmek üzereyken çantasını son dakikada aldı. Çıkarken tezgâha iki çıtır susamlı simit bıraktı.",
+          "spoiler": true,
+          "chapter": 10,
+          "shift": 3
+        },
+        {
+          "id": "ahmet5",
+          "text": "Ahmet panayır sabahı elinde bir saksı kır çiçeğiyle kapıda belirdi. «Her seferinde beni kurtardınız, bu çiçekler de büronun hakkı» diye gülümsedi.",
+          "spoiler": true,
+          "chapter": 12,
+          "shift": 3
+        }
+      ]
+    },
+    {
+      "id": "kemal",
+      "name": "Kemal Bey",
+      "description": "Gözlüklü, kibar ve biraz dalgın bir bey. Annesinin ördüğü lacivert atkısına bağlıdır; kızının kayıp mektubunu bulduktan sonra büroya kendisi emanet getirir ve kuyruğu düzenler.",
+      "portrait": "assets/characters/kemal.webp",
+      "story": [
+        {
+          "id": "kemal1",
+          "text": "Kemal Bey annesinin ördüğü lacivert atkıyı göğsüne bastırdı. Usulca sordu: kızının kayıp mektubu da raflara düşmüş müydü?",
+          "spoiler": true,
+          "chapter": 2,
+          "shift": 3
+        },
+        {
+          "id": "kemal2",
+          "text": "Kemal Bey gözlüksüz aceleyle başkasının gözlüğünü sahiplendi. Mahcup ayrılırken kızının mektubunu hâlâ aradığını mırıldandı.",
+          "spoiler": true,
+          "chapter": 3,
+          "shift": 3
+        },
+        {
+          "id": "kemal3",
+          "text": "Kemal Bey özür dileyip nizami fişiyle döndü. Pullu krem zarf kızının mektubuydu: «Kavuştum, artık bu büronun dostuyum.»",
+          "spoiler": true,
+          "chapter": 6,
+          "shift": 3
+        },
+        {
+          "id": "kemal4",
+          "text": "Kemal Bey eski lacivert kitabını aldı, kapıda bulduğu emaneti de bıraktı. Kızının mektubu cebindeydi; artık getiren taraftaydı.",
+          "spoiler": true,
+          "chapter": 9,
+          "shift": 3
+        },
+        {
+          "id": "kemal5",
+          "text": "Kemal Bey kuyruğu düzenledi. «Kızımın mektubunu bu tezgâh geri verdi» deyip panayır arifesinde kapıda nöbete durdu.",
+          "spoiler": true,
+          "chapter": 11,
+          "shift": 3
+        }
+      ]
+    },
+    {
+      "id": "rasim",
+      "name": "Rasim Bey",
+      "description": "Kıyıbükü kayıp eşya bürosunda kırk yıl çalışmış önceki memur. Oyuncu onun tezgâhını ve masasındaki notları devralır. Bu pakette ayrı bir portresi yoktur.",
+      "portrait": null
+    },
+    {
+      "id": "riza",
+      "name": "Rıza Usta",
+      "description": "Az konuşan tamir ustası; 8. bölümde tamir takımını tezgâha bırakır ve teşekkür olarak el oyması ahşap bir kuş yapar.",
+      "portrait": "assets/characters/riza.webp"
+    },
+    {
+      "id": "cem",
+      "name": "Cem",
+      "description": "İskele gişesinde çalışır ve vapurların geldiğini anons eder.",
+      "portrait": "assets/characters/cem.webp"
+    },
+    {
+      "id": "hasan",
+      "name": "Hasan Amca",
+      "description": "Kütüphaneye gidip gelen yaşlı bir komşu; teşekkür olarak püsküllü ahşap bir ayraç bırakır.",
+      "portrait": "assets/characters/hasan.webp"
+    },
+    {
+      "id": "hatice",
+      "name": "Hatice Teyze",
+      "description": "Nermin Teyze'nin komşusu; kırk yıllık terzidir ve eşyasını her dikişine kadar kontrol eder.",
+      "portrait": "assets/characters/hatice.webp"
+    },
+    {
+      "id": "can",
+      "name": "Can",
+      "description": "Nermin Teyze'nin torunu; eşyasını bulunca sevinçle zıplar ve katladığı kâğıt uçağı bırakır.",
+      "portrait": "assets/characters/can.webp"
+    },
+    {
+      "id": "selim",
+      "name": "Selim Amca",
+      "description": "Pazar tezgâhı olan, gür sesli bir komşu; teşekkür olarak bir avuç taze ceviz bırakır.",
+      "portrait": null
+    },
+    {
+      "id": "deniz",
+      "name": "Deniz",
+      "description": "Yaz kalabalığında büroya uğrayan genç denizci.",
+      "portrait": null
+    },
+    {
+      "id": "oguz",
+      "name": "Oğuz",
+      "description": "Kasabanın muhabiri; büronun düzenine hayran kalır ve eski etiketler için küçük bir büyüteç verir.",
+      "portrait": null
+    },
+    {
+      "id": "t_emma",
+      "name": "Emma",
+      "chapter": 10,
+      "description": "10. bölümde yazın Kıyıbükü sahiline gelen turistlerden biri. Dürüst bir ziyaretçidir; kısa sözlerle ve küçük bir resim ipucuyla eşyasını arar.",
+      "portrait": "assets/characters/t_emma.webp"
+    },
+    {
+      "id": "t_marco",
+      "name": "Marco",
+      "chapter": 10,
+      "description": "10. bölümde yazın Kıyıbükü sahiline gelen turistlerden biri. Dürüst bir ziyaretçidir; kısa sözlerle ve küçük bir resim ipucuyla eşyasını arar.",
+      "portrait": "assets/characters/t_marco.webp"
+    },
+    {
+      "id": "t_sofia",
+      "name": "Sofia",
+      "chapter": 10,
+      "description": "10. bölümde yazın Kıyıbükü sahiline gelen turistlerden biri. Dürüst bir ziyaretçidir; kısa sözlerle ve küçük bir resim ipucuyla eşyasını arar.",
+      "portrait": null
+    },
+    {
+      "id": "t_liam",
+      "name": "Liam",
+      "chapter": 10,
+      "description": "10. bölümde yazın Kıyıbükü sahiline gelen turistlerden biri. Dürüst bir ziyaretçidir; kısa sözlerle ve küçük bir resim ipucuyla eşyasını arar.",
+      "portrait": null
+    },
+    {
+      "id": "t_clara",
+      "name": "Clara",
+      "chapter": 10,
+      "description": "10. bölümde yazın Kıyıbükü sahiline gelen turistlerden biri. Dürüst bir ziyaretçidir; kısa sözlerle ve küçük bir resim ipucuyla eşyasını arar.",
+      "portrait": null
+    },
+    {
+      "id": "t_jonas",
+      "name": "Jonas",
+      "chapter": 10,
+      "description": "10. bölümde yazın Kıyıbükü sahiline gelen turistlerden biri. Dürüst bir ziyaretçidir; kısa sözlerle ve küçük bir resim ipucuyla eşyasını arar.",
+      "portrait": null
+    },
+    {
+      "id": "tarik",
+      "name": "Tarık Bey",
+      "chapter": 12,
+      "spoiler": true,
+      "description": "Festival finalinde sahte 1998-B fişiyle gelen düzenbaz. Fişindeki mühür terstir.",
+      "portrait": null
+    }
+  ],
+  "collection": {
+    "badges": {
+      "title": "24 rozet",
+      "total": 24,
+      "totalPoints": 965,
+      "items": [
+        {
+          "id": "st_first_shift",
+          "title": "İlk Mesai",
+          "description": "İlk vardiyanı tamamladın.",
+          "goal": "İlk vardiyanı tamamla.",
+          "category": "Hikâye",
+          "tier": "Bronz",
+          "points": 25,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 10,
+          "reward": "+10 jeton",
+          "icon": "assets/badges/keb_ach_st_first_shift.webp"
+        },
+        {
+          "id": "st_half_town",
+          "title": "Kasabanın Yarısı",
+          "description": "6 bölümü bitirdin.",
+          "goal": "6 bölümü bitir.",
+          "category": "Hikâye",
+          "tier": "Bronz",
+          "points": 25,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 30,
+          "reward": "+30 jeton",
+          "icon": "assets/badges/keb_ach_st_half_town.webp"
+        },
+        {
+          "id": "st_festival_finale",
+          "title": "Festival Finali",
+          "description": "12. bölümü bitirdin.",
+          "goal": "12. bölümü bitir.",
+          "category": "Hikâye",
+          "tier": "Altın",
+          "points": 60,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 0,
+          "reward": "Ünvan: Festival Memuru",
+          "icon": "assets/badges/keb_ach_st_festival_finale.webp"
+        },
+        {
+          "id": "st_arcs_all",
+          "title": "Mahallenin Hikâyesi",
+          "description": "Nermin, Ahmet ve Kemal'in tüm hikâyelerini tamamladın.",
+          "goal": "Nermin, Ahmet ve Kemal'in tüm hikâyelerini tamamla.",
+          "category": "Hikâye",
+          "tier": "Altın",
+          "points": 60,
+          "type": "incremental",
+          "steps": 15,
+          "coinReward": 0,
+          "reward": "Ünvan: Festival Memuru",
+          "icon": "assets/badges/keb_ach_st_arcs_all.webp"
+        },
+        {
+          "id": "st_three_star_all",
+          "title": "Yıldızlı Büro",
+          "description": "12 bölümün hepsinde 3 yıldız aldın.",
+          "goal": "12 bölümün hepsinde 3 yıldız al.",
+          "category": "Hikâye",
+          "tier": "Altın",
+          "points": 60,
+          "type": "incremental",
+          "steps": 12,
+          "coinReward": 0,
+          "reward": "Ünvan: Festival Memuru",
+          "icon": "assets/badges/keb_ach_st_three_star_all.webp"
+        },
+        {
+          "id": "dt_good_ask",
+          "title": "Yerinde Soru",
+          "description": "Gerekli bir soruyla \"İyi soru\" bonusu kazandın.",
+          "goal": "Gerekli bir soruyla “İyi soru” bonusu kazan.",
+          "category": "Dedektiflik",
+          "tier": "Bronz",
+          "points": 25,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 10,
+          "reward": "+10 jeton",
+          "icon": "assets/badges/keb_ach_dt_good_ask.webp"
+        },
+        {
+          "id": "dt_good_ask_25",
+          "title": "Dikkatli Kulak",
+          "description": "25 kez \"İyi soru\" bonusu kazandın.",
+          "goal": "25 kez “İyi soru” bonusu kazan.",
+          "category": "Dedektiflik",
+          "tier": "Gümüş",
+          "points": 40,
+          "type": "incremental",
+          "steps": 25,
+          "coinReward": 40,
+          "reward": "+40 jeton",
+          "icon": "assets/badges/keb_ach_dt_good_ask_25.webp"
+        },
+        {
+          "id": "dt_trickster_10",
+          "title": "Düzenbaz Avcısı",
+          "description": "10 sahtekârı yakaladın.",
+          "goal": "10 sahtekârı yakala.",
+          "category": "Dedektiflik",
+          "tier": "Gümüş",
+          "points": 40,
+          "type": "incremental",
+          "steps": 10,
+          "coinReward": 0,
+          "reward": "Ünvan: Festival Memuru",
+          "icon": "assets/badges/keb_ach_dt_trickster_10.webp"
+        },
+        {
+          "id": "dt_dual_clean",
+          "title": "Gerçek Sahibi",
+          "description": "Bir İkili İddia'da gerçek sahibi hiç yanılmadan seçtin.",
+          "goal": "Bir İkili İddia'da gerçek sahibi hiç yanılmadan seç.",
+          "category": "Dedektiflik",
+          "tier": "Bronz",
+          "points": 25,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 15,
+          "reward": "+15 jeton",
+          "icon": "assets/badges/keb_ach_dt_dual_clean.webp"
+        },
+        {
+          "id": "dt_fever3",
+          "title": "Efsane Seri",
+          "description": "Ateş III seviyesine ulaştın.",
+          "goal": "Ateş III seviyesine ulaş.",
+          "category": "Dedektiflik",
+          "tier": "Gümüş",
+          "points": 40,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 25,
+          "reward": "+25 jeton",
+          "icon": "assets/badges/keb_ach_dt_fever3.webp"
+        },
+        {
+          "id": "dt_perfect_shift",
+          "title": "Kusursuz Mesai",
+          "description": "Bir vardiyayı hiç hata ve sabır kaybı olmadan bitirdin.",
+          "goal": "Bir vardiyayı hiç hata ve sabır kaybı olmadan bitir.",
+          "category": "Dedektiflik",
+          "tier": "Gümüş",
+          "points": 40,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 25,
+          "reward": "+25 jeton",
+          "icon": "assets/badges/keb_ach_dt_perfect_shift.webp"
+        },
+        {
+          "id": "dt_honest_missing",
+          "title": "Dürüst Cevap",
+          "description": "Rafta olmayan eşyayı doğru şekilde \"burada yok\" diye bildirdin.",
+          "goal": "Rafta olmayan eşyayı doğru şekilde “burada yok” diye bildir.",
+          "category": "Dedektiflik",
+          "tier": "Bronz",
+          "points": 25,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 10,
+          "reward": "+10 jeton",
+          "icon": "assets/badges/keb_ach_dt_honest_missing.webp"
+        },
+        {
+          "id": "dy_first_daily",
+          "title": "Bugünün Vardiyası",
+          "description": "İlk Günlük Vardiyanı tamamladın.",
+          "goal": "İlk Günlük Vardiyanı tamamla.",
+          "category": "Günlük Vardiya",
+          "tier": "Bronz",
+          "points": 25,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 15,
+          "reward": "+15 jeton",
+          "icon": "assets/badges/keb_ach_dy_first_daily.webp"
+        },
+        {
+          "id": "dy_streak_7",
+          "title": "Bir Haftalık Düzen",
+          "description": "7 gün üst üste Günlük Vardiya yaptın.",
+          "goal": "7 gün üst üste Günlük Vardiya yap.",
+          "category": "Günlük Vardiya",
+          "tier": "Gümüş",
+          "points": 40,
+          "type": "incremental",
+          "steps": 7,
+          "coinReward": 0,
+          "reward": "Ünvan: Festival Memuru",
+          "icon": "assets/badges/keb_ach_dy_streak_7.webp"
+        },
+        {
+          "id": "dy_streak_30",
+          "title": "Ayın Memuru",
+          "description": "30 gün üst üste Günlük Vardiya yaptın.",
+          "goal": "30 gün üst üste Günlük Vardiya yap.",
+          "category": "Günlük Vardiya",
+          "tier": "Altın",
+          "points": 60,
+          "type": "incremental",
+          "steps": 30,
+          "coinReward": 0,
+          "reward": "Ünvan: Festival Memuru",
+          "icon": "assets/badges/keb_ach_dy_streak_30.webp"
+        },
+        {
+          "id": "dy_perfect_10",
+          "title": "On Kusursuz Gün",
+          "description": "10 farklı günde Günlük Vardiya'yı kusursuz bitirdin.",
+          "goal": "10 farklı günde Günlük Vardiya'yı kusursuz bitir.",
+          "category": "Günlük Vardiya",
+          "tier": "Altın",
+          "points": 60,
+          "type": "incremental",
+          "steps": 10,
+          "coinReward": 0,
+          "reward": "Ünvan: Festival Memuru",
+          "icon": "assets/badges/keb_ach_dy_perfect_10.webp"
+        },
+        {
+          "id": "al_album_half",
+          "title": "Yarım Albüm",
+          "description": "Albümün yarısını doldurdun.",
+          "goal": "Albümün yarısını doldur.",
+          "category": "Koleksiyon",
+          "tier": "Bronz",
+          "points": 25,
+          "type": "incremental",
+          "steps": 21,
+          "coinReward": 20,
+          "reward": "+20 jeton",
+          "icon": "assets/badges/keb_ach_al_album_half.webp"
+        },
+        {
+          "id": "al_album_full",
+          "title": "Tam Albüm",
+          "description": "41 eşya türünün hepsini albüme ekledin.",
+          "goal": "41 eşya türünün hepsini albüme ekle.",
+          "category": "Koleksiyon",
+          "tier": "Altın",
+          "points": 60,
+          "type": "incremental",
+          "steps": 41,
+          "coinReward": 0,
+          "reward": "Ünvan: Festival Memuru",
+          "icon": "assets/badges/keb_ach_al_album_full.webp"
+        },
+        {
+          "id": "al_decor_first",
+          "title": "İlk Süs",
+          "description": "Bürona ilk dekoru aldın.",
+          "goal": "Bürona ilk dekoru al.",
+          "category": "Koleksiyon",
+          "tier": "Bronz",
+          "points": 25,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 10,
+          "reward": "+10 jeton",
+          "icon": "assets/badges/keb_ach_al_decor_first.webp"
+        },
+        {
+          "id": "al_decor_all",
+          "title": "Sıcacık Büro",
+          "description": "Dükkândaki 20 temel dekorun hepsini aldın.",
+          "goal": "Dükkândaki 20 temel dekorun hepsini al.",
+          "category": "Koleksiyon",
+          "tier": "Gümüş",
+          "points": 40,
+          "type": "incremental",
+          "steps": 20,
+          "coinReward": 0,
+          "reward": "Ünvan: Festival Memuru",
+          "icon": "assets/badges/keb_ach_al_decor_all.webp"
+        },
+        {
+          "id": "en_round_10",
+          "title": "Onuncu Tur",
+          "description": "Sonsuz Mesai'de 10. tura ulaştın.",
+          "goal": "Sonsuz Mesai'de 10. tura ulaş.",
+          "category": "Sonsuz Mesai",
+          "tier": "Bronz",
+          "points": 25,
+          "type": "incremental",
+          "steps": 10,
+          "coinReward": 30,
+          "reward": "+30 jeton",
+          "icon": "assets/badges/keb_ach_en_round_10.webp"
+        },
+        {
+          "id": "en_round_20",
+          "title": "Gece Nöbeti",
+          "description": "Sonsuz Mesai'de 20. tura ulaştın.",
+          "goal": "Sonsuz Mesai'de 20. tura ulaş.",
+          "category": "Sonsuz Mesai",
+          "tier": "Gümüş",
+          "points": 40,
+          "type": "incremental",
+          "steps": 20,
+          "coinReward": 0,
+          "reward": "Ünvan: Festival Memuru",
+          "icon": "assets/badges/keb_ach_en_round_20.webp"
+        },
+        {
+          "id": "en_modifiers_all",
+          "title": "Her Havaya Hazır",
+          "description": "6 Sonsuz Mesai kartının her biriyle en az bir dalga kazandın.",
+          "goal": "6 Sonsuz Mesai kartının her biriyle en az bir dalga kazan.",
+          "category": "Sonsuz Mesai",
+          "tier": "Altın",
+          "points": 60,
+          "type": "incremental",
+          "steps": 6,
+          "coinReward": 0,
+          "reward": "Ünvan: Festival Memuru",
+          "icon": "assets/badges/keb_ach_en_modifiers_all.webp"
+        },
+        {
+          "id": "en_hard_clean",
+          "title": "Hızlı Tezgâh, Temiz İş",
+          "description": "Kısa Sabır veya Hızlı Tezgâh ile bir turu yanlışsız bitirdin.",
+          "goal": "“Hızlı Tezgâh” kartıyla bir dalgayı yanlışsız bitir.",
+          "category": "Sonsuz Mesai",
+          "tier": "Gümüş",
+          "points": 40,
+          "type": "standard",
+          "steps": null,
+          "coinReward": 40,
+          "reward": "+40 jeton",
+          "icon": "assets/badges/keb_ach_en_hard_clean.webp"
+        }
+      ]
+    },
+    "album": {
+      "title": "41 kartlık albüm",
+      "description": "Her eşya türü albümde bir karttır. Henüz bulmadığın kartlar kilitli görünür; bulunan kartlarda eşyanın hikâyesini okuyabilirsin. Nermin, Ahmet ve Kemal'in 15 hikâyesi ayrıca hikâye arklarında toplanır.",
+      "total": 41,
+      "items": [
+        {
+          "id": "semsiye",
+          "name": "şemsiye",
+          "image": "assets/items/semsiye.webp"
+        },
+        {
+          "id": "cuzdan",
+          "name": "cüzdan",
+          "image": "assets/items/cuzdan.webp"
+        },
+        {
+          "id": "anahtarlik",
+          "name": "anahtarlık",
+          "image": null
+        },
+        {
+          "id": "sapka",
+          "name": "şapka",
+          "image": null
+        },
+        {
+          "id": "eldiven",
+          "name": "eldiven",
+          "image": null
+        },
+        {
+          "id": "kitap",
+          "name": "kitap",
+          "image": null
+        },
+        {
+          "id": "ayi",
+          "name": "oyuncak ayı",
+          "image": null
+        },
+        {
+          "id": "gozluk",
+          "name": "gözlük",
+          "image": "assets/items/gozluk.webp"
+        },
+        {
+          "id": "atki",
+          "name": "atkı",
+          "image": "assets/items/atki.webp"
+        },
+        {
+          "id": "telefon",
+          "name": "telefon kılıfı",
+          "image": null
+        },
+        {
+          "id": "tespih",
+          "name": "tespih",
+          "image": "assets/items/tespih.webp"
+        },
+        {
+          "id": "nazarlik",
+          "name": "nazarlık",
+          "image": "assets/items/nazarlik.webp"
+        },
+        {
+          "id": "termos",
+          "name": "termos",
+          "image": "assets/items/termos.webp"
+        },
+        {
+          "id": "cayseti",
+          "name": "çay seti",
+          "image": null
+        },
+        {
+          "id": "kolsaati",
+          "name": "kol saati",
+          "image": null
+        },
+        {
+          "id": "bere",
+          "name": "bere",
+          "image": null
+        },
+        {
+          "id": "cantasirt",
+          "name": "sırt çantası",
+          "image": null
+        },
+        {
+          "id": "ayakkabi",
+          "name": "çocuk ayakkabısı",
+          "image": null
+        },
+        {
+          "id": "kulaklik",
+          "name": "kulaklık",
+          "image": null
+        },
+        {
+          "id": "kalemlik",
+          "name": "kalemlik",
+          "image": null
+        },
+        {
+          "id": "foto",
+          "name": "fotoğraf makinesi",
+          "image": "assets/items/foto.webp"
+        },
+        {
+          "id": "mektup",
+          "name": "mektup",
+          "image": "assets/items/mektup.webp"
+        },
+        {
+          "id": "yelpaze",
+          "name": "yelpaze",
+          "image": "assets/items/yelpaze.webp"
+        },
+        {
+          "id": "emzik",
+          "name": "emzik",
+          "image": null
+        },
+        {
+          "id": "radyocik",
+          "name": "cep radyo",
+          "image": "assets/items/radyocik.webp"
+        },
+        {
+          "id": "simit",
+          "name": "simit",
+          "image": "assets/items/simit.webp"
+        },
+        {
+          "id": "caybardagi",
+          "name": "çay bardağı",
+          "image": "assets/items/caybardagi.webp"
+        },
+        {
+          "id": "mendil",
+          "name": "mendil",
+          "image": "assets/items/mendil.webp"
+        },
+        {
+          "id": "canta",
+          "name": "el çantası",
+          "image": null
+        },
+        {
+          "id": "oyuncak",
+          "name": "oyuncak araba",
+          "image": null
+        },
+        {
+          "id": "biskuvikutusu",
+          "name": "bisküvi kutusu",
+          "image": null
+        },
+        {
+          "id": "anahtar",
+          "name": "anahtar",
+          "image": "assets/items/anahtar.webp"
+        },
+        {
+          "id": "cuzdan_kart",
+          "name": "kart / kimlik",
+          "image": null
+        },
+        {
+          "id": "saksi",
+          "name": "saksı",
+          "image": "assets/items/saksi.webp"
+        },
+        {
+          "id": "top",
+          "name": "top",
+          "image": null
+        },
+        {
+          "id": "mum",
+          "name": "mum",
+          "image": null
+        },
+        {
+          "id": "gozluk_gunes",
+          "name": "güneş gözlüğü",
+          "image": null
+        },
+        {
+          "id": "fener",
+          "name": "el feneri",
+          "image": null
+        },
+        {
+          "id": "bisiklettok",
+          "name": "bisiklet kilidi",
+          "image": null
+        },
+        {
+          "id": "sal",
+          "name": "şal",
+          "image": null
+        },
+        {
+          "id": "ceptelefonu",
+          "name": "cep telefonu",
+          "image": null
+        }
+      ]
+    },
+    "decorations": {
+      "title": "20 ofis dekoru",
+      "description": "Büronu kendi zevkine göre sıcaklaştır.",
+      "total": 20,
+      "items": [
+        {
+          "id": "bitki",
+          "name": "Saksı Bitkisi",
+          "description": "Tezgâhın kenarında yeşillik",
+          "price": 30
+        },
+        {
+          "id": "radyo",
+          "name": "Eski Radyo",
+          "description": "Rafta çatlak bir radyo",
+          "price": 50
+        },
+        {
+          "id": "kedi",
+          "name": "Kedi Yatağı",
+          "description": "Kedi (bazen) uyur",
+          "price": 70
+        },
+        {
+          "id": "poster",
+          "name": "Kasaba Posteri",
+          "description": "Duvara asılı poster",
+          "price": 40
+        },
+        {
+          "id": "lamba",
+          "name": "Masa Lambası",
+          "description": "Sıcak bir ışık",
+          "price": 55
+        },
+        {
+          "id": "saatduvar",
+          "name": "Duvar Saati Süsü",
+          "description": "Ek sarkaç süsü",
+          "price": 45
+        },
+        {
+          "id": "cicek",
+          "name": "Vazo Çiçek",
+          "description": "Tezgâhta taze çiçek",
+          "price": 35
+        },
+        {
+          "id": "kitap",
+          "name": "Eski Defterler",
+          "description": "Raf kenarı kitap yığını",
+          "price": 40
+        },
+        {
+          "id": "fincan",
+          "name": "Çay Fincanı",
+          "description": "Buharı tüten fincan",
+          "price": 25
+        },
+        {
+          "id": "pencere",
+          "name": "Perde",
+          "description": "Pencerede dantel perde",
+          "price": 60
+        },
+        {
+          "id": "halı",
+          "name": "Küçük Halı",
+          "description": "Tezgâh önü kilim",
+          "price": 80
+        },
+        {
+          "id": "ayna",
+          "name": "Duvar Aynası",
+          "description": "Yuvarlak ayna",
+          "price": 65
+        },
+        {
+          "id": "bayrak",
+          "name": "Kasaba Bayrağı",
+          "description": "Bayrak Süsü",
+          "price": 55
+        },
+        {
+          "id": "kutu",
+          "name": "Karton Kutu",
+          "description": "Depo köşesi",
+          "price": 20
+        },
+        {
+          "id": "mumluk",
+          "name": "Mumluk",
+          "description": "Akşam ışığı",
+          "price": 45
+        },
+        {
+          "id": "tablo",
+          "name": "Yağlıboya",
+          "description": "Kasaba manzarası",
+          "price": 90
+        },
+        {
+          "id": "sef",
+          "name": "Şef Rozeti",
+          "description": "Duvara asılı rozet",
+          "price": 100
+        },
+        {
+          "id": "zil",
+          "name": "Tezgâh Zili",
+          "description": "Ding!",
+          "price": 50
+        },
+        {
+          "id": "askilik",
+          "name": "Askılık",
+          "description": "Kapı yanı",
+          "price": 70
+        },
+        {
+          "id": "terlik",
+          "name": "Misafir Terliği",
+          "description": "Kapı eşiği",
+          "price": 30
+        }
+      ]
+    },
+    "itemAttributes": {
+      "colors": [
+        {
+          "id": "kirmizi",
+          "name": "kırmızı"
+        },
+        {
+          "id": "mavi",
+          "name": "mavi"
+        },
+        {
+          "id": "yesil",
+          "name": "yeşil"
+        },
+        {
+          "id": "sari",
+          "name": "sarı"
+        },
+        {
+          "id": "kahve",
+          "name": "kahverengi"
+        },
+        {
+          "id": "pembe",
+          "name": "pembe"
+        },
+        {
+          "id": "mor",
+          "name": "mor"
+        },
+        {
+          "id": "turuncu",
+          "name": "turuncu"
+        },
+        {
+          "id": "gri",
+          "name": "gri"
+        },
+        {
+          "id": "siyah",
+          "name": "siyah"
+        },
+        {
+          "id": "lacivert",
+          "name": "lacivert"
+        },
+        {
+          "id": "krem",
+          "name": "krem"
+        }
+      ],
+      "patterns": [
+        "düz",
+        "çizgili",
+        "benekli",
+        "kareli"
+      ]
+    },
+    "sound": {
+      "title": "Tezgâhın sesleri",
+      "body": "Pirinç zil, çevrilen defter sayfaları, ağır bir mühür, tahta raflar ve seramik jetonlar… Sahil feribotu, gece limanı ve penceredeki yağmur ortam sesleri eşlik eder. Müzik gündüz, gece ve yağmurlu havaya göre değişir; seri büyüdükçe yeni katmanlar eklenir."
+    }
+  },
+  "screenshots": [
+    {
+      "image": "assets/screenshots/tr/01-title.webp",
+      "alt": "Kayıp Eşya Bürosu başlangıç ekranı ve kıyı kasabasındaki büro binası"
+    },
+    {
+      "image": "assets/screenshots/tr/02-map-shifts.webp",
+      "alt": "Bölümler haritası ve ilk bölümün üç vardiyası"
+    },
+    {
+      "image": "assets/screenshots/tr/03-gameplay.webp",
+      "alt": "Tezgâhta bir ziyaretçi, konuşma balonu ve eşyalarla dolu raf"
+    },
+    {
+      "image": "assets/screenshots/tr/04-summary-badge.webp",
+      "alt": "Üç yıldızlı kusursuz vardiya özeti"
+    },
+    {
+      "image": "assets/screenshots/tr/05-album-shop.webp",
+      "alt": "Jetonlarla satın alınan ofis dekoru mağazası"
+    }
+  ],
+  "privacy": {
+    "title": "Tamamen ücretsiz. Tamamen senin.",
+    "body": "Reklam yok, uygulama içi satın alma yok, takip yok. Oyunun tamamı çevrimdışı oynanır; hesap açman gerekmez ve ilerlemen yalnızca cihazında saklanır.",
+    "points": [
+      "%100 ücretsiz; jetonlar yalnızca oynayarak kazanılır.",
+      "Reklam, uygulama içi satın alma, analitik ve takip yok.",
+      "Çevrimdışı oynanır; oyunun kendine ait sunucusu veya veritabanı yoktur.",
+      "İsteğe bağlı Apple Game Center ve Google Play Games Services başarımları ve liderlik tabloları içindir; bu verileri yalnızca Apple veya Google işler."
+    ],
+    "link": "https://brkkaraca.github.io/kayip-esya-burosu-site/privacy/"
+  },
+  "faq": {
+    "title": "Sıkça Sorulan Sorular",
+    "items": [
+      {
+        "question": "Oyun gerçekten ücretsiz mi?",
+        "answer": "Evet. Oyun tamamen ücretsizdir; reklam ve uygulama içi satın alma yoktur. Jetonları yalnızca oynayarak kazanırsın."
+      },
+      {
+        "question": "İnternet olmadan oynayabilir miyim?",
+        "answer": "Evet. Hikâye, Günlük Vardiya ve Sonsuz Mesai çevrimdışı oynanır. İnternet yalnızca isteğe bağlı oyun hizmetleriyle başarımları ve puanları eşitlemek için gerekir."
+      },
+      {
+        "question": "Hangi dillerde oynayabilirim?",
+        "answer": "Oyunun tamamı Türkçe ve İngilizcedir. Dili Büro Ayarları ekranından istediğin an değiştirebilirsin."
+      },
+      {
+        "question": "Günlük Vardiya ve Sonsuz Mesai ne zaman açılır?",
+        "answer": "Günlük Vardiya 2. bölümü, Sonsuz Mesai 4. bölümü tamamlayınca açılır."
+      },
+      {
+        "question": "Günlük Vardiya ne zaman yenilenir?",
+        "answer": "Her gün 00:00 UTC'de, yani Türkiye saatiyle 03:00'te yenilenir. Aynı gün herkes aynı vardiyayı oynar."
+      },
+      {
+        "question": "Sonraki bölüm nasıl açılır?",
+        "answer": "Mevcut bölümün 3 vardiyasını da tamamla. Bölümler itibar puanıyla kilitlenmez."
+      },
+      {
+        "question": "Game Center veya Play Games kullanmak zorunda mıyım?",
+        "answer": "Hayır. Bu hizmetler isteğe bağlıdır; oyunun tamamı onlarsız oynanabilir."
+      },
+      {
+        "question": "İlerlemem nerede saklanır? Nasıl silerim?",
+        "answer": "İlerlemen yalnızca cihazında saklanır. Ana menüden Büro Ayarları → Kayıt → Defteri Sıfırla yolunu kullanabilirsin. Vardiya sırasında sıfırlama yapılamaz. Yerel kaydı silmek, Apple veya Google'daki başarım ve puanları otomatik olarak silmez."
+      },
+      {
+        "question": "Erişilebilirlik seçenekleri var mı?",
+        "answer": "Evet: büyük yazı, sakin hareket, titreşim ayarı ve müzik, tezgâh sesleri ile ortam sesi için ayrı kontroller."
+      },
+      {
+        "question": "Nasıl destek alabilirim?",
+        "answer": "Destek sayfasını ziyaret et veya iletisim@burakkaraca.com.tr adresine yaz."
+      }
+    ]
+  },
+  "download": {
+    "title": "Çay demlendi, tezgâh seni bekliyor",
+    "body": "Kıyıbükü'ne hoş geldin. iOS ve Android için ücretsiz.",
+    "image": "assets/branding/feature-graphic-tr.png"
+  },
+  "footer": {
+    "support": "https://brkkaraca.github.io/kayip-esya-burosu-site/support/",
+    "privacy": "https://brkkaraca.github.io/kayip-esya-burosu-site/privacy/",
+    "contact": "mailto:iletisim@burakkaraca.com.tr",
+    "contactEmail": "iletisim@burakkaraca.com.tr"
+  },
+  "store": {
+    "version": "3.0.0",
+    "title": "Kayıp Eşya Bürosu: Kıyıbükü",
+    "bundleId": "com.kayipesya.burosu",
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "price": "Ücretsiz",
+    "genre": "Bulmaca",
+    "releaseStatus": "Hazırlık aşamasında; 30 Aralık 2026 itibarıyla mağazalarda yayımlanmadı.",
+    "appStore": {
+      "appId": "6853811289",
+      "name": "Kayıp Eşya Bürosu: Kıyıbükü",
+      "url": "https://apps.apple.com/app/id6853811289",
+      "subtitle": "İpucunu dinle, sahibini bul",
+      "promotionalText": "36 hikâye vardiyası, Günlük Vardiya ve Sonsuz Mesai şimdi Türkçe ve İngilizce. Tamamen ücretsiz; reklam ve satın alma yok.",
+      "keywords": [
+        "bulmaca",
+        "eşleştirme",
+        "ipucu",
+        "dedektif",
+        "hikaye",
+        "ofis",
+        "kasaba",
+        "sakin",
+        "rahatlatıcı",
+        "çevrimdışı",
+        "türkçe"
+      ],
+      "description": "Kasabanın en işlek kayıp eşya bürosunda tezgâhın başı sensin.\n\nKapıdan biri girer ve kaybettiğini anlatır: bir şemsiye, bir tespih, bir nazarlık, bir termos… Sen de rafa bakarsın. Renk, etiket, küçük bir ayrıntı: hangisi gerçekten onun? İki eşya birbirine çok benziyorsa ziyaretçiye soru sor. Doğru eşyayı verirsen biri evine mutlu döner; ziyaretçi sahte sahipse onu geri çevirmek de sana düşer.\n\nTAM TÜRKÇE VE İNGİLİZCE DİL DESTEĞİ\nOyunun tamamı Türkçe ve İngilizcedir. Dili Büro Ayarları'ndan istediğin an değiştirebilirsin.\n\nNASIL OYNANIR?\n• Ziyaretçinin tarifini dinle\n• Raftaki eşyaları ve etiketlerini incele\n• Emin olamazsan soru sor\n• Doğru eşyayı teslim et, sahte sahipleri geri çevir\n• Kazandığın jetonlarla büronu süsle\n\nHİKÂYE\n12 Bölüm × 3 Vardiya = 36 Hikâye Vardiyası. Vapur iskelesinden pazar yerine, okul bahçesinden gece mesaisine ve kasaba festivaline kadar her bölüm yeni bir kural getirir. Nermin, Ahmet, Kemal ve kasabanın diğer tanıdık yüzleriyle tanış.\n• Art arda doğru teslimlerle serini büyüt, bahşiş kazan\n• Vapur gelince yoğun saati karşıla, aceleci yolcuları yetiştir\n• Aynı eşyayı isteyen iki kişi arasında gerçek sahibini bul\n\nHİKÂYEDEN SONRA DA\n• Günlük Vardiya (UTC 00:00 sıfırlama): her gün yeni bir vardiya, madalyalar ve günlük seriler\n• Sonsuz Mesai (değiştiricilerle): turlar arasında üstünlüğü ve bedeli olan kartlar seç, kendi rekorunu geç\n• 24 başarım/rozet & 41 albüm kartı: kasabanın eşyalarını albümde topla, büronu kendine göre düzenle\n\nLİDERLİK TABLOLARI\nİstersen iOS'ta Apple Game Center, Android'de Google Play Games Services ile başarımlarını paylaş ve 3 liderlik tablosunda yarış: Günlük Vardiya, Sonsuz Mesai ve En Uzun Seri.\n\nÜCRETSİZ VE ÇEVRİMDIŞI\n%100 ücretsiz, reklamsız, uygulama içi satın alma (IAP) yok, veri toplama yok, çevrimdışı oynanabilir. Oyun için hesap açman gerekmez; ilerlemen cihazında saklanır. İsteğe bağlı Game Center veya Play Games Services kullanılırsa başarım ve liderlik tablosu verilerini yalnız Apple ya da Google işler.\n\nBüronun ışıkları yanıyor, çay demlendi. Tezgâh seni bekliyor."
+    },
+    "googlePlay": {
+      "package": "com.kayipesya.burosu",
+      "name": "Kayıp Eşya Bürosu: Kıyıbükü",
+      "url": "https://play.google.com/store/apps/details?id=com.kayipesya.burosu",
+      "shortDescription": "36 hikâye vardiyası, günlük bulmacalar. Türkçe ve İngilizce, ücretsiz.",
+      "fullDescription": "Kasabanın en işlek kayıp eşya bürosunda tezgâhın başı sensin.\n\nKapıdan biri girer ve kaybettiğini anlatır: bir şemsiye, bir tespih, bir nazarlık, bir termos… Sen de rafa bakarsın. Renk, etiket, küçük bir ayrıntı: hangisi gerçekten onun? İki eşya birbirine çok benziyorsa ziyaretçiye soru sor. Doğru eşyayı verirsen biri evine mutlu döner; ziyaretçi sahte sahipse onu geri çevirmek de sana düşer.\n\nTAM TÜRKÇE VE İNGİLİZCE DİL DESTEĞİ\nOyunun tamamı Türkçe ve İngilizcedir. Dili Büro Ayarları'ndan istediğin an değiştirebilirsin.\n\nNASIL OYNANIR?\n• Ziyaretçinin tarifini dinle\n• Raftaki eşyaları ve etiketlerini incele\n• Emin olamazsan soru sor\n• Doğru eşyayı teslim et, sahte sahipleri geri çevir\n• Kazandığın jetonlarla büronu süsle\n\nHİKÂYE\n12 Bölüm × 3 Vardiya = 36 Hikâye Vardiyası. Vapur iskelesinden pazar yerine, okul bahçesinden gece mesaisine ve kasaba festivaline kadar her bölüm yeni bir kural getirir. Nermin, Ahmet, Kemal ve kasabanın diğer tanıdık yüzleriyle tanış.\n• Art arda doğru teslimlerle serini büyüt, bahşiş kazan\n• Vapur gelince yoğun saati karşıla, aceleci yolcuları yetiştir\n• Aynı eşyayı isteyen iki kişi arasında gerçek sahibini bul\n\nHİKÂYEDEN SONRA DA\n• Günlük Vardiya (UTC 00:00 sıfırlama): her gün yeni bir vardiya, madalyalar ve günlük seriler\n• Sonsuz Mesai (değiştiricilerle): turlar arasında üstünlüğü ve bedeli olan kartlar seç, kendi rekorunu geç\n• 24 başarım/rozet & 41 albüm kartı: kasabanın eşyalarını albümde topla, büronu kendine göre düzenle\n\nLİDERLİK TABLOLARI\nİstersen Google Play Games Services ile başarımlarını paylaş ve 3 liderlik tablosunda yarış: Günlük Vardiya, Sonsuz Mesai ve En Uzun Seri.\n\nÜCRETSİZ VE ÇEVRİMDIŞI\n%100 ücretsiz, reklamsız, uygulama içi satın alma (IAP) yok, veri toplama yok, çevrimdışı oynanabilir. Oyun için hesap açman gerekmez; ilerlemen cihazında saklanır. İsteğe bağlı Google Play Games Services kullanılırsa başarım ve liderlik tablosu verilerini yalnız Google işler.\n\nBüronun ışıkları yanıyor, çay demlendi. Tezgâh seni bekliyor."
+    },
+    "leaderboards": [
+      {
+        "id": "keb_lb_daily_utc",
+        "name": "Günlük Vardiya"
+      },
+      {
+        "id": "keb_lb_endless",
+        "name": "Sonsuz Mesai"
+      },
+      {
+        "id": "keb_lb_best_streak",
+        "name": "En Uzun Seri"
+      }
+    ],
+    "links": {
+      "support": "https://brkkaraca.github.io/kayip-esya-burosu-site/support/",
+      "privacy": "https://brkkaraca.github.io/kayip-esya-burosu-site/privacy/",
+      "contactEmail": "iletisim@burakkaraca.com.tr",
+      "contact": "mailto:iletisim@burakkaraca.com.tr"
+    }
+  }
+}
