@@ -4,7 +4,7 @@
 >
 > **English:** This folder is for an AI or designer building a complete, accurate website for Lost & Found Desk (version 3.0.0). Read this file first, then use the ready-to-render copy in `content/copy-tr.json` and `content/copy-en.json` together with the real game artwork in `assets/`. Use **Kayıp Eşya Bürosu: Kıyıbükü** on the Turkish site and **Lost & Found Desk** everywhere in English.
 
-This kit was compiled on 30 December 2026 from game version 3.0.0 (commit `eda72a31`). All paths below are relative to `site-kit/`. Later story details are marked as spoilers.
+This kit was updated on 1 January 2027 from game version 3.0.0 (commit `92e99303`), the version submitted to both stores. It supersedes the kit from 30 December 2026 (commit `eda72a31`). All paths below are relative to `site-kit/`. Later story details are marked as spoilers.
 
 ## Contents
 
@@ -24,12 +24,12 @@ This kit was compiled on 30 December 2026 from game version 3.0.0 (commit `eda72
 
 ### What the game is
 
-Kıyıbükü is a cozy Turkish coastal town. The player is the new clerk who takes over the lost-and-found desk that Mr. Rasim ran for forty years. Visitors describe missing belongings, and the player reads the clues, inspects items and their tags, asks questions, and decides whether to return an item. It is a casual matching and deduction puzzle for iOS and Android, fully available in Turkish and English. The tone is warm, gently funny, and neighborly; the puzzle pressure comes from similar-looking objects, dishonest claims, and occasional timed rushes.
+Kıyıbükü is a cozy Turkish coastal town. The player is the new clerk who takes over the lost-and-found desk that Mr. Rasim ran for forty years. Visitors describe missing belongings, and the player reads the clues, inspects items and their tags, asks questions, and decides whether to return an item. It is a casual matching and deduction puzzle for iOS and Android, fully available in Turkish and English. The tone is warm, gently funny, and neighborly; the puzzle pressure comes from similar-looking objects, dishonest claims, and occasional timed rushes. The story has **12 handcrafted chapters and 36 shifts**, alongside replayable **Daily Shift** (00:00 UTC reset, medals and streaks) and **Endless Shift**. Players collect **41 Soft Clay items**, earn **24 badges**, and buy **office decorations** with coins earned in play.
 
 ### How to use this folder
 
 - `README.md`: the complete game reference, design system, and asset manifest.
-- `content/copy-tr.json`, `content/copy-en.json`: identically structured, ready-to-render copy. Both contain `hero`, `valueProps`, `howItWorks`, `chapters` (with nested `shifts`), `modes`, `characters`, `collection` (badges, album, decorations, sound), `screenshots`, `privacy`, `faq`, `download`, `footer`, and `store`. These marketing texts are written for the website; chapter titles, shift texts, names, and game rules come from the game itself.
+- `content/copy-tr.json`, `content/copy-en.json`: identically structured, ready-to-render copy. Both contain `hero`, `branding`, `valueProps`, `howItWorks`, `chapters` (with nested `shifts`), `modes`, `characters`, `collection` (badges, album with themed sets, decorations, sound), `newFeatures`, `screenshots`, `privacy`, `faq`, `download`, `footer`, and `store`. These marketing texts are written for the website; chapter titles, shift texts, names, and game rules come from the game itself.
 - `assets/`: real game visuals. Character, item, and badge files have transparent backgrounds.
 
 ### Recommended site architecture
@@ -44,15 +44,15 @@ Suggested order:
 4. **How it works (`#how-to-play`):** the counter loop as five basic steps, followed by advanced mechanics.
 5. **Chapters (`#chapters`):** 12 selectable chapter tabs or a timeline; show the three shifts of the selected chapter and change the background to match.
 6. **Characters (`#characters`):** accessible carousel with portraits and short descriptions.
-7. **Modes (`#modes`):** Story, Daily Shift, Endless Shift, with all six Endless cards showing pros and cons.
-8. **Collection (`#collection`):** item gallery, decorations, and 24 badges.
+7. **Modes (`#modes`):** Story, Daily Shift, Endless Shift, with all six Endless cards showing pros and cons, the six synergies, and the live personal-best tracker.
+8. **Collection (`#collection`):** item gallery, five themed sets, decorations, and 24 badges. Use `newFeatures` for a separate section here or after Modes, including thank-you letters and shift-summary notes.
 9. **Free and private:** the guarantee, linked to the privacy policy.
 10. **FAQ (`#faq`) and download CTA.**
 11. **Footer:** support, privacy, and contact links.
 
 ### Publishing constraints
 
-- The game is **not publicly released** as of 30 December 2026. Use "coming soon" wording until the stores actually list it. Do not invent release dates.
+- The game is **not publicly released** as of 1 January 2027. Use "coming soon" wording until the stores actually list it. Do not invent release dates.
 - Do not invent reviews, ratings, download numbers, awards, prices, or features.
 - Keep the ending out of the hero and default chapter view. Hide `spoiler: true` content behind an optional disclosure or omit it.
 - Both the new website and this kit are static content. If you build the website inside this GitHub Pages repository, preserve the existing `privacy/`, `support/`, `oyna/`, and `oyna/onizleme/` folders. The existing `oyna/` page serves an older web version (2.0); do not present it as the 3.0.0 game, and do not promote `oyna/onizleme/`.
@@ -63,6 +63,8 @@ Suggested order:
 ## 2. Visual identity and design system
 
 **Soft Clay** (the game's "direction C"): a handmade miniature world of rounded, matte clay and vinyl shapes. The office has warm plaster walls, honey-colored wooden shelves, a counter with a red heart, a brass desk bell, paper tags, a notice board, and windows looking onto the town. Outside are the ferry pier, the market, the school, the park, and the fairground.
+
+**App icon.** Use the current icon, `assets/branding/icon-512.png`: a 3D Soft Clay brass reception bell and magnifying glass (**Zil ve büyüteç**), with a cream luggage tag and a key on red twine. Use it for the header, favicon, and download section in place of any older icon.
 
 ### Colors
 
@@ -149,7 +151,7 @@ The website should feel like a small, specific coastal-town office that someone 
 
 ## 3. Gameplay loop and controls
 
-**Screen layout.** The game is portrait-oriented. The top bar shows the chapter and shift, patience (**Sabır / Patience**), and coins (**Jeton / Coins**). The visitor stands behind the office counter, with a speech bubble below. Under that are the action buttons, an event ticker, and the shelf cubbies.
+**Screen layout.** The game is portrait-oriented. The top bar shows the chapter and shift, patience (**Sabır / Patience**), and coins (**Jeton / Coins**). The visitor stands behind the office counter, with a speech bubble below. Under that are the action buttons and the shelf cubbies. Temporary notes and closing messages float over the scene just below the shift label and fade out without moving anything else.
 
 **Exact buttons.** Use these names in website copy:
 
@@ -219,6 +221,12 @@ Additional notes:
 - Dragging the correct item straight to the visitor gives **Hızlı El +2 / Quick Hand +2**; from Fever II the drag bonus is +4.
 - In Chapter 1, the closing bell can ring for the last visitors, giving ×1.5 coins.
 - Useful clues are color (12 colors), pattern (plain, striped, polka-dot, plaid), a distinctive detail, and the found-location and time on the tag.
+
+### Screen adaptation and end-of-shift notes
+
+- The lower shelves use a dynamic layout. Square shelf cubbies are sized and centered within the available shelf area, respecting the device safe areas. The layout recalculates when the screen changes and when the game resumes.
+- Version 3.0.0 was checked on 4 iPhone sizes (402×874, 390×844, 430×932, 375×667) and 5 Android sizes (360×640, 360×800, 412×915, 360×840, 600×960). When temporary notes appeared and disappeared, the scene and shelves shifted by **0 px**. Android targets SDK 36 and includes a compact layout for small screens with three-button navigation.
+- **Honest shift-summary notes.** At the end of a shift, a short encouraging note is calculated from the actual results. It distinguishes incorrect deliveries from unserved visitors, explains what a two-star shift needs for three stars, and compares Endless Shift deliveries with the previous personal best. Turkish and English website copy for all six additions is in `newFeatures` in each content JSON.
 
 ---
 
@@ -545,7 +553,8 @@ Daily modifiers (separate from the six Endless Shift cards):
 - Each wave gets a little harder.
 - Cards bring both a perk and a cost.
 - Your best is the farthest wave you reach.
-- Each wave has 5 visitors. After a wave, choose one of 2 cards offered from a deck of 6; the card you just picked is not offered again immediately.
+- Each wave has 5 visitors. After a wave, choose one of 3 different cards offered from a deck of 6. Cards not yet picked in this run are preferred; the card you just picked is not offered again immediately.
+- Chosen cards and their effects accumulate for the rest of the run. Each distinct card applies once, even if picked again. A new run starts with no cards.
 - The shelf has 7 items in wave 1, 8 in wave 2, and 9 from wave 3 onward (Tea Break can add one). Difficulty rises as the waves continue.
 
 | Card | Kart | Advantage (EN / TR) | Cost (EN / TR) |
@@ -558,6 +567,23 @@ Daily modifiers (separate from the six Endless Shift cards):
 | Quick Counter | Hızlı Tezgâh | Quick Hand +5 coins, 1.5x at closing / Hızlı El +5 jeton, kapanışta ×1,5 | Patience does not refill / Sabır yenilenmez |
 
 Tea Break adds an extra shelf slot, giving the player more items to search through. Quick Counter pays ×1.5 for the last two visitors.
+
+### Endless card synergies / Birleşimler
+
+Six pairs of Endless Shift cards unlock a named synergy when both cards are held in the same run. Draft cards display a label when they would complete a synergy. Unlocking one plays a stamp and bell sound and shows a floating celebration banner. Discovered synergies are recorded in **Albüm → Birleşimler / Album → Synergies**; undiscovered ones show only a hint there.
+
+| Synergy (TR / EN) | Required cards (TR / EN) | Effect (EN / TR) |
+|---|---|---|
+| Başdedektif / Master Detective | Keskin Göz + İkili Yüzleşme / Sharp Eye + Twin Confrontation | Catching a trickster and a fair Double Claim call each pay +10 more coins. / Düzenbaz yakalama ve doğru İkili İddia kararı +10 jeton daha. |
+| İskele Karşılaması / Pier Welcome | Vapur Ekspresi + VIP Hatırı / Ferry Express + VIP Favor | Rushed passenger reward and ferry clearing bonus +10 coins. / Aceleci yolcu ödülü ve vapur temizleme bonusu +10 jeton. |
+| Çaylı Tezgâh / Tea at the Counter | Çay Molası + Hızlı Tezgâh / Tea Break + Quick Counter | A glass of tea revives you: Quick Counter no longer stops patience from refilling. / Bir bardak çay yorgunluğu alır: Hızlı Tezgâh'ın sabır yenilenmeme bedeli kalkar. |
+| Sakin Göz / Calm Eye | Keskin Göz + Çay Molası / Sharp Eye + Tea Break | Start every wave with +1 patience (up to 5). / Her dalgaya +1 sabırla başlarsın (en çok 5). |
+| Çevik İskele / Swift Pier | Vapur Ekspresi + Hızlı Tezgâh / Ferry Express + Quick Counter | Quick Hand bonus pays +3 more coins. / Hızlı El bonusu +3 jeton daha. |
+| Hatırlı Karar / Gracious Call | İkili Yüzleşme + VIP Hatırı / Twin Confrontation + VIP Favor | A fair Double Claim call and the rushed passenger reward pay +8 coins. / Doğru İkili İddia kararı ve aceleci yolcu ödülü +8 jeton. |
+
+### Live personal best / Kişisel rekor
+
+During Endless Shift, a small indicator counts down the deliveries needed to beat the personal best for deliveries in a run (**Rekora X / X to Best**). Beating it shows **Yeni Rekor! / New Best!** and rings the bell. It does not move the gameplay layout and works fully offline. The separate farthest-wave record remains, as do the optional platform leaderboards.
 
 Delivery milestones within a run: 10 deliveries → 20 coins, 25 deliveries → 40 coins, 50 deliveries → 75 coins, 75 deliveries → 100 coins, 100 deliveries → 150 coins.
 
@@ -602,6 +628,26 @@ Each item type is one album card. Cards you have not found appear locked; found 
 
 şemsiye (umbrella), cüzdan (wallet), anahtarlık (keychain), şapka (hat), eldiven (gloves), kitap (book), oyuncak ayı (teddy bear), gözlük (glasses), atkı (scarf), telefon kılıfı (phone case), tespih (prayer beads), nazarlık (evil-eye charm), termos (thermos), çay seti (tea set), kol saati (watch), bere (beanie), sırt çantası (backpack), çocuk ayakkabısı (kids' shoes), kulaklık (headphones), kalemlik (pencil case), fotoğraf makinesi (camera), mektup (letter), yelpaze (fan), emzik (pacifier), cep radyo (pocket radio), simit, çay bardağı (tea glass), mendil (handkerchief), el çantası (handbag), oyuncak araba (toy car), bisküvi kutusu (biscuit tin), anahtar (key), kart / kimlik (ID card), saksı (flowerpot), top (ball), mum (candle), güneş gözlüğü (sunglasses), el feneri (flashlight), bisiklet kilidi (bike lock), şal (shawl), cep telefonu (phone).
 
+All 41 collectible items use Soft Clay artwork; this kit includes separate image files for 16 of them.
+
+### 5 themed album sets / Setler
+
+**Albüm → Setler / Album → Sets** groups 25 items into five sets of five. Each set shows its progress and its fixed reward in advance. Completing a set awards the coins once and unlocks a short story. A hint explains where missing items can appear: in every chapter from Chapter 1 onward, and in Daily Shift and Endless Shift. The stories are in `collection.album.sets` in both content files.
+
+| Set (TR / EN) | Items (TR / EN) | Fixed reward |
+|---|---|---|
+| Vapur İskelesi / Ferry Pier | şemsiye, şapka, el çantası, el feneri, bisiklet kilidi / umbrella, hat, handbag, flashlight, bike lock | +25 coins and the set story |
+| Çay Köşesi / Tea Corner | çay seti, çay bardağı, termos, bisküvi kutusu, simit / tea set, tea glass, thermos, biscuit tin, simit | +25 coins and the set story |
+| Sahil Yürüyüşü / Coastal Walk | güneş gözlüğü, yelpaze, şal, fotoğraf makinesi, mendil / sunglasses, fan, shawl, camera, handkerchief | +30 coins and the set story |
+| Eski Çarşı / Old Bazaar | tespih, nazarlık, cüzdan, anahtar, anahtarlık / prayer beads, evil-eye charm, wallet, key, keychain | +30 coins and the set story |
+| Okul Bahçesi / School Yard | oyuncak ayı, oyuncak araba, kalemlik, top, çocuk ayakkabısı / teddy bear, toy car, pencil case, ball, kids' shoes | +30 coins and the set story |
+
+### Thank-you letters / Mektuplar
+
+When the player correctly returns an item to a Kıyıbükü town neighbor, that neighbor leaves a thank-you letter on the next day. Each eligible neighbor sends one letter; tricksters and summer tourists do not send these letters. The **Mektup / Mail** badge on the home screen opens the letters.
+
+Letters use the **device's local calendar date**, unlike Daily Shift, which resets at 00:00 UTC. If the player returns several days later, the letter is still waiting. There are no push notifications, timers, countdowns, expiry dates, or gameplay gates. Received letters are kept permanently in **Albüm → Mektuplar / Album → Letters**, unless the player resets their progress.
+
 ### 20 office decorations / Ofis Dekoru
 
 Decorations are bought with coins earned through gameplay. Tapping a decoration previews it in the office before purchase. The list below is the 20 basic shop decorations; the game also has additional gift and story decorations.
@@ -641,8 +687,8 @@ Settings include separate controls for music, counter sounds, and ambience, plus
 
 - **Free:** 100% free, 0 ads, 0 in-app purchases, 0 tracking or analytics. Coins are earned only through gameplay.
 - **Offline:** fully playable offline, with no custom game server and no game database. No game account is required. Progress is saved only on the device and can be reset from Office Settings.
-- **Optional platform services:** Apple Game Center on iOS and Google Play Games Services on Android provide 24 achievements and 3 leaderboards: **Günlük Vardiya / Daily Shift**, **Sonsuz Mesai / Endless Shift**, and **En Uzun Seri / Longest Streak**. Only Apple or Google processes that achievement and leaderboard data. The entire game can be played without these services.
-- **Version:** 3.0.0. **Languages:** Turkish and English. **Genre:** Puzzle. Google Play content rating: PEGI 3 / Everyone.
+- **Optional platform services:** Apple Game Center on iOS and Google Play Games Services on Android provide 24 achievements and 3 leaderboards: **Günlük Vardiya / Daily Shift**, **Sonsuz Mesai / Endless Shift**, and **En Uzun Seri / Longest Streak (Best Streak)**. Only Apple or Google processes that achievement and leaderboard data. The entire game can be played without these services.
+- **Version:** 3.0.0. **Source commit:** `92e99303`. **Languages:** Turkish and English. **Genre:** Puzzle. Google Play content rating: PEGI 3 / Everyone.
 - **Android:** Android 7.0 or later (min SDK 24), targeting SDK 36.
 
 | Item | Value |
@@ -650,25 +696,34 @@ Settings include separate controls for music, counter sounds, and ambience, plus
 | Turkish store title | **Kayıp Eşya Bürosu: Kıyıbükü** |
 | English / global store title | **Lost & Found Desk** |
 | App Store App ID | `6853811289` |
+| App Store status (1 January 2027) | iOS **3.0.0 (Build 3003): Waiting for Review**. Available internally on TestFlight. Release is manual; not public until approved and released. |
 | App Store URL (after release) | https://apps.apple.com/app/id6853811289 |
+| Google Play status (1 January 2027) | Android **3.0.0 (versionCode 3001): Closed Testing (Alpha) In Review**. Not publicly live until the production rollout. |
 | Google Play package | `com.kayipesya.burosu` |
 | Google Play URL (after release) | https://play.google.com/store/apps/details?id=com.kayipesya.burosu |
 | iOS bundle ID | `com.kayipesya.burosu` |
 | Support | https://brkkaraca.github.io/kayip-esya-burosu-site/support/ |
 | Privacy policy | https://brkkaraca.github.io/kayip-esya-burosu-site/privacy/ |
 | Contact email | iletisim@burakkaraca.com.tr |
+| App icon | `assets/branding/icon-512.png` (bell and magnifying glass) |
 
-Activate the store listing links only once the corresponding listing is public. Full store descriptions, subtitles, promotional text, and keywords are in the `store` object of each content JSON.
+Activate the store listing links only once the corresponding listing is public. Full store descriptions, subtitles, promotional text, and keywords are in the `store` object of each content JSON. `appStore.description` matches the description submitted to the App Store, and `googlePlay.fullDescription` is the Google Play listing text. Both describe the core game in general terms. For the website, use the expanded `websiteDescription` field, which also covers all six new features.
 
 ### Türkçe özet
 
 Kayıp Eşya Bürosu: Kıyıbükü, Türkçe ve İngilizce oynanan ücretsiz bir kayıp eşya bulmacasıdır. Oyuncu, Rasim Bey'in kırk yıllık tezgâhını devralır; ziyaretçileri dinler, raftaki eşyaları ve etiketleri inceler, gerekirse **Soru sor** der, doğru eşyayı **Teslim Et** ile verir veya **Burada yok** düğmesini kullanır. 12 bölüm ve 36 vardiya vardır. Günlük Vardiya 2. bölümden, Sonsuz Mesai 4. bölümden sonra açılır. Oyun tamamen ücretsiz, reklamsız ve çevrimdışıdır; uygulama içi satın alma ve takip içermez.
 
+3.0.0 sürümünde Sonsuz Mesai'nin her dalgasından sonra 3 karttan biri seçilir; farklı kartların etkileri koşu boyunca birikir ve uygun iki kart eşleştiğinde bir birleşim açılır (6 birleşim; ör. **Keskin Göz + İkili Yüzleşme → Başdedektif**). Oyun sırasında kişisel rekor gösterilir, vardiya sonunda gerçek sonuçlara dayanan kısa bir not çıkar. Eşyasını teslim ettiğin mahalleliler ertesi gün teşekkür mektubu bırakır. Albümde 41 eşya, 5 temalı set (Vapur İskelesi, Çay Köşesi, Sahil Yürüyüşü, Eski Çarşı, Okul Bahçesi), birleşimler ve mektuplar bulunur; ayrıca 24 rozet ve 20 temel ofis dekoru vardır. Raflar iPhone ve Android ekranlarına uyum sağlar.
+
+1 Ocak 2027 itibarıyla iOS sürümü **3.0.0 (3003)** App Store'da inceleme bekliyor; Android sürümü **3.0.0 (3001)** Google Play Kapalı test - Alpha'da incelemede. Oyun henüz iki mağazada da herkese açık yayımlanmadı.
+
 ---
 
 ## 9. Asset manifest
 
-Every file under `assets/` is listed here. Screenshots retain their original 1080×1920 resolution and are compressed as WebP. The gameplay screenshots (`03-gameplay`) were captured from commit `1800ab3f`; the other eight screenshots come from `a6e06f24`. `05-album-shop` keeps its original filename but actually shows the **office decoration shop**, not the album. Coin balances and progress in the screenshots are sample play states.
+Every file under `assets/` is listed here. The four new PNG screenshots (numbered 06 and 07) show the final 3.0.0 game (commit `92e99303`). `tr/06-gameplay-v3.png` was resized to half its original pixel dimensions for the web; all four are compressed PNGs. Prefer these for the features they show. Each new screenshot exists in only one language: use only the matching language's screenshots on each localized page, and preserve each image's aspect ratio.
+
+The earlier ten screenshots retain their original 1080×1920 resolution and are compressed as WebP. The earlier gameplay screenshots (`03-gameplay`) were captured from commit `1800ab3f`; the other eight earlier screenshots come from `a6e06f24`. `05-album-shop` keeps its original filename but actually shows the **office decoration shop**, not the album. Coin balances and progress in the screenshots are sample play states.
 
 Character portraits and item sprites were composited from the game's current layered artwork. Backgrounds combine the scene and its counter, except for the two separate day layers. The chapter backgrounds suggested in the JSON are editorial pairings for the website.
 
@@ -687,6 +742,10 @@ Character portraits and item sprites were composited from the game's current lay
 | `assets/screenshots/en/03-gameplay.webp` | 1080×1920 | EN: Chapter 1 gameplay: a visitor describes a lost ID card above a shelf of items, with Ask, Give, and Not Here buttons. | Hero, Gameplay Walkthrough |
 | `assets/screenshots/en/04-summary-badge.webp` | 1080×1920 | EN: End-of-shift summary for a three-star perfect shift, with the office seal. | Feature Cards, Gameplay Walkthrough |
 | `assets/screenshots/en/05-album-shop.webp` | 1080×1920 | EN: Office decoration shop with an office preview, owned potted plant, old radio, and cat bed. Despite the filename, this is Office Decor. | Feature Cards, Collection section |
+| `assets/screenshots/tr/06-gameplay-v3.png` | 603×1311 | TR: Current Chapter 1 gameplay on iPhone 16 Pro (402×874 pt). Deniz describes a lost blue teddy bear; the temporary note has disappeared, and six stable shelf cubbies fill the area above the bottom safe area. | Hero and Gameplay Walkthrough (TR); preferred over tr/03-gameplay.webp |
+| `assets/screenshots/tr/07-endless-draft-synergies.png` | 402×874 | TR: Endless Shift three-card draft on iPhone 16 Pro. VIP Hatırı, İkili Yüzleşme, and Çay Molası are offered; the last two show labels for the Başdedektif and Sakin Göz synergies. | Modes and new-features section (TR) |
+| `assets/screenshots/en/06-home-mail.png` | 402×874 | EN: Home screen on iPhone 16 Pro with the Lost & Found Desk office, the Mail badge for thank-you letters, and the TR/EN language switch. | Hero and new-features section (EN) |
+| `assets/screenshots/en/07-album-sets.png` | 360×640 | EN: Album → Sets on a compact 360×640 Android screen. Ferry Pier is 1/5, with silhouettes, an availability hint, and a fixed reward; Tea Corner below is 5/5. | Collection and new-features section (EN) |
 | `assets/characters/nermin.webp` | 768×768 | Auntie Nermin smiling, with dark hair in a bun and a burgundy cardigan. | Hero, Character Carousel |
 | `assets/characters/ahmet.webp` | 768×768 | Ahmet smiling in a brown flat cap and green jacket, holding a sesame simit. | Hero, Character Carousel |
 | `assets/characters/kemal.webp` | 768×768 | Mr. Kemal, gray-haired with round glasses and a mustache, wearing a navy blazer. | Character Carousel |

@@ -35,8 +35,12 @@
     "primaryCta": "Yakında App Store ve Google Play'de",
     "secondaryCta": "Nasıl oynanır?",
     "note": "Ücretsiz · Reklamsız · Çevrimdışı · Türkçe ve İngilizce",
-    "image": "assets/screenshots/tr/03-gameplay.webp",
+    "image": "assets/screenshots/tr/06-gameplay-v3.png",
     "background": "assets/backgrounds/office-day.webp"
+  },
+  "branding": {
+    "icon": "assets/branding/icon-512.png",
+    "alt": "Pirinç resepsiyon zili, büyüteç ve anahtarlı bagaj etiketi gösteren uygulama simgesi"
   },
   "stats": [
     {
@@ -775,14 +779,17 @@
     },
     "endless": {
       "title": "Sonsuz Mesai",
-      "description": "Her dalgadan sonra bir kart seç, dayanabildiğin kadar sürdür.",
+      "description": "Her dalgadan sonra üç karttan birini seç, kartları birleştir ve dayanabildiğin kadar sürdür.",
       "unlock": "4. bölüm tamamlanınca açılır",
       "rules": [
         "Her dalga biraz daha zorlaşır.",
         "Kartlar hem avantaj hem bedel getirir.",
         "Rekorun en uzak dalgadır.",
-        "Her dalgada 5 ziyaretçi gelir. Dalga sonunda 6 kartlık desteden sunulan 2 karttan birini seçersin; bir önceki kart hemen yeniden sunulmaz.",
-        "İlk dalgada rafta 7, ikincide 8, üçüncüden itibaren 9 eşya bulunur (Çay Molası bir eşya ekleyebilir). Zorluk dalgalar ilerledikçe artar."
+        "Her dalgada 5 ziyaretçi gelir. Dalga sonunda 6 kartlık desteden sunulan 3 farklı karttan birini seçersin. O koşuda henüz seçmediğin kartlara öncelik verilir; bir önceki kart hemen yeniden sunulmaz.",
+        "İlk dalgada rafta 7, ikincide 8, üçüncüden itibaren 9 eşya bulunur (Çay Molası bir eşya ekleyebilir). Zorluk dalgalar ilerledikçe artar.",
+        "Seçtiğin kartlar ve etkileri koşunun geri kalanında birikir. Yeniden seçsen de her farklı kartın etkisi bir kez uygulanır. Yeni koşu kartsız başlar.",
+        "Birbirini tamamlayan iki kart sende olduğunda bir birleşim açılır; keşfedilecek altı birleşim vardır.",
+        "Oyun, ulaştığın en uzak dalganın yanı sıra en çok teslim yaptığın koşuyu da hatırlar ve bu kişisel rekora ne kadar yaklaştığını internet olmadan oyun sırasında gösterir."
       ],
       "cards": [
         {
@@ -842,6 +849,62 @@
         {
           "deliveries": 100,
           "coins": 150
+        }
+      ],
+      "synergies": [
+        {
+          "id": "master_detective",
+          "name": "Başdedektif",
+          "cards": [
+            "sharp_eye",
+            "twin_confrontation"
+          ],
+          "description": "Düzenbaz yakalama ve doğru İkili İddia kararı +10 jeton daha."
+        },
+        {
+          "id": "pier_welcome",
+          "name": "İskele Karşılaması",
+          "cards": [
+            "ferry_express",
+            "vip_favor"
+          ],
+          "description": "Aceleci yolcu ödülü ve vapur temizleme bonusu +10 jeton."
+        },
+        {
+          "id": "tea_at_counter",
+          "name": "Çaylı Tezgâh",
+          "cards": [
+            "tea_break",
+            "quick_counter"
+          ],
+          "description": "Bir bardak çay yorgunluğu alır: Hızlı Tezgâh'ın sabır yenilenmeme bedeli kalkar."
+        },
+        {
+          "id": "calm_eye",
+          "name": "Sakin Göz",
+          "cards": [
+            "sharp_eye",
+            "tea_break"
+          ],
+          "description": "Her dalgaya +1 sabırla başlarsın (en çok 5)."
+        },
+        {
+          "id": "swift_pier",
+          "name": "Çevik İskele",
+          "cards": [
+            "ferry_express",
+            "quick_counter"
+          ],
+          "description": "Hızlı El bonusu +3 jeton daha."
+        },
+        {
+          "id": "gracious_claim",
+          "name": "Hatırlı Karar",
+          "cards": [
+            "twin_confrontation",
+            "vip_favor"
+          ],
+          "description": "Doğru İkili İddia kararı ve aceleci yolcu ödülü +8 jeton."
         }
       ]
     }
@@ -1431,7 +1494,7 @@
     },
     "album": {
       "title": "41 kartlık albüm",
-      "description": "Her eşya türü albümde bir karttır. Henüz bulmadığın kartlar kilitli görünür; bulunan kartlarda eşyanın hikâyesini okuyabilirsin. Nermin, Ahmet ve Kemal'in 15 hikâyesi ayrıca hikâye arklarında toplanır.",
+      "description": "Her eşya türü albümde bir karttır. Henüz bulmadığın kartlar kilitli görünür; bulunan kartlarda eşyanın hikâyesini okuyabilirsin. Nermin, Ahmet ve Kemal'in 15 hikâyesi ayrıca hikâye arklarında toplanır. Albüm → Setler / Birleşimler / Mektuplar bölümlerinde beş temalı eşya seti, keşfedilen Sonsuz Mesai birleşimleri ve teşekkür mektupları bulunur.",
       "total": 41,
       "items": [
         {
@@ -1639,6 +1702,158 @@
           "name": "cep telefonu",
           "image": null
         }
+      ],
+      "tabs": {
+        "sets": "Setler",
+        "synergies": "Birleşimler",
+        "letters": "Mektuplar"
+      },
+      "sets": [
+        {
+          "id": "ferry_pier",
+          "name": "Vapur İskelesi",
+          "items": [
+            {
+              "id": "semsiye",
+              "name": "şemsiye"
+            },
+            {
+              "id": "sapka",
+              "name": "şapka"
+            },
+            {
+              "id": "canta",
+              "name": "el çantası"
+            },
+            {
+              "id": "fener",
+              "name": "el feneri"
+            },
+            {
+              "id": "bisiklettok",
+              "name": "bisiklet kilidi"
+            }
+          ],
+          "coins": 25,
+          "availability": "Eksik eşyalar 1. bölümden itibaren her bölümde, Günlük Vardiya ve Sonsuz Mesai'de çıkabilir.",
+          "story": "İskelede vapur düdüğü çalarken unutulan şemsiyeler, şapkalar ve çantalar yine sahiplerine kavuştu. Bekçi, feneri yakıp kilidi kontrol etti: bugün iskelede kimse eksik değil."
+        },
+        {
+          "id": "tea_corner",
+          "name": "Çay Köşesi",
+          "items": [
+            {
+              "id": "cayseti",
+              "name": "çay seti"
+            },
+            {
+              "id": "caybardagi",
+              "name": "çay bardağı"
+            },
+            {
+              "id": "termos",
+              "name": "termos"
+            },
+            {
+              "id": "biskuvikutusu",
+              "name": "bisküvi kutusu"
+            },
+            {
+              "id": "simit",
+              "name": "simit"
+            }
+          ],
+          "coins": 25,
+          "availability": "Eksik eşyalar 1. bölümden itibaren her bölümde, Günlük Vardiya ve Sonsuz Mesai'de çıkabilir.",
+          "story": "Çay ocağının köşesinde ince belli bardaklar yeniden dizildi, bisküvi kutusu açıldı. Simitçi, 'Büro olmasa bu sofra kurulmazdı,' deyip bir bardak daha koydu."
+        },
+        {
+          "id": "coastal_walk",
+          "name": "Sahil Yürüyüşü",
+          "items": [
+            {
+              "id": "gozluk_gunes",
+              "name": "güneş gözlüğü"
+            },
+            {
+              "id": "yelpaze",
+              "name": "yelpaze"
+            },
+            {
+              "id": "sal",
+              "name": "şal"
+            },
+            {
+              "id": "foto",
+              "name": "fotoğraf makinesi"
+            },
+            {
+              "id": "mendil",
+              "name": "mendil"
+            }
+          ],
+          "coins": 30,
+          "availability": "Eksik eşyalar 1. bölümden itibaren her bölümde, Günlük Vardiya ve Sonsuz Mesai'de çıkabilir.",
+          "story": "Sahil yolunda güneş gözlüğü, yelpaze ve şal yeniden yan yana. Fotoğraf makinesindeki son karede gün batımı ve gülümseyen bir kalabalık var."
+        },
+        {
+          "id": "old_bazaar",
+          "name": "Eski Çarşı",
+          "items": [
+            {
+              "id": "tespih",
+              "name": "tespih"
+            },
+            {
+              "id": "nazarlik",
+              "name": "nazarlık"
+            },
+            {
+              "id": "cuzdan",
+              "name": "cüzdan"
+            },
+            {
+              "id": "anahtar",
+              "name": "anahtar"
+            },
+            {
+              "id": "anahtarlik",
+              "name": "anahtarlık"
+            }
+          ],
+          "coins": 30,
+          "availability": "Eksik eşyalar 1. bölümden itibaren her bölümde, Günlük Vardiya ve Sonsuz Mesai'de çıkabilir.",
+          "story": "Çarşının taş sokaklarında tespihler çekiliyor, nazarlıklar kapı üstünde. Kaybolan anahtarlar yuvalarına döndü; esnaf kepenkleri gönül rahatlığıyla indiriyor."
+        },
+        {
+          "id": "school_yard",
+          "name": "Okul Bahçesi",
+          "items": [
+            {
+              "id": "ayi",
+              "name": "oyuncak ayı"
+            },
+            {
+              "id": "oyuncak",
+              "name": "oyuncak araba"
+            },
+            {
+              "id": "kalemlik",
+              "name": "kalemlik"
+            },
+            {
+              "id": "top",
+              "name": "top"
+            },
+            {
+              "id": "ayakkabi",
+              "name": "çocuk ayakkabısı"
+            }
+          ],
+          "coins": 30,
+          "availability": "Eksik eşyalar 1. bölümden itibaren her bölümde, Günlük Vardiya ve Sonsuz Mesai'de çıkabilir.",
+          "story": "Okul bahçesinde oyuncak ayı sahibinin kollarında, top yine oyunda. Kalemlikler çantalarda; küçük ayakkabılar zil çalınca koşa koşa eve gidiyor."
+        }
       ]
     },
     "decorations": {
@@ -1831,6 +2046,54 @@
       "body": "Pirinç zil, çevrilen defter sayfaları, ağır bir mühür, tahta raflar ve seramik jetonlar… Sahil feribotu, gece limanı ve penceredeki yağmur ortam sesleri eşlik eder. Müzik gündüz, gece ve yağmurlu havaya göre değişir; seri büyüdükçe yeni katmanlar eklenir."
     }
   },
+  "newFeatures": {
+    "title": "Tezgâhın ardında keşfedecek daha çok şey var",
+    "version": "3.0.0",
+    "intro": "3.0.0 sürümündeki altı ekleme, Sonsuz Mesai'ye farklı kart birleşimleri, albümüne de yeni hatıralar getiriyor.",
+    "items": [
+      {
+        "id": "three-card-draft",
+        "title": "Üç karttan birini seç",
+        "body": "Sonsuz Mesai'de her dalgadan sonra sunulan üç farklı karttan birini seç. Topladığın farklı kartların etkileri o koşu boyunca birikir.",
+        "image": "assets/screenshots/tr/07-endless-draft-synergies.png"
+      },
+      {
+        "id": "synergies",
+        "title": "Altı kart birleşimi",
+        "body": "Bir çiftin iki kartı da sende olduğunda özel bir birleşim açılır. Keskin Göz ve İkili Yüzleşme birlikte Başdedektif olur. Kart seçerken açılacak birleşimleri görürsün; her açılış damga ve zil sesiyle kutlanır. Keşfettiğin birleşimler Albüm → Birleşimler bölümüne kaydedilir.",
+        "image": "assets/screenshots/tr/07-endless-draft-synergies.png"
+      },
+      {
+        "id": "personal-best",
+        "title": "Kendi rekorunu geç",
+        "body": "Sonsuz Mesai sırasında küçük bir gösterge, kişisel teslim rekorunu geçmene kaç teslim kaldığını gösterir. Rekorunu geçince yeni rekorun kutlanır. Rekor cihazında saklanır ve internet olmadan çalışır.",
+        "image": null
+      },
+      {
+        "id": "summary",
+        "title": "Vardiya sonunda dürüst bir not",
+        "body": "Vardiya özeti gerçek sonuçlarını kullanır: kaç müşteriye yardım ettiğini, iki yıldızdan sonra üç yıldız için ne gerektiğini veya Sonsuz Mesai koşunun önceki rekorunla nasıl karşılaştırıldığını yazar.",
+        "image": null
+      },
+      {
+        "id": "letters",
+        "title": "Komşulardan teşekkür mektupları",
+        "body": "Eşyasını teslim ettiğin mahalleliler ertesi gün bir teşekkür mektubu bırakır ve ana ekranda Mektup rozeti belirir. Mektuplar cihazının takvimini kullanır. Bildirim veya sayaç yoktur, oyunda hiçbir şey bekletilmez; tüm mektuplar Albüm → Mektuplar bölümünde saklanır.",
+        "image": null
+      },
+      {
+        "id": "sets",
+        "title": "Beş temalı albüm seti",
+        "body": "Vapur İskelesi, Çay Köşesi, Sahil Yürüyüşü, Eski Çarşı ve Okul Bahçesi setlerinin her biri için beş eşya topla. Albüm, eksik eşyaların nerelerde çıkabileceğini ve baştan belli olan sabit jeton ile hikâye ödülünü gösterir.",
+        "image": null
+      }
+    ],
+    "responsiveLayout": {
+      "title": "Farklı telefon ekranlarına uyumlu",
+      "body": "Dikey ekran düzeni, iPhone ve Android'de kare raf gözlerini kullanılabilir ekran alanına ve güvenli alanlara göre ayarlar. Notlar sahnenin üzerinde yüzer; bir not çıkıp kaybolurken tezgâh, düğmeler ve raflar yerinde kalır.",
+      "image": "assets/screenshots/tr/06-gameplay-v3.png"
+    }
+  },
   "screenshots": [
     {
       "image": "assets/screenshots/tr/01-title.webp",
@@ -1851,6 +2114,14 @@
     {
       "image": "assets/screenshots/tr/05-album-shop.webp",
       "alt": "Jetonlarla satın alınan ofis dekoru mağazası"
+    },
+    {
+      "image": "assets/screenshots/tr/06-gameplay-v3.png",
+      "alt": "3.0.0 oynanışı: Deniz mavi oyuncak ayısını arıyor; altı raf gözünün tümü ekrana sığıyor"
+    },
+    {
+      "image": "assets/screenshots/tr/07-endless-draft-synergies.png",
+      "alt": "Sonsuz Mesai içinde üç kart arasından seçim; kartlarda Başdedektif ve Sakin Göz birleşimleri görünüyor"
     }
   ],
   "privacy": {
@@ -1884,6 +2155,14 @@
         "answer": "Günlük Vardiya 2. bölümü, Sonsuz Mesai 4. bölümü tamamlayınca açılır."
       },
       {
+        "question": "Sonsuz Mesai kartları birlikte nasıl çalışır?",
+        "answer": "Her dalgadan sonra üç karttan birini seç. Farklı kartlar o koşu boyunca birikir ve altı özel çift isimli birleşimler açar. Keşfettiğin birleşimler Albüm → Birleşimler bölümünde saklanır."
+      },
+      {
+        "question": "Teşekkür mektuplarının süresi dolar mı?",
+        "answer": "Hayır. Eşyasını teslim ettiğin mahalleliler, cihazının takvimine göre daha sonraki bir gün mektup bırakır. Oyun bildirim göndermez ve beklerken hiçbir şey kilitlenmez. Mektuplar Albüm → Mektuplar bölümünde saklanır."
+      },
+      {
         "question": "Günlük Vardiya ne zaman yenilenir?",
         "answer": "Her gün 00:00 UTC'de, yani Türkiye saatiyle 03:00'te yenilenir. Aynı gün herkes aynı vardiyayı oynar."
       },
@@ -1912,7 +2191,18 @@
   "download": {
     "title": "Çay demlendi, tezgâh seni bekliyor",
     "body": "Kıyıbükü'ne hoş geldin. iOS ve Android için ücretsiz.",
-    "image": "assets/branding/feature-graphic-tr.png"
+    "image": "assets/branding/feature-graphic-tr.png",
+    "icon": "assets/branding/icon-512.png",
+    "appStore": {
+      "label": "App Store: yakında",
+      "url": "https://apps.apple.com/app/id6853811289",
+      "publiclyAvailable": false
+    },
+    "googlePlay": {
+      "label": "Google Play: yakında",
+      "url": "https://play.google.com/store/apps/details?id=com.kayipesya.burosu",
+      "publiclyAvailable": false
+    }
   },
   "footer": {
     "support": "https://brkkaraca.github.io/kayip-esya-burosu-site/support/",
@@ -1930,7 +2220,7 @@
     ],
     "price": "Ücretsiz",
     "genre": "Bulmaca",
-    "releaseStatus": "Hazırlık aşamasında; 30 Aralık 2026 itibarıyla mağazalarda yayımlanmadı.",
+    "releaseStatus": "İncelemeye gönderildi; 1 Ocak 2027 itibarıyla mağazalarda herkese açık olarak yayımlanmadı.",
     "appStore": {
       "appId": "6853811289",
       "name": "Kayıp Eşya Bürosu: Kıyıbükü",
@@ -1950,14 +2240,26 @@
         "çevrimdışı",
         "türkçe"
       ],
-      "description": "Kasabanın en işlek kayıp eşya bürosunda tezgâhın başı sensin.\n\nKapıdan biri girer ve kaybettiğini anlatır: bir şemsiye, bir tespih, bir nazarlık, bir termos… Sen de rafa bakarsın. Renk, etiket, küçük bir ayrıntı: hangisi gerçekten onun? İki eşya birbirine çok benziyorsa ziyaretçiye soru sor. Doğru eşyayı verirsen biri evine mutlu döner; ziyaretçi sahte sahipse onu geri çevirmek de sana düşer.\n\nTAM TÜRKÇE VE İNGİLİZCE DİL DESTEĞİ\nOyunun tamamı Türkçe ve İngilizcedir. Dili Büro Ayarları'ndan istediğin an değiştirebilirsin.\n\nNASIL OYNANIR?\n• Ziyaretçinin tarifini dinle\n• Raftaki eşyaları ve etiketlerini incele\n• Emin olamazsan soru sor\n• Doğru eşyayı teslim et, sahte sahipleri geri çevir\n• Kazandığın jetonlarla büronu süsle\n\nHİKÂYE\n12 Bölüm × 3 Vardiya = 36 Hikâye Vardiyası. Vapur iskelesinden pazar yerine, okul bahçesinden gece mesaisine ve kasaba festivaline kadar her bölüm yeni bir kural getirir. Nermin, Ahmet, Kemal ve kasabanın diğer tanıdık yüzleriyle tanış.\n• Art arda doğru teslimlerle serini büyüt, bahşiş kazan\n• Vapur gelince yoğun saati karşıla, aceleci yolcuları yetiştir\n• Aynı eşyayı isteyen iki kişi arasında gerçek sahibini bul\n\nHİKÂYEDEN SONRA DA\n• Günlük Vardiya (UTC 00:00 sıfırlama): her gün yeni bir vardiya, madalyalar ve günlük seriler\n• Sonsuz Mesai (değiştiricilerle): turlar arasında üstünlüğü ve bedeli olan kartlar seç, kendi rekorunu geç\n• 24 başarım/rozet & 41 albüm kartı: kasabanın eşyalarını albümde topla, büronu kendine göre düzenle\n\nLİDERLİK TABLOLARI\nİstersen iOS'ta Apple Game Center, Android'de Google Play Games Services ile başarımlarını paylaş ve 3 liderlik tablosunda yarış: Günlük Vardiya, Sonsuz Mesai ve En Uzun Seri.\n\nÜCRETSİZ VE ÇEVRİMDIŞI\n%100 ücretsiz, reklamsız, uygulama içi satın alma (IAP) yok, veri toplama yok, çevrimdışı oynanabilir. Oyun için hesap açman gerekmez; ilerlemen cihazında saklanır. İsteğe bağlı Game Center veya Play Games Services kullanılırsa başarım ve liderlik tablosu verilerini yalnız Apple ya da Google işler.\n\nBüronun ışıkları yanıyor, çay demlendi. Tezgâh seni bekliyor."
+      "description": "Kasabanın en işlek kayıp eşya bürosunda tezgâhın başı sensin.\n\nKapıdan biri girer ve kaybettiğini anlatır: bir şemsiye, bir tespih, bir nazarlık, bir termos… Sen de rafa bakarsın. Renk, etiket, küçük bir ayrıntı: hangisi gerçekten onun? İki eşya birbirine çok benziyorsa ziyaretçiye soru sor. Doğru eşyayı verirsen biri evine mutlu döner; ziyaretçi sahte sahipse onu geri çevirmek de sana düşer.\n\nTAM TÜRKÇE VE İNGİLİZCE DİL DESTEĞİ\nOyunun tamamı Türkçe ve İngilizcedir. Dili Büro Ayarları'ndan istediğin an değiştirebilirsin.\n\nNASIL OYNANIR?\n• Ziyaretçinin tarifini dinle\n• Raftaki eşyaları ve etiketlerini incele\n• Emin olamazsan soru sor\n• Doğru eşyayı teslim et, sahte sahipleri geri çevir\n• Kazandığın jetonlarla büronu süsle\n\nHİKÂYE\n12 Bölüm × 3 Vardiya = 36 Hikâye Vardiyası. Vapur iskelesinden pazar yerine, okul bahçesinden gece mesaisine ve kasaba festivaline kadar her bölüm yeni bir kural getirir. Nermin, Ahmet, Kemal ve kasabanın diğer tanıdık yüzleriyle tanış.\n• Art arda doğru teslimlerle serini büyüt, bahşiş kazan\n• Vapur gelince yoğun saati karşıla, aceleci yolcuları yetiştir\n• Aynı eşyayı isteyen iki kişi arasında gerçek sahibini bul\n\nHİKÂYEDEN SONRA DA\n• Günlük Vardiya (UTC 00:00 sıfırlama): her gün yeni bir vardiya, madalyalar ve günlük seriler\n• Sonsuz Mesai (değiştiricilerle): turlar arasında üstünlüğü ve bedeli olan kartlar seç, kendi rekorunu geç\n• 24 başarım/rozet & 41 albüm kartı: kasabanın eşyalarını albümde topla, büronu kendine göre düzenle\n\nLİDERLİK TABLOLARI\nİstersen iOS'ta Apple Game Center, Android'de Google Play Games Services ile başarımlarını paylaş ve 3 liderlik tablosunda yarış: Günlük Vardiya, Sonsuz Mesai ve En Uzun Seri.\n\nÜCRETSİZ VE ÇEVRİMDIŞI\n%100 ücretsiz, reklamsız, uygulama içi satın alma (IAP) yok, veri toplama yok, çevrimdışı oynanabilir. Oyun için hesap açman gerekmez; ilerlemen cihazında saklanır. İsteğe bağlı Game Center veya Play Games Services kullanılırsa başarım ve liderlik tablosu verilerini yalnız Apple ya da Google işler.\n\nBüronun ışıkları yanıyor, çay demlendi. Tezgâh seni bekliyor.",
+      "version": "3.0.0",
+      "build": "3003",
+      "releaseType": "MANUAL",
+      "status": "App Store'da inceleme bekliyor. 3.0.0 sürümü (derleme 3003), Apple onayından sonra manuel olarak yayımlanacak.",
+      "publiclyAvailable": false,
+      "websiteDescription": "Kasabanın en işlek kayıp eşya bürosunda tezgâhın başı sensin.\n\nKapıdan biri girer ve kaybettiğini anlatır: bir şemsiye, bir tespih, bir nazarlık, bir termos… Sen de rafa bakarsın. Renk, etiket, küçük bir ayrıntı: hangisi gerçekten onun? İki eşya birbirine çok benziyorsa ziyaretçiye soru sor. Doğru eşyayı verirsen biri evine mutlu döner; ziyaretçi sahte sahipse onu geri çevirmek de sana düşer.\n\nTAM TÜRKÇE VE İNGİLİZCE DİL DESTEĞİ\nOyunun tamamı Türkçe ve İngilizcedir. Dili Büro Ayarları'ndan istediğin an değiştirebilirsin.\n\nNASIL OYNANIR?\n• Ziyaretçinin tarifini dinle\n• Raftaki eşyaları ve etiketlerini incele\n• Emin olamazsan soru sor\n• Doğru eşyayı teslim et, sahte sahipleri geri çevir\n• Kazandığın jetonlarla büronu süsle\n\nHİKÂYE\n12 Bölüm × 3 Vardiya = 36 Hikâye Vardiyası. Vapur iskelesinden pazar yerine, okul bahçesinden gece mesaisine ve kasaba festivaline kadar her bölüm yeni bir kural getirir. Nermin, Ahmet, Kemal ve kasabanın diğer tanıdık yüzleriyle tanış.\n• Art arda doğru teslimlerle serini büyüt, bahşiş kazan\n• Vapur gelince yoğun saati karşıla, aceleci yolcuları yetiştir\n• Aynı eşyayı isteyen iki kişi arasında gerçek sahibini bul\n\nHİKÂYEDEN SONRA DA\n• Günlük Vardiya (UTC 00:00 sıfırlama): her gün yeni bir vardiya, madalyalar ve günlük seriler\n• Sonsuz Mesai (değiştiricilerle): turlar arasında üstünlüğü ve bedeli olan kartlar seç, kendi rekorunu geç\n• 24 başarım/rozet & 41 albüm kartı: kasabanın eşyalarını albümde topla, büronu kendine göre düzenle\n\n3.0.0 SÜRÜMÜNDEKİ YENİLİKLER\n• Üç karttan birini seç: Sonsuz Mesai'de her dalgadan sonra sunulan üç farklı karttan birini seç. Topladığın farklı kartların etkileri o koşu boyunca birikir.\n• Altı kart birleşimi: Bir çiftin iki kartı da sende olduğunda özel bir birleşim açılır. Keskin Göz ve İkili Yüzleşme birlikte Başdedektif olur. Kart seçerken açılacak birleşimleri görürsün; her açılış damga ve zil sesiyle kutlanır. Keşfettiğin birleşimler Albüm → Birleşimler bölümüne kaydedilir.\n• Kendi rekorunu geç: Sonsuz Mesai sırasında küçük bir gösterge, kişisel teslim rekorunu geçmene kaç teslim kaldığını gösterir. Rekorunu geçince yeni rekorun kutlanır. Rekor cihazında saklanır ve internet olmadan çalışır.\n• Vardiya sonunda dürüst bir not: Vardiya özeti gerçek sonuçlarını kullanır: kaç müşteriye yardım ettiğini, iki yıldızdan sonra üç yıldız için ne gerektiğini veya Sonsuz Mesai koşunun önceki rekorunla nasıl karşılaştırıldığını yazar.\n• Komşulardan teşekkür mektupları: Eşyasını teslim ettiğin mahalleliler ertesi gün bir teşekkür mektubu bırakır ve ana ekranda Mektup rozeti belirir. Mektuplar cihazının takvimini kullanır. Bildirim veya sayaç yoktur, oyunda hiçbir şey bekletilmez; tüm mektuplar Albüm → Mektuplar bölümünde saklanır.\n• Beş temalı albüm seti: Vapur İskelesi, Çay Köşesi, Sahil Yürüyüşü, Eski Çarşı ve Okul Bahçesi setlerinin her biri için beş eşya topla. Albüm, eksik eşyaların nerelerde çıkabileceğini ve baştan belli olan sabit jeton ile hikâye ödülünü gösterir.\n\nLİDERLİK TABLOLARI\nİstersen iOS'ta Apple Game Center, Android'de Google Play Games Services ile başarımlarını paylaş ve 3 liderlik tablosunda yarış: Günlük Vardiya, Sonsuz Mesai ve En Uzun Seri.\n\nÜCRETSİZ VE ÇEVRİMDIŞI\n%100 ücretsiz, reklamsız, uygulama içi satın alma (IAP) yok, veri toplama yok, çevrimdışı oynanabilir. Oyun için hesap açman gerekmez; ilerlemen cihazında saklanır. İsteğe bağlı Game Center veya Play Games Services kullanılırsa başarım ve liderlik tablosu verilerini yalnız Apple ya da Google işler.\n\nBüronun ışıkları yanıyor, çay demlendi. Tezgâh seni bekliyor."
     },
     "googlePlay": {
       "package": "com.kayipesya.burosu",
       "name": "Kayıp Eşya Bürosu: Kıyıbükü",
       "url": "https://play.google.com/store/apps/details?id=com.kayipesya.burosu",
       "shortDescription": "36 hikâye vardiyası, günlük bulmacalar. Türkçe ve İngilizce, ücretsiz.",
-      "fullDescription": "Kasabanın en işlek kayıp eşya bürosunda tezgâhın başı sensin.\n\nKapıdan biri girer ve kaybettiğini anlatır: bir şemsiye, bir tespih, bir nazarlık, bir termos… Sen de rafa bakarsın. Renk, etiket, küçük bir ayrıntı: hangisi gerçekten onun? İki eşya birbirine çok benziyorsa ziyaretçiye soru sor. Doğru eşyayı verirsen biri evine mutlu döner; ziyaretçi sahte sahipse onu geri çevirmek de sana düşer.\n\nTAM TÜRKÇE VE İNGİLİZCE DİL DESTEĞİ\nOyunun tamamı Türkçe ve İngilizcedir. Dili Büro Ayarları'ndan istediğin an değiştirebilirsin.\n\nNASIL OYNANIR?\n• Ziyaretçinin tarifini dinle\n• Raftaki eşyaları ve etiketlerini incele\n• Emin olamazsan soru sor\n• Doğru eşyayı teslim et, sahte sahipleri geri çevir\n• Kazandığın jetonlarla büronu süsle\n\nHİKÂYE\n12 Bölüm × 3 Vardiya = 36 Hikâye Vardiyası. Vapur iskelesinden pazar yerine, okul bahçesinden gece mesaisine ve kasaba festivaline kadar her bölüm yeni bir kural getirir. Nermin, Ahmet, Kemal ve kasabanın diğer tanıdık yüzleriyle tanış.\n• Art arda doğru teslimlerle serini büyüt, bahşiş kazan\n• Vapur gelince yoğun saati karşıla, aceleci yolcuları yetiştir\n• Aynı eşyayı isteyen iki kişi arasında gerçek sahibini bul\n\nHİKÂYEDEN SONRA DA\n• Günlük Vardiya (UTC 00:00 sıfırlama): her gün yeni bir vardiya, madalyalar ve günlük seriler\n• Sonsuz Mesai (değiştiricilerle): turlar arasında üstünlüğü ve bedeli olan kartlar seç, kendi rekorunu geç\n• 24 başarım/rozet & 41 albüm kartı: kasabanın eşyalarını albümde topla, büronu kendine göre düzenle\n\nLİDERLİK TABLOLARI\nİstersen Google Play Games Services ile başarımlarını paylaş ve 3 liderlik tablosunda yarış: Günlük Vardiya, Sonsuz Mesai ve En Uzun Seri.\n\nÜCRETSİZ VE ÇEVRİMDIŞI\n%100 ücretsiz, reklamsız, uygulama içi satın alma (IAP) yok, veri toplama yok, çevrimdışı oynanabilir. Oyun için hesap açman gerekmez; ilerlemen cihazında saklanır. İsteğe bağlı Google Play Games Services kullanılırsa başarım ve liderlik tablosu verilerini yalnız Google işler.\n\nBüronun ışıkları yanıyor, çay demlendi. Tezgâh seni bekliyor."
+      "fullDescription": "Kasabanın en işlek kayıp eşya bürosunda tezgâhın başı sensin.\n\nKapıdan biri girer ve kaybettiğini anlatır: bir şemsiye, bir tespih, bir nazarlık, bir termos… Sen de rafa bakarsın. Renk, etiket, küçük bir ayrıntı: hangisi gerçekten onun? İki eşya birbirine çok benziyorsa ziyaretçiye soru sor. Doğru eşyayı verirsen biri evine mutlu döner; ziyaretçi sahte sahipse onu geri çevirmek de sana düşer.\n\nTAM TÜRKÇE VE İNGİLİZCE DİL DESTEĞİ\nOyunun tamamı Türkçe ve İngilizcedir. Dili Büro Ayarları'ndan istediğin an değiştirebilirsin.\n\nNASIL OYNANIR?\n• Ziyaretçinin tarifini dinle\n• Raftaki eşyaları ve etiketlerini incele\n• Emin olamazsan soru sor\n• Doğru eşyayı teslim et, sahte sahipleri geri çevir\n• Kazandığın jetonlarla büronu süsle\n\nHİKÂYE\n12 Bölüm × 3 Vardiya = 36 Hikâye Vardiyası. Vapur iskelesinden pazar yerine, okul bahçesinden gece mesaisine ve kasaba festivaline kadar her bölüm yeni bir kural getirir. Nermin, Ahmet, Kemal ve kasabanın diğer tanıdık yüzleriyle tanış.\n• Art arda doğru teslimlerle serini büyüt, bahşiş kazan\n• Vapur gelince yoğun saati karşıla, aceleci yolcuları yetiştir\n• Aynı eşyayı isteyen iki kişi arasında gerçek sahibini bul\n\nHİKÂYEDEN SONRA DA\n• Günlük Vardiya (UTC 00:00 sıfırlama): her gün yeni bir vardiya, madalyalar ve günlük seriler\n• Sonsuz Mesai (değiştiricilerle): turlar arasında üstünlüğü ve bedeli olan kartlar seç, kendi rekorunu geç\n• 24 başarım/rozet & 41 albüm kartı: kasabanın eşyalarını albümde topla, büronu kendine göre düzenle\n\nLİDERLİK TABLOLARI\nİstersen Google Play Games Services ile başarımlarını paylaş ve 3 liderlik tablosunda yarış: Günlük Vardiya, Sonsuz Mesai ve En Uzun Seri.\n\nÜCRETSİZ VE ÇEVRİMDIŞI\n%100 ücretsiz, reklamsız, uygulama içi satın alma (IAP) yok, veri toplama yok, çevrimdışı oynanabilir. Oyun için hesap açman gerekmez; ilerlemen cihazında saklanır. İsteğe bağlı Google Play Games Services kullanılırsa başarım ve liderlik tablosu verilerini yalnız Google işler.\n\nBüronun ışıkları yanıyor, çay demlendi. Tezgâh seni bekliyor.",
+      "version": "3.0.0",
+      "versionCode": 3001,
+      "track": "Closed Testing (Alpha)",
+      "status": "Google Play'de Kapalı test - Alpha incelemede. Üretim sürümü yayımlanana kadar herkese açık değil.",
+      "publiclyAvailable": false,
+      "websiteDescription": "Kasabanın en işlek kayıp eşya bürosunda tezgâhın başı sensin.\n\nKapıdan biri girer ve kaybettiğini anlatır: bir şemsiye, bir tespih, bir nazarlık, bir termos… Sen de rafa bakarsın. Renk, etiket, küçük bir ayrıntı: hangisi gerçekten onun? İki eşya birbirine çok benziyorsa ziyaretçiye soru sor. Doğru eşyayı verirsen biri evine mutlu döner; ziyaretçi sahte sahipse onu geri çevirmek de sana düşer.\n\nTAM TÜRKÇE VE İNGİLİZCE DİL DESTEĞİ\nOyunun tamamı Türkçe ve İngilizcedir. Dili Büro Ayarları'ndan istediğin an değiştirebilirsin.\n\nNASIL OYNANIR?\n• Ziyaretçinin tarifini dinle\n• Raftaki eşyaları ve etiketlerini incele\n• Emin olamazsan soru sor\n• Doğru eşyayı teslim et, sahte sahipleri geri çevir\n• Kazandığın jetonlarla büronu süsle\n\nHİKÂYE\n12 Bölüm × 3 Vardiya = 36 Hikâye Vardiyası. Vapur iskelesinden pazar yerine, okul bahçesinden gece mesaisine ve kasaba festivaline kadar her bölüm yeni bir kural getirir. Nermin, Ahmet, Kemal ve kasabanın diğer tanıdık yüzleriyle tanış.\n• Art arda doğru teslimlerle serini büyüt, bahşiş kazan\n• Vapur gelince yoğun saati karşıla, aceleci yolcuları yetiştir\n• Aynı eşyayı isteyen iki kişi arasında gerçek sahibini bul\n\nHİKÂYEDEN SONRA DA\n• Günlük Vardiya (UTC 00:00 sıfırlama): her gün yeni bir vardiya, madalyalar ve günlük seriler\n• Sonsuz Mesai (değiştiricilerle): turlar arasında üstünlüğü ve bedeli olan kartlar seç, kendi rekorunu geç\n• 24 başarım/rozet & 41 albüm kartı: kasabanın eşyalarını albümde topla, büronu kendine göre düzenle\n\n3.0.0 SÜRÜMÜNDEKİ YENİLİKLER\n• Üç karttan birini seç: Sonsuz Mesai'de her dalgadan sonra sunulan üç farklı karttan birini seç. Topladığın farklı kartların etkileri o koşu boyunca birikir.\n• Altı kart birleşimi: Bir çiftin iki kartı da sende olduğunda özel bir birleşim açılır. Keskin Göz ve İkili Yüzleşme birlikte Başdedektif olur. Kart seçerken açılacak birleşimleri görürsün; her açılış damga ve zil sesiyle kutlanır. Keşfettiğin birleşimler Albüm → Birleşimler bölümüne kaydedilir.\n• Kendi rekorunu geç: Sonsuz Mesai sırasında küçük bir gösterge, kişisel teslim rekorunu geçmene kaç teslim kaldığını gösterir. Rekorunu geçince yeni rekorun kutlanır. Rekor cihazında saklanır ve internet olmadan çalışır.\n• Vardiya sonunda dürüst bir not: Vardiya özeti gerçek sonuçlarını kullanır: kaç müşteriye yardım ettiğini, iki yıldızdan sonra üç yıldız için ne gerektiğini veya Sonsuz Mesai koşunun önceki rekorunla nasıl karşılaştırıldığını yazar.\n• Komşulardan teşekkür mektupları: Eşyasını teslim ettiğin mahalleliler ertesi gün bir teşekkür mektubu bırakır ve ana ekranda Mektup rozeti belirir. Mektuplar cihazının takvimini kullanır. Bildirim veya sayaç yoktur, oyunda hiçbir şey bekletilmez; tüm mektuplar Albüm → Mektuplar bölümünde saklanır.\n• Beş temalı albüm seti: Vapur İskelesi, Çay Köşesi, Sahil Yürüyüşü, Eski Çarşı ve Okul Bahçesi setlerinin her biri için beş eşya topla. Albüm, eksik eşyaların nerelerde çıkabileceğini ve baştan belli olan sabit jeton ile hikâye ödülünü gösterir.\n\nLİDERLİK TABLOLARI\nİstersen Google Play Games Services ile başarımlarını paylaş ve 3 liderlik tablosunda yarış: Günlük Vardiya, Sonsuz Mesai ve En Uzun Seri.\n\nÜCRETSİZ VE ÇEVRİMDIŞI\n%100 ücretsiz, reklamsız, uygulama içi satın alma (IAP) yok, veri toplama yok, çevrimdışı oynanabilir. Oyun için hesap açman gerekmez; ilerlemen cihazında saklanır. İsteğe bağlı Google Play Games Services kullanılırsa başarım ve liderlik tablosu verilerini yalnız Google işler.\n\nBüronun ışıkları yanıyor, çay demlendi. Tezgâh seni bekliyor."
     },
     "leaderboards": [
       {
@@ -1978,6 +2280,16 @@
       "privacy": "https://brkkaraca.github.io/kayip-esya-burosu-site/privacy/",
       "contactEmail": "iletisim@burakkaraca.com.tr",
       "contact": "mailto:iletisim@burakkaraca.com.tr"
+    },
+    "statusAsOf": "2027-01-01",
+    "businessModel": "%100 ücretsiz; reklam, uygulama içi satın alma ve takip yok. Tamamen çevrimdışı oynanır; özel bir sunucusu yoktur.",
+    "icon": "assets/branding/icon-512.png",
+    "gameServices": {
+      "ios": "Apple Game Center",
+      "android": "Google Play Games Services",
+      "achievements": 24,
+      "leaderboards": 3,
+      "optional": true
     }
   }
 }

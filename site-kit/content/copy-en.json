@@ -35,8 +35,12 @@
     "primaryCta": "Coming soon to the App Store and Google Play",
     "secondaryCta": "How does it play?",
     "note": "Free · No ads · Offline · Turkish and English",
-    "image": "assets/screenshots/en/03-gameplay.webp",
+    "image": "assets/screenshots/en/06-home-mail.png",
     "background": "assets/backgrounds/office-day.webp"
+  },
+  "branding": {
+    "icon": "assets/branding/icon-512.png",
+    "alt": "App icon showing a brass reception bell, a magnifying glass, and a luggage tag with a key"
   },
   "stats": [
     {
@@ -775,14 +779,17 @@
     },
     "endless": {
       "title": "Endless Shift",
-      "description": "Pick a card after each wave and last as long as you can.",
+      "description": "Pick one of three cards after each wave, combine them, and last as long as you can.",
       "unlock": "Unlocks after Chapter 4",
       "rules": [
         "Each wave gets a little harder.",
         "Cards bring both a perk and a cost.",
         "Your best is the farthest wave you reach.",
-        "Each wave has 5 visitors. After a wave, choose one of 2 cards offered from a deck of 6; the card you just picked is not offered again immediately.",
-        "The shelf has 7 items in wave 1, 8 in wave 2, and 9 from wave 3 onward (Tea Break can add one). Difficulty rises as the waves continue."
+        "Each wave has 5 visitors. After a wave, choose one of 3 different cards offered from a deck of 6. Cards not yet picked in this run are preferred; the card you just picked is not offered again immediately.",
+        "The shelf has 7 items in wave 1, 8 in wave 2, and 9 from wave 3 onward (Tea Break can add one). Difficulty rises as the waves continue.",
+        "Chosen cards and their effects accumulate for the rest of the run. Each distinct card applies once, even if picked again. A new run starts with no cards.",
+        "Holding both cards of a matching pair unlocks a synergy; there are six synergies to discover.",
+        "Besides the farthest wave reached, the game tracks your personal best number of deliveries and shows live progress toward it, even offline."
       ],
       "cards": [
         {
@@ -842,6 +849,62 @@
         {
           "deliveries": 100,
           "coins": 150
+        }
+      ],
+      "synergies": [
+        {
+          "id": "master_detective",
+          "name": "Master Detective",
+          "cards": [
+            "sharp_eye",
+            "twin_confrontation"
+          ],
+          "description": "Catching a trickster and a fair Double Claim call each pay +10 more coins."
+        },
+        {
+          "id": "pier_welcome",
+          "name": "Pier Welcome",
+          "cards": [
+            "ferry_express",
+            "vip_favor"
+          ],
+          "description": "Rushed passenger reward and ferry clearing bonus +10 coins."
+        },
+        {
+          "id": "tea_at_counter",
+          "name": "Tea at the Counter",
+          "cards": [
+            "tea_break",
+            "quick_counter"
+          ],
+          "description": "A glass of tea revives you: Quick Counter no longer stops patience from refilling."
+        },
+        {
+          "id": "calm_eye",
+          "name": "Calm Eye",
+          "cards": [
+            "sharp_eye",
+            "tea_break"
+          ],
+          "description": "Start every wave with +1 patience (up to 5)."
+        },
+        {
+          "id": "swift_pier",
+          "name": "Swift Pier",
+          "cards": [
+            "ferry_express",
+            "quick_counter"
+          ],
+          "description": "Quick Hand bonus pays +3 more coins."
+        },
+        {
+          "id": "gracious_claim",
+          "name": "Gracious Call",
+          "cards": [
+            "twin_confrontation",
+            "vip_favor"
+          ],
+          "description": "A fair Double Claim call and the rushed passenger reward pay +8 coins."
         }
       ]
     }
@@ -1431,7 +1494,7 @@
     },
     "album": {
       "title": "The 41-card album",
-      "description": "Each item type is one album card. Cards you have not found appear locked; found cards tell the item's story. The 15 stories of Nermin, Ahmet, and Kemal are also collected as story arcs.",
+      "description": "Each item type is one album card. Cards you have not found appear locked; found cards tell the item's story. The 15 stories of Nermin, Ahmet, and Kemal are also collected as story arcs. Album → Sets / Synergies / Letters holds five themed item sets, discovered Endless Shift synergies, and thank-you letters.",
       "total": 41,
       "items": [
         {
@@ -1639,6 +1702,158 @@
           "name": "phone",
           "image": null
         }
+      ],
+      "tabs": {
+        "sets": "Sets",
+        "synergies": "Synergies",
+        "letters": "Letters"
+      },
+      "sets": [
+        {
+          "id": "ferry_pier",
+          "name": "Ferry Pier",
+          "items": [
+            {
+              "id": "semsiye",
+              "name": "umbrella"
+            },
+            {
+              "id": "sapka",
+              "name": "hat"
+            },
+            {
+              "id": "canta",
+              "name": "handbag"
+            },
+            {
+              "id": "fener",
+              "name": "flashlight"
+            },
+            {
+              "id": "bisiklettok",
+              "name": "bike lock"
+            }
+          ],
+          "coins": 25,
+          "availability": "Missing items can appear in every chapter from Chapter 1 on, and in Daily and Endless Shift.",
+          "story": "Umbrellas, hats and bags forgotten as the ferry whistle blew are back with their owners. The watchman lit the lantern and checked the lock: nobody at the pier is missing anything today."
+        },
+        {
+          "id": "tea_corner",
+          "name": "Tea Corner",
+          "items": [
+            {
+              "id": "cayseti",
+              "name": "tea set"
+            },
+            {
+              "id": "caybardagi",
+              "name": "tea glass"
+            },
+            {
+              "id": "termos",
+              "name": "thermos"
+            },
+            {
+              "id": "biskuvikutusu",
+              "name": "biscuit tin"
+            },
+            {
+              "id": "simit",
+              "name": "simit"
+            }
+          ],
+          "coins": 25,
+          "availability": "Missing items can appear in every chapter from Chapter 1 on, and in Daily and Endless Shift.",
+          "story": "Tulip glasses line the tea corner again and the biscuit tin is open. The simit seller poured one more glass: 'Without the office, this table would never be set.'"
+        },
+        {
+          "id": "coastal_walk",
+          "name": "Coastal Walk",
+          "items": [
+            {
+              "id": "gozluk_gunes",
+              "name": "sunglasses"
+            },
+            {
+              "id": "yelpaze",
+              "name": "fan"
+            },
+            {
+              "id": "sal",
+              "name": "shawl"
+            },
+            {
+              "id": "foto",
+              "name": "camera"
+            },
+            {
+              "id": "mendil",
+              "name": "handkerchief"
+            }
+          ],
+          "coins": 30,
+          "availability": "Missing items can appear in every chapter from Chapter 1 on, and in Daily and Endless Shift.",
+          "story": "Sunglasses, a fan and a shawl sit side by side again on the shore road. The last frame on the camera shows a sunset and a smiling crowd."
+        },
+        {
+          "id": "old_bazaar",
+          "name": "Old Bazaar",
+          "items": [
+            {
+              "id": "tespih",
+              "name": "prayer beads"
+            },
+            {
+              "id": "nazarlik",
+              "name": "evil-eye charm"
+            },
+            {
+              "id": "cuzdan",
+              "name": "wallet"
+            },
+            {
+              "id": "anahtar",
+              "name": "key"
+            },
+            {
+              "id": "anahtarlik",
+              "name": "keychain"
+            }
+          ],
+          "coins": 30,
+          "availability": "Missing items can appear in every chapter from Chapter 1 on, and in Daily and Endless Shift.",
+          "story": "Prayer beads click along the bazaar's stone lanes and evil-eye charms hang over the doors. Lost keys are back where they belong, and the shopkeepers close up with easy hearts."
+        },
+        {
+          "id": "school_yard",
+          "name": "School Yard",
+          "items": [
+            {
+              "id": "ayi",
+              "name": "teddy bear"
+            },
+            {
+              "id": "oyuncak",
+              "name": "toy car"
+            },
+            {
+              "id": "kalemlik",
+              "name": "pencil case"
+            },
+            {
+              "id": "top",
+              "name": "ball"
+            },
+            {
+              "id": "ayakkabi",
+              "name": "kids' shoes"
+            }
+          ],
+          "coins": 30,
+          "availability": "Missing items can appear in every chapter from Chapter 1 on, and in Daily and Endless Shift.",
+          "story": "In the school yard the teddy bear is back in its owner's arms and the ball is in play again. Pencil cases are in bags, and little shoes race home when the bell rings."
+        }
       ]
     },
     "decorations": {
@@ -1831,6 +2046,54 @@
       "body": "A brass bell, turning ledger pages, a heavy stamp, wooden shelves, and clinking coins, set against coastal ferry, night harbor, and window-rain ambience. The music changes for day, night, and rain, and adds layers as your streak grows."
     }
   },
+  "newFeatures": {
+    "title": "More to find behind the counter",
+    "version": "3.0.0",
+    "intro": "Six additions in version 3.0.0 bring different card combinations to Endless Shift and a few more keepsakes to your album.",
+    "items": [
+      {
+        "id": "three-card-draft",
+        "title": "Choose one of three cards",
+        "body": "After each Endless Shift wave, choose one of three different perk cards. The different cards you collect keep their effects throughout the run.",
+        "image": null
+      },
+      {
+        "id": "synergies",
+        "title": "Six card synergies",
+        "body": "Holding both cards of a matching pair unlocks a named synergy. Sharp Eye and Twin Confrontation make Master Detective. Draft cards show coming synergies, each unlock is celebrated with a stamp and a bell, and discovered synergies are recorded in Album → Synergies.",
+        "image": null
+      },
+      {
+        "id": "personal-best",
+        "title": "Beat your own record",
+        "body": "A small live indicator in Endless Shift shows how many deliveries you need to beat your personal delivery record. Passing it brings a New Best celebration. The record stays on your device and works offline.",
+        "image": null
+      },
+      {
+        "id": "summary",
+        "title": "An honest note at the end",
+        "body": "The shift summary uses your actual results: how many visitors you helped, what is needed to turn two stars into three, or how an Endless Shift run compares with your previous best.",
+        "image": null
+      },
+      {
+        "id": "letters",
+        "title": "Thank-you letters from the neighbors",
+        "body": "Townsfolk whose items you return leave a thank-you letter the next day, and a Mail badge appears on the home screen. Letters follow your device calendar. There are no notifications, timers, or blocked progress; every letter stays in Album → Letters.",
+        "image": "assets/screenshots/en/06-home-mail.png"
+      },
+      {
+        "id": "sets",
+        "title": "Five themed album sets",
+        "body": "Collect five items for each set: Ferry Pier, Tea Corner, Coastal Walk, Old Bazaar, and School Yard. The album shows where missing items can appear and the fixed coin and story reward in advance.",
+        "image": "assets/screenshots/en/07-album-sets.png"
+      }
+    ],
+    "responsiveLayout": {
+      "title": "Made for different phone screens",
+      "body": "The portrait layout adapts its square shelf cubbies to the available screen and safe areas on iPhone and Android. Notes float over the scene, so the counter, buttons, and shelves stay in place when a note appears or disappears.",
+      "image": null
+    }
+  },
   "screenshots": [
     {
       "image": "assets/screenshots/en/01-title.webp",
@@ -1851,6 +2114,14 @@
     {
       "image": "assets/screenshots/en/05-album-shop.webp",
       "alt": "Office decoration shop where items are bought with coins"
+    },
+    {
+      "image": "assets/screenshots/en/06-home-mail.png",
+      "alt": "Lost & Found Desk home screen with the office and a Mail badge for a thank-you letter"
+    },
+    {
+      "image": "assets/screenshots/en/07-album-sets.png",
+      "alt": "Album Sets tab on a small Android screen, showing the Ferry Pier and Tea Corner sets"
     }
   ],
   "privacy": {
@@ -1884,6 +2155,14 @@
         "answer": "Daily Shift unlocks after Chapter 2, and Endless Shift unlocks after Chapter 4."
       },
       {
+        "question": "How do Endless Shift cards work together?",
+        "answer": "After each wave, pick one of three cards. Different cards accumulate for that run, and six specific pairs unlock named synergies. Discovered synergies are kept in Album → Synergies."
+      },
+      {
+        "question": "Do thank-you letters expire?",
+        "answer": "No. Townsfolk whose items you returned leave a letter on a later day, according to your device calendar. There are no notifications, and nothing is locked while you wait. Letters are kept in Album → Letters."
+      },
+      {
         "question": "When does the Daily Shift reset?",
         "answer": "It resets every day at 00:00 UTC (03:00 in Türkiye). Everyone plays the same shift on the same day."
       },
@@ -1912,7 +2191,18 @@
   "download": {
     "title": "The tea is ready, and the counter is waiting",
     "body": "Welcome to Kıyıbükü. Free for iOS and Android.",
-    "image": "assets/branding/feature-graphic-en.png"
+    "image": "assets/branding/feature-graphic-en.png",
+    "icon": "assets/branding/icon-512.png",
+    "appStore": {
+      "label": "App Store: coming soon",
+      "url": "https://apps.apple.com/app/id6853811289",
+      "publiclyAvailable": false
+    },
+    "googlePlay": {
+      "label": "Google Play: coming soon",
+      "url": "https://play.google.com/store/apps/details?id=com.kayipesya.burosu",
+      "publiclyAvailable": false
+    }
   },
   "footer": {
     "support": "https://brkkaraca.github.io/kayip-esya-burosu-site/support/",
@@ -1930,7 +2220,7 @@
     ],
     "price": "Free",
     "genre": "Puzzle",
-    "releaseStatus": "In preparation; not publicly released on the stores as of December 30, 2026.",
+    "releaseStatus": "Submitted for review; not publicly released on the stores as of January 1, 2027.",
     "appStore": {
       "appId": "6853811289",
       "name": "Lost & Found Desk",
@@ -1953,14 +2243,26 @@
         "turkish",
         "logic"
       ],
-      "description": "You run the busiest lost-and-found office in town.\n\nSomeone walks in and describes what they lost: an umbrella, a string of prayer beads, an evil-eye charm, a thermos… You check the shelf. Colour, tag, one small detail: which one is really theirs? If two items look alike, ask the visitor a question. Hand over the right item and someone goes home happy. If the visitor is an impostor, it's up to you to turn them away.\n\nFULL TURKISH & ENGLISH SUPPORT\nThe whole game is available in Turkish and English. Switch languages at any time in Office Settings.\n\nHOW TO PLAY\n• Listen to the visitor's description\n• Inspect the items on the shelf and their tags\n• Ask a question when you're unsure\n• Hand over the right item and turn away impostors\n• Use the coins you earn to decorate your office\n\nSTORY\n12 Chapters × 3 Shifts = 36 Story Shifts. From the ferry pier to the market, from the schoolyard to the night shift and the town festival, every chapter brings a new rule. Meet Nermin, Ahmet, Kemal and the other familiar faces of town.\n• Build a streak with correct handoffs and earn tips\n• Handle the rush when the ferry arrives and help hurried passengers\n• When two people claim the same item, find its rightful owner\n\nBEYOND THE STORY\n• Daily Shift (resets 00:00 UTC): a new shift every day, with medals and daily streaks\n• Endless Shift with modifiers: between rounds, pick cards that each bring an advantage and a drawback, and beat your own record\n• 24 achievements/badges & 41 album cards: collect the town's belongings in your album and decorate the office your way\n\nLEADERBOARDS\nOptionally connect Apple Game Center on iOS or Google Play Games Services on Android to share your achievements and compete on 3 leaderboards: Daily Shift, Endless Shift and Longest Streak.\n\nFREE AND OFFLINE\n100% free, no ads, no IAP, no data collection, playable offline. No developer server and no game account are needed; your progress is saved on your device. Only if you choose to use Game Center or Play Games Services do Apple or Google process your achievement and leaderboard data.\n\nThe office lights are on and the tea is ready. The desk is yours."
+      "description": "You run the busiest lost-and-found office in town.\n\nSomeone walks in and describes what they lost: an umbrella, a string of prayer beads, an evil-eye charm, a thermos… You check the shelf. Colour, tag, one small detail: which one is really theirs? If two items look alike, ask the visitor a question. Hand over the right item and someone goes home happy. If the visitor is an impostor, it's up to you to turn them away.\n\nFULL TURKISH & ENGLISH SUPPORT\nThe whole game is available in Turkish and English. Switch languages at any time in Office Settings.\n\nHOW TO PLAY\n• Listen to the visitor's description\n• Inspect the items on the shelf and their tags\n• Ask a question when you're unsure\n• Hand over the right item and turn away impostors\n• Use the coins you earn to decorate your office\n\nSTORY\n12 Chapters × 3 Shifts = 36 Story Shifts. From the ferry pier to the market, from the schoolyard to the night shift and the town festival, every chapter brings a new rule. Meet Nermin, Ahmet, Kemal and the other familiar faces of town.\n• Build a streak with correct handoffs and earn tips\n• Handle the rush when the ferry arrives and help hurried passengers\n• When two people claim the same item, find its rightful owner\n\nBEYOND THE STORY\n• Daily Shift (resets 00:00 UTC): a new shift every day, with medals and daily streaks\n• Endless Shift with modifiers: between rounds, pick cards that each bring an advantage and a drawback, and beat your own record\n• 24 achievements/badges & 41 album cards: collect the town's belongings in your album and decorate the office your way\n\nLEADERBOARDS\nOptionally connect Apple Game Center on iOS or Google Play Games Services on Android to share your achievements and compete on 3 leaderboards: Daily Shift, Endless Shift and Longest Streak.\n\nFREE AND OFFLINE\n100% free, no ads, no IAP, no data collection, playable offline. No developer server and no game account are needed; your progress is saved on your device. Only if you choose to use Game Center or Play Games Services do Apple or Google process your achievement and leaderboard data.\n\nThe office lights are on and the tea is ready. The desk is yours.",
+      "version": "3.0.0",
+      "build": "3003",
+      "releaseType": "MANUAL",
+      "status": "Waiting for Review on the App Store. Version 3.0.0 (build 3003) will be released manually after Apple approves it.",
+      "publiclyAvailable": false,
+      "websiteDescription": "You run the busiest lost-and-found office in town.\n\nSomeone walks in and describes what they lost: an umbrella, a string of prayer beads, an evil-eye charm, a thermos… You check the shelf. Colour, tag, one small detail: which one is really theirs? If two items look alike, ask the visitor a question. Hand over the right item and someone goes home happy. If the visitor is an impostor, it's up to you to turn them away.\n\nFULL TURKISH & ENGLISH SUPPORT\nThe whole game is available in Turkish and English. Switch languages at any time in Office Settings.\n\nHOW TO PLAY\n• Listen to the visitor's description\n• Inspect the items on the shelf and their tags\n• Ask a question when you're unsure\n• Hand over the right item and turn away impostors\n• Use the coins you earn to decorate your office\n\nSTORY\n12 Chapters × 3 Shifts = 36 Story Shifts. From the ferry pier to the market, from the schoolyard to the night shift and the town festival, every chapter brings a new rule. Meet Nermin, Ahmet, Kemal and the other familiar faces of town.\n• Build a streak with correct handoffs and earn tips\n• Handle the rush when the ferry arrives and help hurried passengers\n• When two people claim the same item, find its rightful owner\n\nBEYOND THE STORY\n• Daily Shift (resets 00:00 UTC): a new shift every day, with medals and daily streaks\n• Endless Shift with modifiers: between rounds, pick cards that each bring an advantage and a drawback, and beat your own record\n• 24 achievements/badges & 41 album cards: collect the town's belongings in your album and decorate the office your way\n\nMORE IN VERSION 3.0.0\n• Choose one of three cards: After each Endless Shift wave, choose one of three different perk cards. The different cards you collect keep their effects throughout the run.\n• Six card synergies: Holding both cards of a matching pair unlocks a named synergy. Sharp Eye and Twin Confrontation make Master Detective. Draft cards show coming synergies, each unlock is celebrated with a stamp and a bell, and discovered synergies are recorded in Album → Synergies.\n• Beat your own record: A small live indicator in Endless Shift shows how many deliveries you need to beat your personal delivery record. Passing it brings a New Best celebration. The record stays on your device and works offline.\n• An honest note at the end: The shift summary uses your actual results: how many visitors you helped, what is needed to turn two stars into three, or how an Endless Shift run compares with your previous best.\n• Thank-you letters from the neighbors: Townsfolk whose items you return leave a thank-you letter the next day, and a Mail badge appears on the home screen. Letters follow your device calendar. There are no notifications, timers, or blocked progress; every letter stays in Album → Letters.\n• Five themed album sets: Collect five items for each set: Ferry Pier, Tea Corner, Coastal Walk, Old Bazaar, and School Yard. The album shows where missing items can appear and the fixed coin and story reward in advance.\n\nLEADERBOARDS\nOptionally connect Apple Game Center on iOS or Google Play Games Services on Android to share your achievements and compete on 3 leaderboards: Daily Shift, Endless Shift and Longest Streak.\n\nFREE AND OFFLINE\n100% free, no ads, no IAP, no data collection, playable offline. No developer server and no game account are needed; your progress is saved on your device. Only if you choose to use Game Center or Play Games Services do Apple or Google process your achievement and leaderboard data.\n\nThe office lights are on and the tea is ready. The desk is yours."
     },
     "googlePlay": {
       "package": "com.kayipesya.burosu",
       "name": "Lost & Found Desk",
       "url": "https://play.google.com/store/apps/details?id=com.kayipesya.burosu",
       "shortDescription": "36 story shifts and daily puzzles. In Turkish and English. Free, no ads.",
-      "fullDescription": "You run the busiest lost-and-found office in town.\n\nSomeone walks in and describes what they lost: an umbrella, a string of prayer beads, an evil-eye charm, a thermos… You check the shelf. Colour, tag, one small detail: which one is really theirs? If two items look alike, ask the visitor a question. Hand over the right item and someone goes home happy. If the visitor is an impostor, it's up to you to turn them away.\n\nFULL TURKISH & ENGLISH SUPPORT\nThe whole game is available in Turkish and English. Switch languages at any time in Office Settings.\n\nHOW TO PLAY\n• Listen to the visitor's description\n• Inspect the items on the shelf and their tags\n• Ask a question when you're unsure\n• Hand over the right item and turn away impostors\n• Use the coins you earn to decorate your office\n\nSTORY\n12 Chapters × 3 Shifts = 36 Story Shifts. From the ferry pier to the market, from the schoolyard to the night shift and the town festival, every chapter brings a new rule. Meet Nermin, Ahmet, Kemal and the other familiar faces of town.\n• Build a streak with correct handoffs and earn tips\n• Handle the rush when the ferry arrives and help hurried passengers\n• When two people claim the same item, find its rightful owner\n\nBEYOND THE STORY\n• Daily Shift (resets 00:00 UTC): a new shift every day, with medals and daily streaks\n• Endless Shift with modifiers: between rounds, pick cards that each bring an advantage and a drawback, and beat your own record\n• 24 achievements/badges & 41 album cards: collect the town's belongings in your album and decorate the office your way\n\nLEADERBOARDS\nOptionally connect Google Play Games Services to share your achievements and compete on 3 leaderboards: Daily Shift, Endless Shift and Longest Streak.\n\nFREE AND OFFLINE\n100% free, no ads, no IAP, no data collection, playable offline. No developer server and no game account are needed; your progress is saved on your device. Only if you choose to use Google Play Games Services does Google process your achievement and leaderboard data.\n\nThe office lights are on and the tea is ready. The desk is yours."
+      "fullDescription": "You run the busiest lost-and-found office in town.\n\nSomeone walks in and describes what they lost: an umbrella, a string of prayer beads, an evil-eye charm, a thermos… You check the shelf. Colour, tag, one small detail: which one is really theirs? If two items look alike, ask the visitor a question. Hand over the right item and someone goes home happy. If the visitor is an impostor, it's up to you to turn them away.\n\nFULL TURKISH & ENGLISH SUPPORT\nThe whole game is available in Turkish and English. Switch languages at any time in Office Settings.\n\nHOW TO PLAY\n• Listen to the visitor's description\n• Inspect the items on the shelf and their tags\n• Ask a question when you're unsure\n• Hand over the right item and turn away impostors\n• Use the coins you earn to decorate your office\n\nSTORY\n12 Chapters × 3 Shifts = 36 Story Shifts. From the ferry pier to the market, from the schoolyard to the night shift and the town festival, every chapter brings a new rule. Meet Nermin, Ahmet, Kemal and the other familiar faces of town.\n• Build a streak with correct handoffs and earn tips\n• Handle the rush when the ferry arrives and help hurried passengers\n• When two people claim the same item, find its rightful owner\n\nBEYOND THE STORY\n• Daily Shift (resets 00:00 UTC): a new shift every day, with medals and daily streaks\n• Endless Shift with modifiers: between rounds, pick cards that each bring an advantage and a drawback, and beat your own record\n• 24 achievements/badges & 41 album cards: collect the town's belongings in your album and decorate the office your way\n\nLEADERBOARDS\nOptionally connect Google Play Games Services to share your achievements and compete on 3 leaderboards: Daily Shift, Endless Shift and Longest Streak.\n\nFREE AND OFFLINE\n100% free, no ads, no IAP, no data collection, playable offline. No developer server and no game account are needed; your progress is saved on your device. Only if you choose to use Google Play Games Services does Google process your achievement and leaderboard data.\n\nThe office lights are on and the tea is ready. The desk is yours.",
+      "version": "3.0.0",
+      "versionCode": 3001,
+      "track": "Closed Testing (Alpha)",
+      "status": "Closed Testing (Alpha) is in review on Google Play. Not publicly available until the production rollout.",
+      "publiclyAvailable": false,
+      "websiteDescription": "You run the busiest lost-and-found office in town.\n\nSomeone walks in and describes what they lost: an umbrella, a string of prayer beads, an evil-eye charm, a thermos… You check the shelf. Colour, tag, one small detail: which one is really theirs? If two items look alike, ask the visitor a question. Hand over the right item and someone goes home happy. If the visitor is an impostor, it's up to you to turn them away.\n\nFULL TURKISH & ENGLISH SUPPORT\nThe whole game is available in Turkish and English. Switch languages at any time in Office Settings.\n\nHOW TO PLAY\n• Listen to the visitor's description\n• Inspect the items on the shelf and their tags\n• Ask a question when you're unsure\n• Hand over the right item and turn away impostors\n• Use the coins you earn to decorate your office\n\nSTORY\n12 Chapters × 3 Shifts = 36 Story Shifts. From the ferry pier to the market, from the schoolyard to the night shift and the town festival, every chapter brings a new rule. Meet Nermin, Ahmet, Kemal and the other familiar faces of town.\n• Build a streak with correct handoffs and earn tips\n• Handle the rush when the ferry arrives and help hurried passengers\n• When two people claim the same item, find its rightful owner\n\nBEYOND THE STORY\n• Daily Shift (resets 00:00 UTC): a new shift every day, with medals and daily streaks\n• Endless Shift with modifiers: between rounds, pick cards that each bring an advantage and a drawback, and beat your own record\n• 24 achievements/badges & 41 album cards: collect the town's belongings in your album and decorate the office your way\n\nMORE IN VERSION 3.0.0\n• Choose one of three cards: After each Endless Shift wave, choose one of three different perk cards. The different cards you collect keep their effects throughout the run.\n• Six card synergies: Holding both cards of a matching pair unlocks a named synergy. Sharp Eye and Twin Confrontation make Master Detective. Draft cards show coming synergies, each unlock is celebrated with a stamp and a bell, and discovered synergies are recorded in Album → Synergies.\n• Beat your own record: A small live indicator in Endless Shift shows how many deliveries you need to beat your personal delivery record. Passing it brings a New Best celebration. The record stays on your device and works offline.\n• An honest note at the end: The shift summary uses your actual results: how many visitors you helped, what is needed to turn two stars into three, or how an Endless Shift run compares with your previous best.\n• Thank-you letters from the neighbors: Townsfolk whose items you return leave a thank-you letter the next day, and a Mail badge appears on the home screen. Letters follow your device calendar. There are no notifications, timers, or blocked progress; every letter stays in Album → Letters.\n• Five themed album sets: Collect five items for each set: Ferry Pier, Tea Corner, Coastal Walk, Old Bazaar, and School Yard. The album shows where missing items can appear and the fixed coin and story reward in advance.\n\nLEADERBOARDS\nOptionally connect Google Play Games Services to share your achievements and compete on 3 leaderboards: Daily Shift, Endless Shift and Longest Streak.\n\nFREE AND OFFLINE\n100% free, no ads, no IAP, no data collection, playable offline. No developer server and no game account are needed; your progress is saved on your device. Only if you choose to use Google Play Games Services does Google process your achievement and leaderboard data.\n\nThe office lights are on and the tea is ready. The desk is yours."
     },
     "leaderboards": [
       {
@@ -1981,6 +2283,16 @@
       "privacy": "https://brkkaraca.github.io/kayip-esya-burosu-site/privacy/",
       "contactEmail": "iletisim@burakkaraca.com.tr",
       "contact": "mailto:iletisim@burakkaraca.com.tr"
+    },
+    "statusAsOf": "2027-01-01",
+    "businessModel": "100% free, with no ads, no in-app purchases, and no tracking. Entirely playable offline, with no custom server.",
+    "icon": "assets/branding/icon-512.png",
+    "gameServices": {
+      "ios": "Apple Game Center",
+      "android": "Google Play Games Services",
+      "achievements": 24,
+      "leaderboards": 3,
+      "optional": true
     }
   }
 }
